@@ -1,5 +1,117 @@
 [
   {
+    "timestamp": "2026-11-29 07:16:46",
+    "total": 3000,
+    "added": 3000,
+    "removed": 1760,
+    "updated": 0,
+    "duplicates_removed": 1677,
+    "excluded_by_category": 3583,
+    "by_source": {
+      "zgios": 767,
+      "iosi": 1376,
+      "lewsky": 263,
+      "nyxz": 2,
+      "aifeng": 45,
+      "qlam": 4331,
+      "jiejingfan": 127,
+      "iosqh": 38
+    },
+    "site_report": [
+      {
+        "key": "iossq",
+        "name": "IOS神器",
+        "priority": 6,
+        "count": 0,
+        "api_calls": 1,
+        "errors": 0,
+        "files": 0
+      },
+      {
+        "key": "zgios",
+        "name": "宅哥技术网盘（主源）",
+        "priority": 1,
+        "count": 862,
+        "api_calls": 10,
+        "errors": 0,
+        "files": 862
+      },
+      {
+        "key": "yeziku",
+        "name": "叶子库网盘",
+        "priority": 3,
+        "count": 0,
+        "api_calls": 0,
+        "errors": 2,
+        "files": 0
+      },
+      {
+        "key": "iosi",
+        "name": "IOSI 网盘",
+        "priority": 8,
+        "count": 1641,
+        "api_calls": 28,
+        "errors": 0,
+        "files": 1641
+      },
+      {
+        "key": "nyxz",
+        "name": "NYXZ 分享网盘",
+        "priority": 11,
+        "count": 315,
+        "api_calls": 7,
+        "errors": 0,
+        "files": 315
+      },
+      {
+        "key": "aifeng",
+        "name": "爱锋助手 iOS 网盘",
+        "priority": 2,
+        "count": 89,
+        "api_calls": 52,
+        "errors": 0,
+        "files": 89
+      },
+      {
+        "key": "qlam",
+        "name": "清烟资源库",
+        "priority": 5,
+        "count": 8791,
+        "api_calls": 132,
+        "errors": 0,
+        "files": 8791
+      },
+      {
+        "key": "lewsky",
+        "name": "乐玩 iOS 资源站",
+        "priority": 4,
+        "count": 305,
+        "api_calls": 83,
+        "errors": 0,
+        "files": 305
+      },
+      {
+        "key": "jiejingfan",
+        "name": "晴天网盘",
+        "priority": 9,
+        "count": 163,
+        "api_calls": 92,
+        "errors": 0,
+        "files": 163
+      },
+      {
+        "key": "iosqh",
+        "name": "情海网盘（iOS资源）",
+        "priority": 7,
+        "count": 43,
+        "api_calls": 10,
+        "errors": 5,
+        "files": 43
+      }
+    ],
+    "size_kb": 830
+  },
+  {
     "timestamp": "2026-11-28 13:31:31",
     "total": 1760,
     "added": 1138,
