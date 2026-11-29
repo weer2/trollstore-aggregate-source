@@ -78,6 +78,20 @@ _GAME_DIRS = (
     "/Games", "/games",
 )
 
+# 游戏关键词硬表：命中应用名称或应用描述即剔除。
+# 用户点名 jiejingfan / iosqh 两源游戏残留，改为全局统一判定，
+# 避免任一来源的同名游戏绕过过滤。
+_GAME_KEYWORDS = (
+    "无限", "无敌", "秒杀", "全功能", "端游", "手游", "锁血", "通关",
+    "部落", "狙杀", "荒野", "封号", "狂野", "飞车", "对决", "透视",
+    "钻石", "英雄", "神魔", "战神", "冰之龙", "重生", "江湖", "修改器",
+    "霸王", "无尽", "暖雪", "精灵", "国服", "游戏", "狙击", "突围",
+    "避难", "物语", "终极", "逃亡", "传说", "大亨", "法师", "物种",
+    "点杀", "征战", "竞速", "格斗", "地牢", "国际服", "敌人", "特工",
+    "失落",
+)
+_GAME_KW_RX = re.compile("|".join(re.escape(k) for k in _GAME_KEYWORDS), re.I)
+
 _COMPILED = [
     (label, re.compile(path_pat, re.I), re.compile(name_pat, re.I))
     for label, path_pat, name_pat in _RULES
@@ -102,10 +116,16 @@ def decode_path(app: Any) -> str:
 
 
 def exclude_reason(app: Any) -> str:
-    """返回剔除原因；空字符串表示保留。"""
+    """返回剔除原因；空字符串表示保留。
+
+    判定文本 = 应用名称 + bundle id + 应用描述（versionDescription / description）。
+    游戏关键词表命中任一文本即剔除；描述字段兼容采集期 AppRecord 与重建期 dict。
+    """
     path = decode_path(app)
     name = _get(app, "name")
     bid = _get(app, "bundleIdentifier")
+    # 应用描述：采集期 AppRecord 用 description，重建期 dict 用 versionDescription
+    desc = _get(app, "versionDescription") + " " + _get(app, "description")
     # 显式游戏目录优先：目录子树内一律剔除，不看文件名
     if _GAME_DIR_RX.search(path):
         return "游戏"
@@ -114,6 +134,9 @@ def exclude_reason(app: Any) -> str:
             return label
         if name_rx.search(name) or name_rx.search(bid):
             return label
+    # 名称或描述命中 49 个游戏关键词
+    if _GAME_KW_RX.search(name) or _GAME_KW_RX.search(desc):
+        return "游戏"
     return ""
 
 
