@@ -149,6 +149,38 @@ class AppRecord:
             parts.append(f"{k}·{d}" if d else k)
         return " | ".join(parts)
 
+    @classmethod
+    def build_bundle_id(cls, sources: List[str],
+                        source_dates: Optional[Dict[str, str]] = None) -> str:
+        """生成合法 bundleIdentifier：com.leon.<key>.<yyyymmdd>。
+
+        增强版客户端把 bundleIdentifier 当作 App 唯一标识与本地索引使用，
+        必须是合法反域名（字母/数字/点）。旧值「qlam·2026.11.28 | zgios·…」
+        含 · / 空格 / |，会被按 bundle id 正则校验的客户端整批丢弃，
+        表现为「源已添加但列表空白」。新格式仍完整携带源 Key 与日期，
+        多源用 .x. 分隔，例：com.leon.lewsky.20261128.x.qlam.20261128
+        """
+        keys = list(dict.fromkeys(
+            [s.strip() for s in (sources or []) if s and s.strip()]
+        )) or ["aggregate"]
+        dates = source_dates or {}
+        parts = []
+        for k in keys:
+            safe = re.sub(r"[^a-z0-9]", "", k.lower()) or "src"
+            d = cls._fmt_date(dates.get(k, "")).replace(".", "")
+            parts.append(f"{safe}.{d}" if d else safe)
+        return "com.leon." + ".x.".join(parts)
+
+    @classmethod
+    def latest_iso_date(cls, source_dates: Optional[Dict[str, str]] = None) -> str:
+        """把全部网盘日期里最新的一条转成 versionDate 所需的 ISO 格式。"""
+        fmt = [cls._fmt_date(v) for v in (source_dates or {}).values()]
+        fmt = [x for x in fmt if x]
+        if not fmt:
+            return ""
+        y, m, d = max(fmt).split(".")
+        return f"{y}-{m}-{d}T00:00:00+08:00"
+
     # 旧格式描述前缀：<key>·<date> | <key>·<date> / 介绍
     _OLD_TAG_SEG = re.compile(r"^[A-Za-z][\w.-]*(?:[·•]\s*\d{4}[-/.]\d{1,2}[-/.]\d{1,2})?$")
 
@@ -168,23 +200,22 @@ class AppRecord:
         return body
 
     def to_altstore_app(self, settings) -> Dict[str, Any]:
-        """转换为巨魔增强版 IPA 源 App 对象（最小化 7 字段）。
+        """转换为巨魔增强版 IPA 源 App 对象（与 ipa.312752.cn/appstore 同构）。
 
-        输出字段（按用户要求精简）：
-            name / bundleIdentifier / versionDescription / version /
-            downloadURL / iconURL / size
-        已移除：identifier / developerName / description / versionDate /
-            lock / type / isLanZouCloud / localizedDescription / tintColor /
-            versions[]。
-        字段搬迁（用户要求）：源 Key + 网盘日期写入 bundleIdentifier；
-        versionDescription 只保留软件介绍；常用软件介绍留空。
-        size 保持数值，供客户端按 NSNumber 展示大小。
+        之前精简为 7 字段后客户端列表空白：type / lock / isLanZouCloud /
+        versionDate / tintColor 是客户端解析 UI 所需字段，size 也必须是
+        字符串。这里按参考源格式恢复，仍保持无 identifier / developerName /
+        description / localizedDescription / versions[] 等冗余字段。
+
+        bundleIdentifier 用合法反域名 com.leon.<源Key>.<日期> 保留来源信息，
+        versionDescription 只保留软件介绍，常用软件介绍留空。
         """
         srcs = list(dict.fromkeys(
             self.all_sources or ([self.source_key] if self.source_key else [])
         ))
-        # bundleIdentifier 改成源 Key·日期标签（原 cn.aggregate.* 内容删除）
-        bid = self.build_source_tag(srcs, self.source_dates)
+        # 源 Key·日期放进合法 bundle id，避免客户端按 bundle id 校验时整批丢弃
+        bid = self.build_bundle_id(srcs, self.source_dates)
+        vdate = self.latest_iso_date(self.source_dates)
         # versionDescription 只留软件介绍；常用软件介绍留空
         intro = "" if self._is_common_app(self.name) else self.description
         desc = self.build_intro(intro)
@@ -192,11 +223,16 @@ class AppRecord:
         return {
             "name": re.sub(r"\.ipa$", "", self.name, flags=re.I),
             "bundleIdentifier": bid,
-            "versionDescription": desc,
+            "type": 0,
             "version": self.version or "1.0",
+            "versionDate": vdate,
+            "versionDescription": desc,
+            "lock": "0",
             "downloadURL": self.download_url,
+            "isLanZouCloud": "0",
             "iconURL": self.icon_url,
-            "size": int(self.size or 0),
+            "tintColor": "",
+            "size": str(int(self.size or 0)),
         }
 
 

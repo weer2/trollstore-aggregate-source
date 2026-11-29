@@ -19,7 +19,7 @@ class SourceGenerator:
     """生成 AltStore 格式动态源"""
 
     # 订阅源硬性上限：留足余量，保证 pretty 版也小于 1MB
-    MAX_BYTES = 850_000
+    MAX_BYTES = 950_000
 
     def __init__(self, settings: AppSettings):
         self.settings = settings
@@ -95,7 +95,7 @@ class SourceGenerator:
             msg_lines.append(f"✨ 变更：新增 {len(changes.added)} / 移除 {len(changes.removed)} / 更新 {len(changes.updated)}")
         if stats and stats.get("excluded_by_category"):
             msg_lines.append(f"🚫 分类剔除 {stats['excluded_by_category']} 条（游戏/美化/越狱/电脑/安卓/证书/插件）")
-        msg_lines.append("💡 应用描述格式：<源Key> | <软件介绍>（无介绍时仅列来源 Key）。")
+        msg_lines.append("💡 来源与网盘日期见标识符；按最新网盘日期排序。")
 
         # 与 ipa.312752.cn/appstore 同构的顶层字段：
         # 客户端 fetchSourceInfoWithCompletion 读取 name / sourceicon / iconURL / unlockURL。
@@ -110,6 +110,8 @@ class SourceGenerator:
             "sourceicon": self.settings.source_icon,
             "iconURL": self.settings.source_icon,
             "sourceURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/output/leon.json",
+            "payURL": "",
+            "unlockURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/output/leon.json",
             "apps": app_objs,
             "_meta": {
                 "generated_at": ts,

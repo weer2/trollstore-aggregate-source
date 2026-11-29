@@ -98,13 +98,28 @@ def parse_old_description(text: str):
 
 
 def parse_source_tag(text: str):
-    """解析 bundleIdentifier 中的源标签：<key>·<date> | <key>·<date>。
+    """解析 bundleIdentifier 中的来源信息，兼容新旧两种格式。
 
-    只接受已知源 Key，避免把旧格式 cn.aggregate.xxx 误判为源标签。
+    新格式（客户端兼容）：com.leon.<key>.<yyyymmdd>[.x.<key>.<yyyymmdd>]
+    旧格式：<key>·<date> | <key>·<date>
+    只接受已知源 Key，避免把 cn.aggregate.xxx 误判为源标签。
     """
     known = set(KEY_PRIORITY) | set(KEY_ALIAS) | set(KEY_ALIAS.values())
     keys, dates = [], {}
-    for seg in [s.strip() for s in (text or "").split("|") if s.strip()]:
+    text = (text or "").strip()
+    if text.startswith("com.leon."):
+        for seg in text[len("com.leon."):].split(".x."):
+            m = re.match(r"^([a-z0-9]+)(?:\.(\d{8}))?$", seg)
+            if not m:
+                continue
+            k = norm_key(m.group(1))
+            if k in known:
+                keys.append(k)
+                if m.group(2):
+                    d = m.group(2)
+                    dates[k] = f"{d[:4]}.{d[4:6]}.{d[6:]}"
+        return list(dict.fromkeys(keys)), dates
+    for seg in [s.strip() for s in text.split("|") if s.strip()]:
         m = _KEY_DATE.match(seg)
         if m:
             k = norm_key(m.group(1))
@@ -236,7 +251,7 @@ def main() -> None:
         f"📦 应用总数：{len(apps)}",
         f"🚫 分类剔除 {stats['excluded_by_category']} 条（游戏/美化/越狱/电脑/安卓/证书/插件）",
         "📚 来源分布：" + "、".join(f"{k} {v}" for k, v in stats["by_source"].items()),
-        "💡 描述格式：<源Key>·<日期> | <源Key>·<日期> / <软件介绍>；按最新网盘日期排序",
+        "💡 来源与网盘日期见标识符；按最新网盘日期排序",
     ])
 
     data["name"] = settings.source_name
@@ -248,16 +263,18 @@ def main() -> None:
     data["sourceicon"] = settings.source_icon
     data["iconURL"] = settings.source_icon
     data["sourceURL"] = "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/output/leon.json"
+    data["payURL"] = ""
+    data["unlockURL"] = data["sourceURL"]
     data["apps"] = apps
 
     # 体积硬上限：按已有日期倒序截断，保证 <1MB
     compact_size = lambda: len(json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
-    if compact_size() > 850_000:
+    if compact_size() > 950_000:
         lo, hi = 0, len(apps)
         while lo < hi:
             mid = (lo + hi + 1) // 2
             data["apps"] = apps[:mid]
-            if compact_size() <= 850_000:
+            if compact_size() <= 950_000:
                 lo = mid
             else:
                 hi = mid - 1
