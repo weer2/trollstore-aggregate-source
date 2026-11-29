@@ -218,8 +218,9 @@ class AppRecord:
         """转换为巨魔增强版 IPA 源 App 对象。
 
         字段：name / bundleIdentifier / type / version / versionDate /
-        versionDescription / lock / downloadURL / iconURL / tintColor / size。
-        按用户要求恢复 lock / versionDate / tintColor，isLanZouCloud 仍删除。
+        versionDescription / lock / downloadURL / isLanZouCloud / iconURL /
+        tintColor / size。按用户要求恢复 lock / versionDate / tintColor /
+        isLanZouCloud。
 
         bundleIdentifier = <更新日期 yyyymmdd>.<实际下载链接域名>，
         多源时只显示下载链接所属网盘。versionDescription 只保留软件介绍。
@@ -241,6 +242,7 @@ class AppRecord:
             "versionDescription": desc,
             "lock": "0",
             "downloadURL": self.download_url,
+            "isLanZouCloud": "0",
             "iconURL": self.icon_url or DEFAULT_APP_ICON,
             "tintColor": "",
             "size": str(int(self.size or 0)),

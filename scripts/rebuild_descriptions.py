@@ -285,12 +285,12 @@ def main() -> None:
 
     # 体积硬上限：按已有日期倒序截断，保证 <1MB
     compact_size = lambda: len(json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
-    if compact_size() > 950_000:
+    if compact_size() > 980_000:
         lo, hi = 0, len(apps)
         while lo < hi:
             mid = (lo + hi + 1) // 2
             data["apps"] = apps[:mid]
-            if compact_size() <= 950_000:
+            if compact_size() <= 980_000:
                 lo = mid
             else:
                 hi = mid - 1

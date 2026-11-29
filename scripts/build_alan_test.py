@@ -84,6 +84,7 @@ def main() -> None:
             "versionDescription": clean_desc(desc),
             "lock": "0",
             "downloadURL": url,
+            "isLanZouCloud": "0",
             "iconURL": a.get("iconURL") or APP_ICON,
             "tintColor": "",
             "size": str(size_int),

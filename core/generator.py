@@ -19,7 +19,7 @@ class SourceGenerator:
     """生成 AltStore 格式动态源"""
 
     # 订阅源硬性上限：留足余量，保证 pretty 版也小于 1MB
-    MAX_BYTES = 950_000
+    MAX_BYTES = 980_000
 
     def __init__(self, settings: AppSettings):
         self.settings = settings
