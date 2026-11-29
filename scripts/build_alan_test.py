@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """把 alan_sidestore_zh.json 转成 LEON 当前 8 字段格式，供客户端显示验证。
 
-字段：name / bundleIdentifier / type / version / versionDescription /
-downloadURL / iconURL / size
+字段：name / bundleIdentifier / type / version / versionDate /
+versionDescription / lock / downloadURL / iconURL / tintColor / size
 bundleIdentifier = <更新日期 yyyymmdd>.<实际下载链接域名>
 
 用法：python scripts/build_alan_test.py
@@ -73,14 +73,19 @@ def main() -> None:
         desc = (v.get("localizedDescription")
                 or a.get("localizedDescription")
                 or a.get("subtitle") or "")
+        iso_date = (f"{date}T00:00:00+08:00"
+                    if re.match(r"^\d{4}-\d{2}-\d{2}$", date) else "")
         out.append({
             "name": a.get("name", ""),
             "bundleIdentifier": f"{ymd_of(date)}.{host_of(url)}",
             "type": 0,
             "version": str(v.get("version") or a.get("version") or "1.0"),
+            "versionDate": iso_date,
             "versionDescription": clean_desc(desc),
+            "lock": "0",
             "downloadURL": url,
             "iconURL": a.get("iconURL") or APP_ICON,
+            "tintColor": "",
             "size": str(size_int),
         })
 

@@ -149,7 +149,7 @@ GitHub 提供免费的 Actions 运行时（每月 2000 分钟）和 Pages 静态
 - **游戏过滤**：游戏、美化、越狱、电脑、安卓、证书类应用及插件全部剔除；文件名含 `_全功能.ipa` 的条目一律按游戏剔除；源文件控制在 1MB 内。另有 **53 个游戏关键词硬表**（49 词 + 勇士/僵尸/之战/神域），对**应用名称和应用描述**任一命中即剔除；文件名命中即在**采集阶段**不入采集名单，全局生效。
 - **停用源**：`jiejingfan`（晴天网盘）与 `iosqh`（情海网盘）已按用户要求删除，不再抓取；重建时仅来自这两源的条目整条剔除，多源条目去掉其来源标记。当前启用 8 源：zgios / aifeng / yeziku / lewsky / qlam / iossq / iosi / nyxz。
 - **常用软件描述**：微信、抖音、QQ、支付宝、淘宝、快手、小红书、YouTube、Telegram、番茄畅听/小说、千阅、酷狗、酷我、美图秀秀、扫描全能王、YouTube Music、汽水音乐、TrollInstallerX、Alook 等常见软件的 `versionDescription` 留空（通用介绍无意义）；其他软件保留简短介绍。
-- **字段格式**：精简为 8 字段 `name` / `bundleIdentifier` / `type` / `version` / `versionDescription` / `downloadURL` / `iconURL` / `size`；删除 `lock` / `isLanZouCloud` / `versionDate` / `tintColor`，仅保留 `type`。`bundleIdentifier` = `<yyyymmdd>.<下载域名>`，多源只取实际下载那家；`size` 用字符串。重建脚本兼容历代格式。
+- **字段格式**：输出 11 字段 `name` / `bundleIdentifier` / `type` / `version` / `versionDate` / `versionDescription` / `lock` / `downloadURL` / `iconURL` / `tintColor` / `size`；仅删除 `isLanZouCloud`。`bundleIdentifier` = `<yyyymmdd>.<下载域名>`，多源只取实际下载那家；`size` 用字符串。重建脚本兼容历代格式。
 
 
 ## 图标与来源标注
@@ -159,12 +159,12 @@ GitHub 提供免费的 Actions 运行时（每月 2000 分钟）和 Pages 静态
 - 应用来源只体现在 `bundleIdentifier` 的下载域名上（如 `ios.lewsky.top`），副标题、公告不出现中文网盘名。**格式**：`<yyyymmdd>.<实际下载链接域名>`，例如 `20261122.ios.lewsky.top`；命中多个网盘源时只显示下载链接所属那家。`versionDescription` 只留软件介绍（如 `悬浮按钮可以开启功能…`）。常用软件与无介绍的软件描述留空，绝不生成「XX —— 来自 YY 的 iOS 应用」占位文案。
 - 软件介绍来源：内置词典 → 参考源 `versionDescription` 短句 → iTunes `description` 截取首句（≤46 字），均无则留空。
 - 游戏目录硬过滤：`/ipa分享/游戏ipa` 及其全部子目录（5/4/3/游/游1/游2 等）在**采集阶段整棵剪枝**，并在 `filter.py` 再次兜底；不再依赖文件名关键词。
-- 源文件约 782KB（8 源、1773 应用、53 词硬过滤 + 常用软件去介绍 + 8 字段精简 + 兜底图标），低于 1MB。
+- 源文件约 900KB（8 源、1773 应用、53 词硬过滤 + 常用软件去介绍 + 11 字段 + 兜底图标），低于 1MB。
 
 
 ## 巨魔增强版字段兼容说明
 
-App 对象输出 8 字段，只保留 `type`，删除 `lock` / `isLanZouCloud` / `versionDate` / `tintColor`；`size` 用字符串。
+App 对象输出 11 字段，`lock` / `versionDate` / `tintColor` 已按用户要求恢复，仅删除 `isLanZouCloud`；`size` 用字符串。
 
 | 字段 | 说明 |
 |---|---|
@@ -172,12 +172,15 @@ App 对象输出 8 字段，只保留 `type`，删除 `lock` / `isLanZouCloud` /
 | `bundleIdentifier` | `<yyyymmdd>.<实际下载域名>`，例 `20261122.ios.lewsky.top`；多源只取下载那家 |
 | `type` | `0`（IPA 条目） |
 | `version` | 版本号（从文件名解析） |
+| `versionDate` | 最新网盘日期，ISO 格式 |
 | `versionDescription` | 只有软件介绍（常用软件留空） |
+| `lock` | `"0"`（无需解锁码） |
 | `downloadURL` | AList 签名永久直链 |
 | `iconURL` | 应用图标；无图标填兜底图 pics0.baidu.com |
+| `tintColor` | `""` |
 | `size` | 字节数字符串 |
 
-已移除字段：`identifier`、`developerName`、`description`、`localizedDescription`、`versions[]`、`lock`、`isLanZouCloud`、`versionDate`、`tintColor`。顶层另含 `payURL` / `unlockURL`。历代 `bundleIdentifier` 格式（`<源Key>·<日期>`、`com.leon.<源Key>.<日期>`）重建时会自动转成新格式。
+已移除字段：`identifier`、`developerName`、`description`、`localizedDescription`、`versions[]`、`isLanZouCloud`。顶层另含 `payURL` / `unlockURL`。历代 `bundleIdentifier` 格式（`<源Key>·<日期>`、`com.leon.<源Key>.<日期>`）重建时会自动转成新格式。
 
 ### Alan 格式验证源
 

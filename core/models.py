@@ -217,9 +217,9 @@ class AppRecord:
     def to_altstore_app(self, settings) -> Dict[str, Any]:
         """转换为巨魔增强版 IPA 源 App 对象。
 
-        字段：name / bundleIdentifier / type / version / versionDescription /
-        downloadURL / iconURL / size。按用户要求只保留 type，删除
-        lock / isLanZouCloud / versionDate / tintColor；size 用字符串。
+        字段：name / bundleIdentifier / type / version / versionDate /
+        versionDescription / lock / downloadURL / iconURL / tintColor / size。
+        按用户要求恢复 lock / versionDate / tintColor，isLanZouCloud 仍删除。
 
         bundleIdentifier = <更新日期 yyyymmdd>.<实际下载链接域名>，
         多源时只显示下载链接所属网盘。versionDescription 只保留软件介绍。
@@ -237,9 +237,12 @@ class AppRecord:
             "bundleIdentifier": bid,
             "type": 0,
             "version": self.version or "1.0",
+            "versionDate": self.latest_iso_date(self.source_dates),
             "versionDescription": desc,
+            "lock": "0",
             "downloadURL": self.download_url,
             "iconURL": self.icon_url or DEFAULT_APP_ICON,
+            "tintColor": "",
             "size": str(int(self.size or 0)),
         }
 
