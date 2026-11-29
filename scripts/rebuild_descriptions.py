@@ -27,8 +27,8 @@ from datetime import datetime
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE_DIR)
 
-from core.config import OUTPUT_DIR, AppSettings, load_config, key_priority
-from core.models import AppRecord
+from core.config import OUTPUT_DIR, AppSettings, load_config, key_priority, KEY_PRIORITY
+from core.models import AppRecord, extract_bundle_id
 from core.enricher import AppEnricher
 from core.filter import filter_apps
 from core.merger import latest_date
@@ -97,9 +97,47 @@ def parse_old_description(text: str):
     return list(dict.fromkeys(keys)), dates, intro.strip()
 
 
+def parse_source_tag(text: str):
+    """解析 bundleIdentifier 中的源标签：<key>·<date> | <key>·<date>。
+
+    只接受已知源 Key，避免把旧格式 cn.aggregate.xxx 误判为源标签。
+    """
+    known = set(KEY_PRIORITY) | set(KEY_ALIAS) | set(KEY_ALIAS.values())
+    keys, dates = [], {}
+    for seg in [s.strip() for s in (text or "").split("|") if s.strip()]:
+        m = _KEY_DATE.match(seg)
+        if m:
+            k = norm_key(m.group(1))
+            if k in known:
+                keys.append(k)
+                if m.group(2):
+                    dates[k] = m.group(2)
+    return list(dict.fromkeys(keys)), dates
+
+
+def parse_record_fields(app: dict):
+    """兼容两种源格式，统一返回 (keys, dates, intro)。
+
+    新格式：bundleIdentifier = 源 Key·日期标签；versionDescription = 纯介绍。
+    旧格式：versionDescription = <key>·<date> | ... / <介绍>；bundleIdentifier = cn.aggregate.*。
+    """
+    vd = old_text(app)
+    tag_keys, tag_dates = parse_source_tag(app.get("bundleIdentifier", ""))
+    if tag_keys:
+        # 新格式：介绍直接取 versionDescription，剥掉可能残留的旧式前缀
+        intro = vd
+        if " / " in intro:
+            head, _, tail = intro.partition(" / ")
+            segs = [s.strip() for s in head.split("|") if s.strip()]
+            if segs and all(_KEY_DATE.match(s) for s in segs):
+                intro = tail.strip()
+        return tag_keys, tag_dates, intro
+    return parse_old_description(vd)
+
+
 def extract_sources(app: dict) -> list:
-    """从旧描述与 developerName 还原全部网盘源 Key（已转新简称）。"""
-    keys, _, _ = parse_old_description(old_text(app))
+    """还原全部网盘源 Key（兼容新旧格式，已转新简称）。"""
+    keys, _, _ = parse_record_fields(app)
     if not keys:
         keys = [norm_key(app.get("developerName", ""))]
     return keys
@@ -107,7 +145,7 @@ def extract_sources(app: dict) -> list:
 
 def extract_intro(app: dict, enricher: AppEnricher) -> str:
     """优先保留旧描述中的真实介绍，否则查内置词典；都没有则留空。"""
-    _, _, intro = parse_old_description(old_text(app))
+    _, _, intro = parse_record_fields(app)
     if intro and not AppRecord._FAKE_DESC.search(intro):
         return intro
     return enricher.lookup_description(app.get("name", "")) or ""
@@ -118,18 +156,19 @@ def convert(app: dict, enricher: AppEnricher) -> AppRecord | None:
     # 仅来自停用源的条目不再保留
     if not srcs:
         return None
-    _, source_dates, intro = parse_old_description(old_text(app))
+    _, source_dates, intro = parse_record_fields(app)
     source_dates = {k: v for k, v in source_dates.items() if k not in DISABLED_KEYS}
     return AppRecord(
         name=app.get("name", ""),
         download_url=app.get("downloadURL", ""),
         size=int(app.get("size") or 0),
         source_key=srcs[0] if srcs else "aggregate",
-        bundle_id=app.get("bundleIdentifier", "") or app.get("identifier", ""),
+        # bundleIdentifier 已是源标签，不可再当 bundle id；从文件名 @com.xxx 提取
+        bundle_id=extract_bundle_id(app.get("name", "")),
         version=app.get("version", ""),
         description=intro,
         icon_url=app.get("iconURL", ""),
-        modified=app.get("versionDate", ""),
+        modified=source_dates.get(srcs[0], "") if srcs else "",
         all_sources=srcs,
         source_dates=source_dates,
     )
@@ -173,8 +212,8 @@ def main() -> None:
 
     by_source = Counter()
     for app in apps:
-        # 字段精简后无 developerName，从版本描述前缀取主源 Key
-        keys, _, _ = parse_old_description(app.get("versionDescription", ""))
+        # 源 Key 已搬到 bundleIdentifier，从源标签取主源
+        keys, _ = parse_source_tag(app.get("bundleIdentifier", ""))
         by_source[keys[0] if keys else "unknown"] += 1
 
     meta = data.setdefault("_meta", {})

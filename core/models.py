@@ -116,6 +116,9 @@ class AppRecord:
         "夸克", "uc浏览器", "youtube", "telegram", "instagram", "facebook",
         "whatsapp", "twitter", "netflix", "spotify", "gmail", "chrome",
         "safari", "百度网盘", "阿里云盘", "迅雷",
+        # 用户追加：阅读/音乐/工具类常见软件
+        "番茄畅听", "番茄小说", "千阅", "酷狗", "酷我", "美图秀秀",
+        "扫描全能王", "youtubemusic", "汽水音乐", "trollinstallerx", "alook",
     )
 
     @classmethod
@@ -130,13 +133,11 @@ class AppRecord:
         return f"{m.group(1)}.{int(m.group(2)):02d}.{int(m.group(3)):02d}" if m else ""
 
     @classmethod
-    def build_description(cls, sources: List[str], intro: str = "",
-                          source_dates: Optional[Dict[str, str]] = None) -> str:
-        """描述格式：<源Key>·<日期> | <源Key>·<日期> / <软件介绍>。
+    def build_source_tag(cls, sources: List[str],
+                         source_dates: Optional[Dict[str, str]] = None) -> str:
+        """源标签写入 bundleIdentifier：<源Key>·<日期> | <源Key>·<日期>。
 
-        - 有真实介绍：gfm·2026.11.28 | lewsky·2026.11.27 / 微信——腾讯出品…
-        - 无真实介绍：qlam·2026.11.29（仅列来源与日期）
-        无日期的来源只写 Key；绝不生成「XX 来自 YY 的 iOS 应用」占位文案。
+        无日期的来源只写 Key；多源按 | 并列。例：qlam·2026.11.28 | zgios·2026.11.26
         """
         keys = list(dict.fromkeys([s.strip() for s in (sources or []) if s and s.strip()]))
         if not keys:
@@ -146,12 +147,25 @@ class AppRecord:
         for k in keys:
             d = cls._fmt_date(dates.get(k, ""))
             parts.append(f"{k}·{d}" if d else k)
-        prefix = " | ".join(parts)
+        return " | ".join(parts)
+
+    # 旧格式描述前缀：<key>·<date> | <key>·<date> / 介绍
+    _OLD_TAG_SEG = re.compile(r"^[A-Za-z][\w.-]*(?:[·•]\s*\d{4}[-/.]\d{1,2}[-/.]\d{1,2})?$")
+
+    @classmethod
+    def build_intro(cls, intro: str) -> str:
+        """versionDescription 只保留软件介绍，源 Key/日期已移至 bundleIdentifier。"""
         body = re.sub(r"^来源：\s*[^\n]+\n?", "", intro or "").strip()
         body = re.sub(r"\s*·\s*另见于.*$", "", body).strip()
+        # 兼容旧格式残留：前缀是 <key>·<date> | ... 时剥掉，只留 / 后的介绍
+        if " / " in body:
+            head, _, tail = body.partition(" / ")
+            segs = [s.strip() for s in head.split("|") if s.strip()]
+            if segs and all(cls._OLD_TAG_SEG.match(s) for s in segs):
+                body = tail.strip()
         if cls._FAKE_DESC.search(body):
             body = ""
-        return f"{prefix} / {body}" if body else prefix
+        return body
 
     def to_altstore_app(self, settings) -> Dict[str, Any]:
         """转换为巨魔增强版 IPA 源 App 对象（最小化 7 字段）。
@@ -162,24 +176,18 @@ class AppRecord:
         已移除：identifier / developerName / description / versionDate /
             lock / type / isLanZouCloud / localizedDescription / tintColor /
             versions[]。
-        来源信息不丢：源 Key 与日期已合并进 versionDescription 前缀。
-        标识符用 bundleIdentifier（setBundleIdentifier: 选择器确认客户端读取）。
+        字段搬迁（用户要求）：源 Key + 网盘日期写入 bundleIdentifier；
+        versionDescription 只保留软件介绍；常用软件介绍留空。
         size 保持数值，供客户端按 NSNumber 展示大小。
         """
         srcs = list(dict.fromkeys(
             self.all_sources or ([self.source_key] if self.source_key else [])
         ))
-        # 常用软件（微信/抖音等）只列来源 Key 与日期，不写软件介绍
+        # bundleIdentifier 改成源 Key·日期标签（原 cn.aggregate.* 内容删除）
+        bid = self.build_source_tag(srcs, self.source_dates)
+        # versionDescription 只留软件介绍；常用软件介绍留空
         intro = "" if self._is_common_app(self.name) else self.description
-        desc = self.build_description(srcs, intro, self.source_dates)
-
-        # bundle id：优先真实 id，否则用规范化名的 ASCII 部分；全中文名用指纹哈希兜底
-        if self.bundle_id:
-            bid = self.bundle_id
-        else:
-            ascii_part = re.sub(r"[^a-z0-9]", "", normalize_app_name(self.name))[:32]
-            suffix = ascii_part if len(ascii_part) >= 4 else hashlib.md5(self.name.encode("utf-8")).hexdigest()[:12]
-            bid = f"cn.aggregate.{suffix}"
+        desc = self.build_intro(intro)
 
         return {
             "name": re.sub(r"\.ipa$", "", self.name, flags=re.I),
