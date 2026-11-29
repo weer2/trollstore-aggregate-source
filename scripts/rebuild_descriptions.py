@@ -98,15 +98,31 @@ def parse_old_description(text: str):
 
 
 def parse_source_tag(text: str):
-    """解析 bundleIdentifier 中的来源信息，兼容新旧两种格式。
+    """解析 bundleIdentifier 中的来源信息，兼容三代格式。
 
-    新格式（客户端兼容）：com.leon.<key>.<yyyymmdd>[.x.<key>.<yyyymmdd>]
-    旧格式：<key>·<date> | <key>·<date>
+    最新：<yyyymmdd>.<下载域名>，例 20261128.pan.qlam.cc
+    上代：com.leon.<key>.<yyyymmdd>[.x.<key>.<yyyymmdd>]
+    旧代：<key>·<date> | <key>·<date>
     只接受已知源 Key，避免把 cn.aggregate.xxx 误判为源标签。
     """
     known = set(KEY_PRIORITY) | set(KEY_ALIAS) | set(KEY_ALIAS.values())
     keys, dates = [], {}
     text = (text or "").strip()
+
+    # 最新格式：日期 + 实际下载域名（多源只记录下载那家）
+    m = re.match(r"^(\d{8})\.(.+)$", text)
+    if m:
+        d = m.group(1)
+        host = m.group(2).lower()
+        for k in sorted(known, key=len, reverse=True):
+            if k in host:
+                k = norm_key(k)
+                keys.append(k)
+                dates[k] = f"{d[:4]}.{d[4:6]}.{d[6:]}"
+                break
+        return list(dict.fromkeys(keys)), dates
+
+    # 上代格式
     if text.startswith("com.leon."):
         for seg in text[len("com.leon."):].split(".x."):
             m = re.match(r"^([a-z0-9]+)(?:\.(\d{8}))?$", seg)

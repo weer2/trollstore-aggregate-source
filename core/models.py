@@ -11,6 +11,9 @@ import re
 from dataclasses import dataclass, field, asdict
 from typing import List, Dict, Any, Optional
 
+# 没有图标的应用统一使用这张兜底图
+DEFAULT_APP_ICON = "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png"
+
 
 def fingerprint(name: str, bundle_id: str = "", version: str = "") -> str:
     """去重指纹 = 软件标识 + 版本号：同名同版本只留一个，同名不同版本各自保留。
@@ -149,27 +152,39 @@ class AppRecord:
             parts.append(f"{k}·{d}" if d else k)
         return " | ".join(parts)
 
+    @staticmethod
+    def host_from_url(url: str) -> str:
+        """从下载直链提取域名：https://ios.lewsky.top/d/x.ipa -> ios.lewsky.top"""
+        from urllib.parse import urlparse
+        try:
+            host = urlparse(url or "").netloc
+        except Exception:
+            host = ""
+        return host.split("@")[-1].split(":")[0].strip().lower() or "aggregate"
+
     @classmethod
     def build_bundle_id(cls, sources: List[str],
-                        source_dates: Optional[Dict[str, str]] = None) -> str:
-        """生成合法 bundleIdentifier：com.leon.<key>.<yyyymmdd>。
+                        source_dates: Optional[Dict[str, str]] = None,
+                        download_url: str = "") -> str:
+        """bundleIdentifier = <更新日期 yyyymmdd>.<下载链接域名>。
 
-        增强版客户端把 bundleIdentifier 当作 App 唯一标识与本地索引使用，
-        必须是合法反域名（字母/数字/点）。旧值「qlam·2026.11.28 | zgios·…」
-        含 · / 空格 / |，会被按 bundle id 正则校验的客户端整批丢弃，
-        表现为「源已添加但列表空白」。新格式仍完整携带源 Key 与日期，
-        多源用 .x. 分隔，例：com.leon.lewsky.20261128.x.qlam.20261128
+        例：20261122.ios.lewsky.top。命中多个网盘源时只取实际 downloadURL
+        所属那家的域名与日期，不再并列多个源。
         """
-        keys = list(dict.fromkeys(
-            [s.strip() for s in (sources or []) if s and s.strip()]
-        )) or ["aggregate"]
+        host = cls.host_from_url(download_url)
         dates = source_dates or {}
-        parts = []
-        for k in keys:
-            safe = re.sub(r"[^a-z0-9]", "", k.lower()) or "src"
-            d = cls._fmt_date(dates.get(k, "")).replace(".", "")
-            parts.append(f"{safe}.{d}" if d else safe)
-        return "com.leon." + ".x.".join(parts)
+        date_val = ""
+        for k in (sources or []):
+            if k and k.lower() in host:
+                date_val = cls._fmt_date(dates.get(k, ""))
+                break
+        if not date_val:
+            fmt = [cls._fmt_date(v) for v in dates.values()]
+            fmt = [x for x in fmt if x]
+            if fmt:
+                date_val = max(fmt)
+        ymd = date_val.replace(".", "") if date_val else "19700101"
+        return f"{ymd}.{host}"
 
     @classmethod
     def latest_iso_date(cls, source_dates: Optional[Dict[str, str]] = None) -> str:
@@ -200,22 +215,19 @@ class AppRecord:
         return body
 
     def to_altstore_app(self, settings) -> Dict[str, Any]:
-        """转换为巨魔增强版 IPA 源 App 对象（与 ipa.312752.cn/appstore 同构）。
+        """转换为巨魔增强版 IPA 源 App 对象。
 
-        之前精简为 7 字段后客户端列表空白：type / lock / isLanZouCloud /
-        versionDate / tintColor 是客户端解析 UI 所需字段，size 也必须是
-        字符串。这里按参考源格式恢复，仍保持无 identifier / developerName /
-        description / localizedDescription / versions[] 等冗余字段。
+        字段：name / bundleIdentifier / type / version / versionDescription /
+        downloadURL / iconURL / size。按用户要求只保留 type，删除
+        lock / isLanZouCloud / versionDate / tintColor；size 用字符串。
 
-        bundleIdentifier 用合法反域名 com.leon.<源Key>.<日期> 保留来源信息，
-        versionDescription 只保留软件介绍，常用软件介绍留空。
+        bundleIdentifier = <更新日期 yyyymmdd>.<实际下载链接域名>，
+        多源时只显示下载链接所属网盘。versionDescription 只保留软件介绍。
         """
         srcs = list(dict.fromkeys(
             self.all_sources or ([self.source_key] if self.source_key else [])
         ))
-        # 源 Key·日期放进合法 bundle id，避免客户端按 bundle id 校验时整批丢弃
-        bid = self.build_bundle_id(srcs, self.source_dates)
-        vdate = self.latest_iso_date(self.source_dates)
+        bid = self.build_bundle_id(srcs, self.source_dates, self.download_url)
         # versionDescription 只留软件介绍；常用软件介绍留空
         intro = "" if self._is_common_app(self.name) else self.description
         desc = self.build_intro(intro)
@@ -225,13 +237,9 @@ class AppRecord:
             "bundleIdentifier": bid,
             "type": 0,
             "version": self.version or "1.0",
-            "versionDate": vdate,
             "versionDescription": desc,
-            "lock": "0",
             "downloadURL": self.download_url,
-            "isLanZouCloud": "0",
-            "iconURL": self.icon_url,
-            "tintColor": "",
+            "iconURL": self.icon_url or DEFAULT_APP_ICON,
             "size": str(int(self.size or 0)),
         }
 
