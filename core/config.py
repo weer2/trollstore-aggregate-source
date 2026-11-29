@@ -4,7 +4,8 @@
 配置管理模块
 - 六个带密码的 AList 数据源定义（密码由 password_fetcher.py 动态获取）
 - 去重优先级（宅哥 zgios = 1 最高，重复软件以宅哥为准）
-- 网盘 KEY 一律取域名主品牌简称：gfm.zgios.cn→zgios、wp.iosqh.top→iosqh 等
+- 网盘 KEY 一律取域名主品牌简称：gfm.zgios.cn→zgios、pan.qlam.cc→qlam 等
+- jiejingfan / iosqh 两源已按用户要求停用（sites.json enabled=false，不再抓取）
 - 全局参数（超时、并发、输出路径等）
 
 所有配置可通过 config/sites.json / config/settings.json 覆盖。

@@ -2,8 +2,8 @@
  "name": "LEON🍎源",
  "identifier": "cn.aggregate.trollstore.daily",
  "subtitle": "多网盘聚合 · 每日自动同步",
- "message": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-11-29 10:40:16\n📦 应用总数：1798\n🚫 分类剔除 3668 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n📚 来源分布：qlam 1033、zgios 327、iosi 195、lewsky 190、aifeng 29、jiejingfan 24\n💡 描述格式：<源Key>·<日期> | <源Key>·<日期> / <软件介绍>；按最新网盘日期排序",
- "description": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-11-29 10:40:16\n📦 应用总数：1798\n🚫 分类剔除 3668 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n📚 来源分布：qlam 1033、zgios 327、iosi 195、lewsky 190、aifeng 29、jiejingfan 24\n💡 描述格式：<源Key>·<日期> | <源Key>·<日期> / <软件介绍>；按最新网盘日期排序",
+ "message": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-11-29 10:58:13\n📦 应用总数：1774\n🚫 分类剔除 3668 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n📚 来源分布：qlam 1033、zgios 327、iosi 195、lewsky 190、aifeng 29\n💡 描述格式：<源Key>·<日期> | <源Key>·<日期> / <软件介绍>；按最新网盘日期排序",
+ "description": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-11-29 10:58:13\n📦 应用总数：1774\n🚫 分类剔除 3668 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n📚 来源分布：qlam 1033、zgios 327、iosi 195、lewsky 190、aifeng 29\n💡 描述格式：<源Key>·<日期> | <源Key>·<日期> / <软件介绍>；按最新网盘日期排序",
  "website": "https://github.com/weer2/trollstore-aggregate-source",
  "sourceicon": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/assets/logo.png",
  "iconURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/assets/logo.png",
@@ -82,42 +82,6 @@
    "size": 321544399
   },
   {
-   "name": "抖音管替_41.3.0",
-   "bundleIdentifier": "cn.aggregate.331bfe446657",
-   "versionDescription": "jiejingfan·2026.11.26 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "41.3.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E7%AE%A1%E6%9B%BF_41.3.0.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 695869822
-  },
-  {
-   "name": "抖音管替_41.2.01126",
-   "bundleIdentifier": "cn.aggregate.2b3412edb188",
-   "versionDescription": "jiejingfan·2026.11.26 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "41.2.01126",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E7%AE%A1%E6%9B%BF_41.2.01126.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 693291775
-  },
-  {
-   "name": "抖音多开_41.2.01126",
-   "bundleIdentifier": "cn.aggregate.c53082aad397",
-   "versionDescription": "jiejingfan·2026.11.26 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "41.2.01126",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_41.2.01126.ipa",
-   "iconURL": "",
-   "size": 693292207
-  },
-  {
-   "name": "抖音多开 _41.3.0",
-   "bundleIdentifier": "cn.aggregate.b367a59ab1fe",
-   "versionDescription": "jiejingfan·2026.11.26 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "41.3.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80%20_41.3.0.ipa",
-   "iconURL": "",
-   "size": 695869180
-  },
-  {
    "name": "多邻国_7.149.2_解锁会员",
    "bundleIdentifier": "cn.aggregate.a7f885cb93aa",
    "versionDescription": "qlam·2026.11.26 / 火遍全球的语言学习APP：多邻国Duolingo！5亿用户的选择",
@@ -190,24 +154,6 @@
    "size": 343170920
   },
   {
-   "name": "抖音管替_41.2.0",
-   "bundleIdentifier": "cn.aggregate.9316ee6615a7",
-   "versionDescription": "jiejingfan·2026.11.25 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "41.2.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E7%AE%A1%E6%9B%BF_41.2.0.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 682312025
-  },
-  {
-   "name": "抖音多开_41.2.0",
-   "bundleIdentifier": "cn.aggregate.6817c9685ba1",
-   "versionDescription": "jiejingfan·2026.11.25 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "41.2.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_41.2.0.ipa",
-   "iconURL": "",
-   "size": 682312088
-  },
-  {
    "name": "twoyi两仪_1.2.6（940）",
    "bundleIdentifier": "cn.aggregate.twoyi",
    "versionDescription": "lewsky·2026.11.25",
@@ -219,7 +165,7 @@
   {
    "name": "TikTok_47.8.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.11.25 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.11.25",
    "version": "47.8.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_47.8.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -291,7 +237,7 @@
   {
    "name": "快手_14.10.30_单指双击",
    "bundleIdentifier": "cn.aggregate.6bf82f263ebf",
-   "versionDescription": "lewsky·2026.11.23 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "lewsky·2026.11.23",
    "version": "14.10.30",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/%E5%BF%AB%E6%89%8B_14.10.30_%E5%8D%95%E6%8C%87%E5%8F%8C%E5%87%BB.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -300,7 +246,7 @@
   {
    "name": "小红书_9.55",
    "bundleIdentifier": "cn.aggregate.a1228e1a0c17",
-   "versionDescription": "zgios·2026.11.21 | lewsky·2026.11.23 | qlam·2026.11.18 / 小红书——生活方式分享社区。",
+   "versionDescription": "zgios·2026.11.21 | lewsky·2026.11.23 | qlam·2026.11.18",
    "version": "9.55",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -336,7 +282,7 @@
   {
    "name": "YouTube_21.47.6_iOS17+_设置",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "lewsky·2026.11.23 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "lewsky·2026.11.23",
    "version": "21.47.6",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/YouTube_21.47.6_iOS17%2B_%E8%AE%BE%E7%BD%AE.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -354,7 +300,7 @@
   {
    "name": "Instagram_456.0_iOS16.3+_长按导航栏首页按钮",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "lewsky·2026.11.23 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "lewsky·2026.11.23",
    "version": "456.0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Instagram_456.0_iOS16.3%2B_%E9%95%BF%E6%8C%89%E5%AF%BC%E8%88%AA%E6%A0%8F%E9%A6%96%E9%A1%B5%E6%8C%89%E9%92%AE.ipa.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -417,7 +363,7 @@
   {
    "name": "抖音pro_41.2.0",
    "bundleIdentifier": "cn.aggregate.dbf1ca01857c",
-   "versionDescription": "zgios·2026.11.21 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
+   "versionDescription": "zgios·2026.11.21",
    "version": "41.2.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_41.2.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
@@ -426,7 +372,7 @@
   {
    "name": "抖音_41.2.0",
    "bundleIdentifier": "cn.aggregate.14ba616a96c4",
-   "versionDescription": "zgios·2026.11.21 | qlam·2026.11.18 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "zgios·2026.11.21 | qlam·2026.11.18",
    "version": "41.2.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.2.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -462,7 +408,7 @@
   {
    "name": "YouTube_21.46.3",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "zgios·2026.11.21 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "zgios·2026.11.21",
    "version": "21.46.3",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.46.3.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -624,7 +570,7 @@
   {
    "name": "YouTube Music_9.46.3_iOS16+_设置",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "lewsky·2026.11.18 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "lewsky·2026.11.18",
    "version": "9.46.3",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/YouTube%20Music_9.46.3_iOS16%2B_%E8%AE%BE%E7%BD%AE.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -876,7 +822,7 @@
   {
    "name": "闲鱼_7.29.10",
    "bundleIdentifier": "cn.aggregate.2d97f0d7690b",
-   "versionDescription": "zgios·2026.11.12 / 官方砸壳，分身版",
+   "versionDescription": "zgios·2026.11.12",
    "version": "7.29.10",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E9%97%B2%E9%B1%BC_7.29.10.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -885,7 +831,7 @@
   {
    "name": "网易云音乐_9.6.20",
    "bundleIdentifier": "cn.aggregate.4a7bc8a11c92",
-   "versionDescription": "zgios·2026.11.12 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "zgios·2026.11.12",
    "version": "9.6.20",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.6.20.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -966,7 +912,7 @@
   {
    "name": "TikTok_47.7.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.11.12 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.11.12",
    "version": "47.7.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_47.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -975,7 +921,7 @@
   {
    "name": "QQ_9.3.85",
    "bundleIdentifier": "cn.aggregate.6d590092a886",
-   "versionDescription": "zgios·2026.11.12 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "zgios·2026.11.12",
    "version": "9.3.85",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ_9.3.85.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -1092,7 +1038,7 @@
   {
    "name": "企业微信_5.0.15",
    "bundleIdentifier": "cn.aggregate.d430fc519ce1",
-   "versionDescription": "zgios·2026.11.10 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.11.10",
    "version": "5.0.15",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.15.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
@@ -1137,7 +1083,7 @@
   {
    "name": "抖音pro_41.0.0",
    "bundleIdentifier": "cn.aggregate.84bc8b8c39d4",
-   "versionDescription": "zgios·2026.11.09 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
+   "versionDescription": "zgios·2026.11.09",
    "version": "41.0.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_41.0.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
@@ -1146,7 +1092,7 @@
   {
    "name": "抖音_41.0.0",
    "bundleIdentifier": "cn.aggregate.b9332be39b9f",
-   "versionDescription": "zgios·2026.11.09 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "zgios·2026.11.09",
    "version": "41.0.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -1155,7 +1101,7 @@
   {
    "name": "小红书_9.54",
    "bundleIdentifier": "cn.aggregate.979ba0957f5d",
-   "versionDescription": "zgios·2026.11.09 / 小红书——生活方式分享社区。",
+   "versionDescription": "zgios·2026.11.09",
    "version": "9.54",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.54.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -1227,7 +1173,7 @@
   {
    "name": "小红书_9.53",
    "bundleIdentifier": "cn.aggregate.8fbfa5b2060c",
-   "versionDescription": "iosi·2026.11.03 | qlam·2026.11.06 / 小红书——生活方式分享社区。",
+   "versionDescription": "iosi·2026.11.03 | qlam·2026.11.06",
    "version": "9.53",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.53.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -1245,7 +1191,7 @@
   {
    "name": "TikTok_47.6.0_设置",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "lewsky·2026.11.05 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "lewsky·2026.11.05",
    "version": "47.6.0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/TikTok_47.6.0_%E8%AE%BE%E7%BD%AE.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -1263,7 +1209,7 @@
   {
    "name": "QQ_9.3.80_设置",
    "bundleIdentifier": "cn.aggregate.958b65867855",
-   "versionDescription": "lewsky·2026.11.05 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "lewsky·2026.11.05",
    "version": "9.3.80",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/QQ_9.3.80_%E8%AE%BE%E7%BD%AE.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -1362,7 +1308,7 @@
   {
    "name": "快手_14.9.30",
    "bundleIdentifier": "cn.aggregate.0716e0d73e4c",
-   "versionDescription": "iosi·2026.11.03 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "iosi·2026.11.03",
    "version": "14.9.30",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BF%AB%E6%89%8B_14.9.30.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -1506,7 +1452,7 @@
   {
    "name": "TikTok_47.5.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.10.31 | qlam·2026.11.03 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.10.31 | qlam·2026.11.03",
    "version": "47.5.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_47.5.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -1992,7 +1938,7 @@
   {
    "name": "小红书_9.52",
    "bundleIdentifier": "cn.aggregate.015a7c977c29",
-   "versionDescription": "zgios·2026.10.30 | iosi·2026.11.01 / 小红书——生活方式分享社区。",
+   "versionDescription": "zgios·2026.10.30 | iosi·2026.11.01",
    "version": "9.52",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.52.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -2037,7 +1983,7 @@
   {
    "name": "Facebook_585.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "iosi·2026.11.01 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "iosi·2026.11.01",
    "version": "585.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_585.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -2073,7 +2019,7 @@
   {
    "name": "抖音pro_40.9.0",
    "bundleIdentifier": "cn.aggregate.041692494f30",
-   "versionDescription": "zgios·2026.10.30 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
+   "versionDescription": "zgios·2026.10.30",
    "version": "40.9.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_40.9.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
@@ -2082,7 +2028,7 @@
   {
    "name": "抖音_40.9.0",
    "bundleIdentifier": "cn.aggregate.fc32b8f0ed67",
-   "versionDescription": "zgios·2026.10.30 | iosi·2026.10.29 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "zgios·2026.10.30 | iosi·2026.10.29",
    "version": "40.9.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_40.9.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -2100,7 +2046,7 @@
   {
    "name": "企业微信_5.0.13",
    "bundleIdentifier": "cn.aggregate.8f40808e0f7f",
-   "versionDescription": "zgios·2026.10.30 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.10.30",
    "version": "5.0.13",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.13.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
@@ -2109,7 +2055,7 @@
   {
    "name": "YouTube_21.42.4",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "zgios·2026.10.30 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "zgios·2026.10.30",
    "version": "21.42.4",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.42.4.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -2118,7 +2064,7 @@
   {
    "name": "TikTok_47.4.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2026.10.30 | qlam·2026.10.22 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2026.10.30 | qlam·2026.10.22",
    "version": "47.4.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_47.4.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -2127,7 +2073,7 @@
   {
    "name": "Facebook_584.1.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "zgios·2026.10.30 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "zgios·2026.10.30",
    "version": "584.1.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_584.1.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -2190,7 +2136,7 @@
   {
    "name": "抖音40.6.0 图层 2.6.2",
    "bundleIdentifier": "cn.aggregate.ef321abbca22",
-   "versionDescription": "iosi·2026.10.28 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "iosi·2026.10.28",
    "version": "2.6.2",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B340.6.0%20%E5%9B%BE%E5%B1%82%202.6.2.ipa",
    "iconURL": "",
@@ -2199,7 +2145,7 @@
   {
    "name": "微信_8.0.80_多开",
    "bundleIdentifier": "cn.aggregate.ffa5d49ae9f8",
-   "versionDescription": "iosi·2026.10.28 | qlam·2026.10.24 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "iosi·2026.10.28 | qlam·2026.10.24",
    "version": "8.0.80",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1_8.0.80_%E5%A4%9A%E5%BC%80.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2208,7 +2154,7 @@
   {
    "name": "微信_8.0.78(qy1)",
    "bundleIdentifier": "cn.aggregate.fbf0d6aade6b",
-   "versionDescription": "zgios·2026.10.13 | iosi·2026.10.28 | qlam·2026.09.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.10.13 | iosi·2026.10.28 | qlam·2026.09.08",
    "version": "8.0.78",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.78%28qy1%29.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2217,7 +2163,7 @@
   {
    "name": "微信_8.0.76(1)",
    "bundleIdentifier": "cn.aggregate.9f0919032154",
-   "versionDescription": "zgios·2026.06.30 | iosi·2026.10.28 | qlam·2026.08.22 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.06.30 | iosi·2026.10.28 | qlam·2026.08.22",
    "version": "8.0.76",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.76%281%29.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2226,7 +2172,7 @@
   {
    "name": "微信_8.0.75(wx)",
    "bundleIdentifier": "cn.aggregate.f3171a82f86d",
-   "versionDescription": "zgios·2026.07.27 | iosi·2026.10.28 | qlam·2026.06.14 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.07.27 | iosi·2026.10.28 | qlam·2026.06.14",
    "version": "8.0.75",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.75%28wx%29.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2235,7 +2181,7 @@
   {
    "name": "微信_8.0.73qy",
    "bundleIdentifier": "cn.aggregate.fd1a06eaedc3",
-   "versionDescription": "zgios·2026.05.15 | iosi·2026.10.28 | qlam·2026.05.24 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.05.15 | iosi·2026.10.28 | qlam·2026.05.24",
    "version": "8.0.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.73qy.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2244,7 +2190,7 @@
   {
    "name": "微信_8.0.71(1)",
    "bundleIdentifier": "cn.aggregate.b5cd7c39dd5c",
-   "versionDescription": "zgios·2026.04.19 | iosi·2026.10.28 | qlam·2026.05.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.04.19 | iosi·2026.10.28 | qlam·2026.05.08",
    "version": "8.0.71",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.71%281%29.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2253,7 +2199,7 @@
   {
    "name": "微信_8.0.70",
    "bundleIdentifier": "cn.aggregate.3da129dfb433",
-   "versionDescription": "zgios·2026.04.07 | iosi·2026.10.28 | qlam·2026.03.23 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.04.07 | iosi·2026.10.28 | qlam·2026.03.23",
    "version": "8.0.70",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%B7%A8%E9%AD%94%E5%A4%9A%E5%BC%80%E6%9C%89%E6%8E%A8%E9%80%81%E7%89%88%E5%BE%AE%E4%BF%A1/%E5%BE%AE%E4%BF%A1_8.0.70.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2262,7 +2208,7 @@
   {
    "name": "微信_8.0.69_多合一官替",
    "bundleIdentifier": "cn.aggregate.d0dee9746d53",
-   "versionDescription": "zgios·2026.03.04 | iosi·2026.10.28 | qlam·2026.03.24 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.03.04 | iosi·2026.10.28 | qlam·2026.03.24",
    "version": "8.0.69",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.69_%E5%A4%9A%E5%90%88%E4%B8%80%E5%AE%98%E6%9B%BF.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2271,7 +2217,7 @@
   {
    "name": "微信_8.0.68_多开",
    "bundleIdentifier": "cn.aggregate.21dd31ac33ca",
-   "versionDescription": "iosi·2026.10.28 | qlam·2026.01.17 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "iosi·2026.10.28 | qlam·2026.01.17",
    "version": "8.0.68",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1_8.0.68_%E5%A4%9A%E5%BC%80.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2280,7 +2226,7 @@
   {
    "name": "微信_8.0.67",
    "bundleIdentifier": "cn.aggregate.ff42ea1e29df",
-   "versionDescription": "zgios·2026.03.17 | iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.03.17 | iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.67",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.67.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2289,7 +2235,7 @@
   {
    "name": "微信_8.0.66",
    "bundleIdentifier": "cn.aggregate.a919377f5255",
-   "versionDescription": "zgios·2025.12.08 | iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.12.08 | iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.66",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.66.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2298,7 +2244,7 @@
   {
    "name": "微信_8.0.65多开",
    "bundleIdentifier": "cn.aggregate.aae58d783406",
-   "versionDescription": "iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.65",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1_8.0.65%E5%A4%9A%E5%BC%80.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2307,7 +2253,7 @@
   {
    "name": "微信_8.0.64(xv)",
    "bundleIdentifier": "cn.aggregate.e0e74a81fb3f",
-   "versionDescription": "zgios·2025.10.25 | iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.10.25 | iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.64",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.64%28xv%29.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2316,7 +2262,7 @@
   {
    "name": "微信_8.0.63",
    "bundleIdentifier": "cn.aggregate.62443bd252a2",
-   "versionDescription": "zgios·2025.10.19 | iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.10.19 | iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.63",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.63.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2325,7 +2271,7 @@
   {
    "name": "微信_8.0.62_20260113_141309",
    "bundleIdentifier": "cn.aggregate.6f98bd057293",
-   "versionDescription": "zgios·2025.08.16 | iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.08.16 | iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.62",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.62_20260113_141309.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2334,7 +2280,7 @@
   {
    "name": "微信_8.0.61骰子连发",
    "bundleIdentifier": "cn.aggregate.d163bd2e2d87",
-   "versionDescription": "zgios·2025.10.16 | iosi·2026.10.28 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.10.16 | iosi·2026.10.28 | qlam·2026.01.08",
    "version": "8.0.61",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.61%E9%AA%B0%E5%AD%90%E8%BF%9E%E5%8F%91.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -2343,7 +2289,7 @@
   {
    "name": "小红书_9.51.1_图层2.6.2",
    "bundleIdentifier": "cn.aggregate.8a082c9291c7",
-   "versionDescription": "iosi·2026.10.28 / 小红书——生活方式分享社区。",
+   "versionDescription": "iosi·2026.10.28",
    "version": "9.51.1",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.51.1_%E5%9B%BE%E5%B1%822.6.2.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -2379,7 +2325,7 @@
   {
    "name": "Twitter_12.35",
    "bundleIdentifier": "cn.aggregate.twitter",
-   "versionDescription": "zgios·2026.10.25 / Twitter / X——全球实时社交媒体平台。",
+   "versionDescription": "zgios·2026.10.25",
    "version": "12.35",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.35.ipa",
    "iconURL": "",
@@ -2406,7 +2352,7 @@
   {
    "name": "抖音_40.8.0_纯净版",
    "bundleIdentifier": "cn.aggregate.cb2b47fca274",
-   "versionDescription": "qlam·2026.10.22 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.10.22",
    "version": "40.8.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_40.8.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -2415,7 +2361,7 @@
   {
    "name": "快手_14.9.10_优化增强",
    "bundleIdentifier": "cn.aggregate.bdd9f2312a0a",
-   "versionDescription": "qlam·2026.10.22 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.10.22",
    "version": "14.9.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.9.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -2514,7 +2460,7 @@
   {
    "name": "QQ_9.3.75",
    "bundleIdentifier": "cn.aggregate.f600148887e4",
-   "versionDescription": "zgios·2026.10.19 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "zgios·2026.10.19",
    "version": "9.3.75",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ_9.3.75.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -2532,7 +2478,7 @@
   {
    "name": "抖音_40.7.0(1)",
    "bundleIdentifier": "cn.aggregate.39cb860a3e08",
-   "versionDescription": "zgios·2026.10.17 | qlam·2026.10.18 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "zgios·2026.10.17 | qlam·2026.10.18",
    "version": "40.7.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_40.7.0%281%29.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -2541,7 +2487,7 @@
   {
    "name": "小红书_9.51_去水印+液态玻璃",
    "bundleIdentifier": "cn.aggregate.b0f665721481",
-   "versionDescription": "qlam·2026.10.18 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2026.10.18",
    "version": "9.51",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.51_%E5%8E%BB%E6%B0%B4%E5%8D%B0%2B%E6%B6%B2%E6%80%81%E7%8E%BB%E7%92%83.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -2550,7 +2496,7 @@
   {
    "name": "抖音pro_40.7.0",
    "bundleIdentifier": "cn.aggregate.a1ebc4b2eb66",
-   "versionDescription": "zgios·2026.10.17 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
+   "versionDescription": "zgios·2026.10.17",
    "version": "40.7.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_40.7.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
@@ -2559,7 +2505,7 @@
   {
    "name": "小红书_9.50.1",
    "bundleIdentifier": "cn.aggregate.b4e552a2100d",
-   "versionDescription": "zgios·2026.10.17 / 小红书——生活方式分享社区。",
+   "versionDescription": "zgios·2026.10.17",
    "version": "9.50.1",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.50.1.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -2622,7 +2568,7 @@
   {
    "name": "企业微信_5.0.12",
    "bundleIdentifier": "cn.aggregate.01f598c9fcf1",
-   "versionDescription": "zgios·2026.10.14 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.10.14",
    "version": "5.0.12",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.12.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
@@ -2685,7 +2631,7 @@
   {
    "name": "TikTok_47.1.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.10.13 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.10.13",
    "version": "47.1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_47.1.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -2766,7 +2712,7 @@
   {
    "name": "网易云音乐_9.6.07_解锁会员",
    "bundleIdentifier": "cn.aggregate.2b6d847b4a86",
-   "versionDescription": "qlam·2026.10.11 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.10.11",
    "version": "9.6.07",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.6.07_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -2820,7 +2766,7 @@
   {
    "name": "闲鱼_7.28.50",
    "bundleIdentifier": "cn.aggregate.92af7f82e74a",
-   "versionDescription": "zgios·2026.10.08 / 官方砸壳，分身版",
+   "versionDescription": "zgios·2026.10.08",
    "version": "7.28.50",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E9%97%B2%E9%B1%BC_7.28.50.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -2838,7 +2784,7 @@
   {
    "name": "百度网盘_13.34.5",
    "bundleIdentifier": "cn.aggregate.8f17e5669059",
-   "versionDescription": "zgios·2026.10.08 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "zgios·2026.10.08",
    "version": "13.34.5",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.34.5.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -2847,7 +2793,7 @@
   {
    "name": "快手_14.8.40",
    "bundleIdentifier": "cn.aggregate.6099a43cc6ee",
-   "versionDescription": "zgios·2026.10.08 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "zgios·2026.10.08",
    "version": "14.8.40",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BF%AB%E6%89%8B_14.8.40.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -2865,7 +2811,7 @@
   {
    "name": "Twitter_12.31.1",
    "bundleIdentifier": "cn.aggregate.twitter",
-   "versionDescription": "zgios·2026.10.08 / Twitter / X——全球实时社交媒体平台。",
+   "versionDescription": "zgios·2026.10.08",
    "version": "12.31.1",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.31.1.ipa",
    "iconURL": "",
@@ -2883,7 +2829,7 @@
   {
    "name": "QQ_9.3.70",
    "bundleIdentifier": "cn.aggregate.be287ced49fd",
-   "versionDescription": "zgios·2026.10.08 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "zgios·2026.10.08",
    "version": "9.3.70",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ_9.3.70.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -2937,7 +2883,7 @@
   {
    "name": "支付宝_12.12.30",
    "bundleIdentifier": "cn.aggregate.2f031825a63d",
-   "versionDescription": "zgios·2026.10.05 / 支付宝——蚂蚁集团移动支付与生活服务平台，支持付款、理财、缴费与城市服务。",
+   "versionDescription": "zgios·2026.10.05",
    "version": "12.12.30",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%94%AF%E4%BB%98%E5%AE%9D_12.12.30.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231110/715333fdda09c354c3a662122af07997.png",
@@ -2946,7 +2892,7 @@
   {
    "name": "小红书_9.49",
    "bundleIdentifier": "cn.aggregate.c978e185ea9f",
-   "versionDescription": "zgios·2026.10.05 / 小红书——生活方式分享社区。",
+   "versionDescription": "zgios·2026.10.05",
    "version": "9.49",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.49.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -3018,7 +2964,7 @@
   {
    "name": "闲鱼_7.28.30",
    "bundleIdentifier": "cn.aggregate.f5fe6855b0bf",
-   "versionDescription": "zgios·2026.09.28 / 官方砸壳，分身版",
+   "versionDescription": "zgios·2026.09.28",
    "version": "7.28.30",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E9%97%B2%E9%B1%BC_7.28.30.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -3117,7 +3063,7 @@
   {
    "name": "百度网盘_13.34.0_解锁会员_除了下载加速完全加速外，其他会员功能基本都解锁了",
    "bundleIdentifier": "cn.aggregate.ad99fb2cc4bd",
-   "versionDescription": "qlam·2026.09.25 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "qlam·2026.09.25",
    "version": "13.34.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.34.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%99%A4%E4%BA%86%E4%B8%8B%E8%BD%BD%E5%8A%A0%E9%80%9F%E5%AE%8C%E5%85%A8%E5%8A%A0%E9%80%9F%E5%A4%96%EF%BC%8C%E5%85%B6%E4%BB%96%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD%E5%9F%BA%E6%9C%AC%E9%83%BD%E8%A7%A3%E9%94%81%E4%BA%86.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -3144,7 +3090,7 @@
   {
    "name": "抖音pro_40.5.0",
    "bundleIdentifier": "cn.aggregate.05d073d14706",
-   "versionDescription": "zgios·2026.09.23 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
+   "versionDescription": "zgios·2026.09.23",
    "version": "40.5.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_40.5.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
@@ -3153,7 +3099,7 @@
   {
    "name": "抖音_40.5.0",
    "bundleIdentifier": "cn.aggregate.b85232bfc140",
-   "versionDescription": "zgios·2026.09.23 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "zgios·2026.09.23",
    "version": "40.5.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_40.5.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -3162,7 +3108,7 @@
   {
    "name": "TikTok_47.0.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.09.23 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.09.23",
    "version": "47.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_47.0.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -3180,7 +3126,7 @@
   {
    "name": "小红书_9.47.2",
    "bundleIdentifier": "cn.aggregate.db1708918cae",
-   "versionDescription": "zgios·2026.09.22 / 小红书——生活方式分享社区。",
+   "versionDescription": "zgios·2026.09.22",
    "version": "9.47.2",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.47.2.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -3189,7 +3135,7 @@
   {
    "name": "TikTok_46.9.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2026.09.22 | qlam·2026.09.18 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2026.09.22 | qlam·2026.09.18",
    "version": "46.9.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_46.9.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -3198,7 +3144,7 @@
   {
    "name": "快手_14.8.30_优化增强_APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.c688d9a19f70",
-   "versionDescription": "qlam·2026.09.21 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.09.21",
    "version": "14.8.30",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.8.30_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -3234,7 +3180,7 @@
   {
    "name": "微信_wx8.0.78",
    "bundleIdentifier": "cn.aggregate.813936bd7db8",
-   "versionDescription": "zgios·2026.09.19 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.09.19",
    "version": "8.0.78",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_wx8.0.78.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -3243,7 +3189,7 @@
   {
    "name": "微信_qy8.0.78",
    "bundleIdentifier": "cn.aggregate.20fb8256c76a",
-   "versionDescription": "zgios·2026.09.19 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.09.19",
    "version": "8.0.78",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_qy8.0.78.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -3261,7 +3207,7 @@
   {
    "name": "支付宝_12.12.26",
    "bundleIdentifier": "cn.aggregate.216dc49eda97",
-   "versionDescription": "zgios·2026.09.18 / 支付宝——蚂蚁集团移动支付与生活服务平台，支持付款、理财、缴费与城市服务。",
+   "versionDescription": "zgios·2026.09.18",
    "version": "12.12.26",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%94%AF%E4%BB%98%E5%AE%9D_12.12.26.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231110/715333fdda09c354c3a662122af07997.png",
@@ -3387,7 +3333,7 @@
   {
    "name": "微信计算_8.0.78",
    "bundleIdentifier": "cn.aggregate.7dc1401db5f7",
-   "versionDescription": "zgios·2026.09.15 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "8.0.78",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1%E8%AE%A1%E7%AE%97_8.0.78.ipa",
    "iconURL": "",
@@ -3396,7 +3342,7 @@
   {
    "name": "微信_纯净8.0.78",
    "bundleIdentifier": "cn.aggregate.519c39355eae",
-   "versionDescription": "zgios·2026.09.15 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "8.0.78",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_%E7%BA%AF%E5%87%808.0.78.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -3405,7 +3351,7 @@
   {
    "name": "微信_凡8.0.78",
    "bundleIdentifier": "cn.aggregate.0fcdd3f97651",
-   "versionDescription": "zgios·2026.09.15 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "8.0.78",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_%E5%87%A18.0.78.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -3414,7 +3360,7 @@
   {
    "name": "企业微信_5.0.11",
    "bundleIdentifier": "cn.aggregate.98d7db01788b",
-   "versionDescription": "zgios·2026.09.15 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "5.0.11",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.11.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
@@ -3423,7 +3369,7 @@
   {
    "name": "‎WhatsApp_26.35.74",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.09.15 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "26.35.74",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.35.74.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -3450,7 +3396,7 @@
   {
    "name": "WhatsApp Business_26.35.74",
    "bundleIdentifier": "cn.aggregate.whatsappbusiness",
-   "versionDescription": "zgios·2026.09.15 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "26.35.74",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.35.74.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -3468,7 +3414,7 @@
   {
    "name": "QQ+_9.3.60@com.tencent.mqq",
    "bundleIdentifier": "com.tencent.mqq.ipa",
-   "versionDescription": "zgios·2026.09.15 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "zgios·2026.09.15",
    "version": "9.3.60",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ%2B_9.3.60%40com.tencent.mqq.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -3567,7 +3513,7 @@
   {
    "name": "百度网盘_13.32.2_解锁会员_解锁部分会员功能",
    "bundleIdentifier": "cn.aggregate.c3925b391313",
-   "versionDescription": "qlam·2026.09.12 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "qlam·2026.09.12",
    "version": "13.32.2",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.32.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E8%A7%A3%E9%94%81%E9%83%A8%E5%88%86%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -3603,7 +3549,7 @@
   {
    "name": "TikTok_46.8.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.09.11 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.09.11",
    "version": "46.8.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_46.8.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -3639,7 +3585,7 @@
   {
    "name": "网易云音乐_9.5.90_解锁会员_所有VIP音乐可听，不会显示会员标志，仅对接口做处理",
    "bundleIdentifier": "cn.aggregate.dcd80d028af5",
-   "versionDescription": "qlam·2026.09.10 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.09.10",
    "version": "9.5.90",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.90_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%89%80%E6%9C%89VIP%E9%9F%B3%E4%B9%90%E5%8F%AF%E5%90%AC%EF%BC%8C%E4%B8%8D%E4%BC%9A%E6%98%BE%E7%A4%BA%E4%BC%9A%E5%91%98%E6%A0%87%E5%BF%97%EF%BC%8C%E4%BB%85%E5%AF%B9%E6%8E%A5%E5%8F%A3%E5%81%9A%E5%A4%84%E7%90%86.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -3738,7 +3684,7 @@
   {
    "name": "TikTok_46.7.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.09.07 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.09.07",
    "version": "46.7.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_46.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -3945,7 +3891,7 @@
   {
    "name": "YouTube_21.34.3",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "zgios·2026.09.01 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "zgios·2026.09.01",
    "version": "21.34.3",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.34.3.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -4062,7 +4008,7 @@
   {
    "name": "YouTube_21.33.6_Plus_iOS16+",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "lewsky·2026.08.30 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "lewsky·2026.08.30",
    "version": "21.33.6",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/YouTube_21.33.6_Plus_iOS16%2B.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -4071,7 +4017,7 @@
   {
    "name": "抖音_40.2.0纯净版",
    "bundleIdentifier": "cn.aggregate.1091cf3e1ba6",
-   "versionDescription": "qlam·2026.08.28 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.08.28",
    "version": "40.2.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_40.2.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -4080,7 +4026,7 @@
   {
    "name": "TikTok_46.6.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.08.28 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.08.28",
    "version": "46.6.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_46.6.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -4125,7 +4071,7 @@
   {
    "name": "闲鱼_7.27.90",
    "bundleIdentifier": "cn.aggregate.7ff7bd52cb1d",
-   "versionDescription": "lewsky·2026.08.27 / 官方砸壳，分身版",
+   "versionDescription": "lewsky·2026.08.27",
    "version": "7.27.90",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/%E9%97%B2%E9%B1%BC_7.27.90.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -4251,7 +4197,7 @@
   {
    "name": "抖音_40.1.0_纯净版",
    "bundleIdentifier": "cn.aggregate.8cf76cf7c52c",
-   "versionDescription": "qlam·2026.08.22 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.08.22",
    "version": "40.1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_40.1.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -4260,7 +4206,7 @@
   {
    "name": "快手_14.7.20_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.a01558c64b99",
-   "versionDescription": "qlam·2026.08.22 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.08.22",
    "version": "14.7.20",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.7.20_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -4350,7 +4296,7 @@
   {
    "name": "快手_14.7.10",
    "bundleIdentifier": "cn.aggregate.c37706d50d19",
-   "versionDescription": "zgios·2026.08.17 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "zgios·2026.08.17",
    "version": "14.7.10",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BF%AB%E6%89%8B_14.7.10.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -4494,7 +4440,7 @@
   {
    "name": "百度网盘_13.31.0_优化增强_解锁部分会员功能",
    "bundleIdentifier": "cn.aggregate.11af5941a39e",
-   "versionDescription": "qlam·2026.08.12 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "qlam·2026.08.12",
    "version": "13.31.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.31.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E8%A7%A3%E9%94%81%E9%83%A8%E5%88%86%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -4584,7 +4530,7 @@
   {
    "name": "支付宝_12.12.12_自动能量修改步数等",
    "bundleIdentifier": "cn.aggregate.5c714c882efe",
-   "versionDescription": "qlam·2026.08.10 / 支付宝——蚂蚁集团移动支付与生活服务平台，支持付款、理财、缴费与城市服务。",
+   "versionDescription": "qlam·2026.08.10",
    "version": "12.12.12",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%94%AF%E4%BB%98%E5%AE%9D_12.12.12_%E8%87%AA%E5%8A%A8%E8%83%BD%E9%87%8F%E4%BF%AE%E6%94%B9%E6%AD%A5%E6%95%B0%E7%AD%89.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231110/715333fdda09c354c3a662122af07997.png",
@@ -4665,7 +4611,7 @@
   {
    "name": "网易云音乐_9.5.67_解锁会员_所有VIP音乐可听，不会显示会员标志，仅对接口做处理",
    "bundleIdentifier": "cn.aggregate.8fe4f2b99393",
-   "versionDescription": "qlam·2026.08.08 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.08.08",
    "version": "9.5.67",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.67_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%89%80%E6%9C%89VIP%E9%9F%B3%E4%B9%90%E5%8F%AF%E5%90%AC%EF%BC%8C%E4%B8%8D%E4%BC%9A%E6%98%BE%E7%A4%BA%E4%BC%9A%E5%91%98%E6%A0%87%E5%BF%97%EF%BC%8C%E4%BB%85%E5%AF%B9%E6%8E%A5%E5%8F%A3%E5%81%9A%E5%A4%84%E7%90%86.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -4710,7 +4656,7 @@
   {
    "name": "抖音_39.9.0_纯净版",
    "bundleIdentifier": "cn.aggregate.540a00b71303",
-   "versionDescription": "qlam·2026.08.08 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.08.08",
    "version": "39.9.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_39.9.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -4728,7 +4674,7 @@
   {
    "name": "‎WhatsApp_26.30.76",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.08.08 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.08.08",
    "version": "26.30.76",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.30.76.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -4737,7 +4683,7 @@
   {
    "name": "wps office_12.2.1",
    "bundleIdentifier": "cn.aggregate.wpsoffice",
-   "versionDescription": "zgios·2026.08.08 | qlam·2026.08.02 / WPS Office——金山办公套件，支持文档/表格/PPT 编辑。",
+   "versionDescription": "zgios·2026.08.08 | qlam·2026.08.02",
    "version": "12.2.1",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/wps%20office_12.2.1.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240523/e05c0763ecdcb1826b7ef3dc9d39931c.png",
@@ -4746,7 +4692,7 @@
   {
    "name": "YouTube_21.30.5",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "zgios·2026.08.08 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "zgios·2026.08.08",
    "version": "21.30.5",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.30.5.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -4755,7 +4701,7 @@
   {
    "name": "WhatsApp Business_26.30.77",
    "bundleIdentifier": "cn.aggregate.whatsappbusiness",
-   "versionDescription": "zgios·2026.08.08 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.08.08",
    "version": "26.30.77",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.30.77.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -4773,7 +4719,7 @@
   {
    "name": "TikTok_46.3.0_支持保存视频、去广告、自动下一条、纯净模式_20260815_015846",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.08.08 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.08.08",
    "version": "46.3.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_46.3.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F_20260815_015846.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -4872,7 +4818,7 @@
   {
    "name": "网易云音乐_9.5.55",
    "bundleIdentifier": "cn.aggregate.1aa59fcdfe49",
-   "versionDescription": "zgios·2026.08.03 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "zgios·2026.08.03",
    "version": "9.5.55",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.55.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -4881,7 +4827,7 @@
   {
    "name": "百度网盘_13.30.0",
    "bundleIdentifier": "cn.aggregate.eb9ff50de9d1",
-   "versionDescription": "zgios·2026.08.03 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "zgios·2026.08.03",
    "version": "13.30.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.30.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -4917,7 +4863,7 @@
   {
    "name": "快手_14.6.50_优化增强_APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.baac8371737f",
-   "versionDescription": "qlam·2026.08.03 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.08.03",
    "version": "14.6.50",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.6.50_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -4944,7 +4890,7 @@
   {
    "name": "‎WhatsApp_26.29.73",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.08.03 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.08.03",
    "version": "26.29.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.29.73.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -4953,7 +4899,7 @@
   {
    "name": "YouTube Music_9.30.2",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "zgios·2026.08.03 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "zgios·2026.08.03",
    "version": "9.30.2",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_9.30.2.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -5088,7 +5034,7 @@
   {
    "name": "网易云音乐_9.5.60_解锁会员_所有VIP音乐可听，不会显示会员标志，仅对接口做处理",
    "bundleIdentifier": "cn.aggregate.cc28d3b13983",
-   "versionDescription": "qlam·2026.07.30 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.07.30",
    "version": "9.5.60",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.60_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%89%80%E6%9C%89VIP%E9%9F%B3%E4%B9%90%E5%8F%AF%E5%90%AC%EF%BC%8C%E4%B8%8D%E4%BC%9A%E6%98%BE%E7%A4%BA%E4%BC%9A%E5%91%98%E6%A0%87%E5%BF%97%EF%BC%8C%E4%BB%85%E5%AF%B9%E6%8E%A5%E5%8F%A3%E5%81%9A%E5%A4%84%E7%90%86.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -5106,7 +5052,7 @@
   {
    "name": "微信_凡8.0.75",
    "bundleIdentifier": "cn.aggregate.2c749c1fd7ff",
-   "versionDescription": "zgios·2026.07.30 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.07.30",
    "version": "8.0.75",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_%E5%87%A18.0.75.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -5115,7 +5061,7 @@
   {
    "name": "Twitter_12.11",
    "bundleIdentifier": "cn.aggregate.twitter",
-   "versionDescription": "zgios·2026.07.30 / Twitter / X——全球实时社交媒体平台。",
+   "versionDescription": "zgios·2026.07.30",
    "version": "12.11",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.11.ipa",
    "iconURL": "",
@@ -5124,7 +5070,7 @@
   {
    "name": "TikTok_46.2.0_Rust+ASD_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.07.30 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.07.30",
    "version": "46.2.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_46.2.0_Rust%2BASD_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -5133,7 +5079,7 @@
   {
    "name": "Instagram_440.0.0_密友功能，保存视频，照片无水印，去广告等多功能",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "qlam·2026.07.30 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "qlam·2026.07.30",
    "version": "440.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Instagram_440.0.0_%E5%AF%86%E5%8F%8B%E5%8A%9F%E8%83%BD%EF%BC%8C%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%EF%BC%8C%E7%85%A7%E7%89%87%E6%97%A0%E6%B0%B4%E5%8D%B0%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%E7%AD%89%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -5160,7 +5106,7 @@
   {
    "name": "闲鱼_7.27.50_去广告",
    "bundleIdentifier": "cn.aggregate.f667b7f9865b",
-   "versionDescription": "qlam·2026.07.29 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.07.29",
    "version": "7.27.50",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.27.50_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -5232,7 +5178,7 @@
   {
    "name": "微信_纯净8.0.75",
    "bundleIdentifier": "cn.aggregate.790774f56a8d",
-   "versionDescription": "zgios·2026.07.28 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.07.28",
    "version": "8.0.75",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_%E7%BA%AF%E5%87%808.0.75.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -5286,7 +5232,7 @@
   {
    "name": "微信_官替8.0.75",
    "bundleIdentifier": "cn.aggregate.c0d6450bda65",
-   "versionDescription": "zgios·2026.07.27 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.07.27",
    "version": "8.0.75",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_%E5%AE%98%E6%9B%BF8.0.75.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -5295,7 +5241,7 @@
   {
    "name": "微信_qy8.0.75",
    "bundleIdentifier": "cn.aggregate.90732b215fea",
-   "versionDescription": "zgios·2026.07.27 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.07.27",
    "version": "8.0.75",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_qy8.0.75.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -5331,7 +5277,7 @@
   {
    "name": "Instagram_439.0.0_密友功能，保存视频，照片无水印，去广告等多功能",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "qlam·2026.07.25 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "qlam·2026.07.25",
    "version": "439.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Instagram_439.0.0_%E5%AF%86%E5%8F%8B%E5%8A%9F%E8%83%BD%EF%BC%8C%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%EF%BC%8C%E7%85%A7%E7%89%87%E6%97%A0%E6%B0%B4%E5%8D%B0%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%E7%AD%89%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -5367,7 +5313,7 @@
   {
    "name": "爱奇艺_17.7.2_去广告",
    "bundleIdentifier": "cn.aggregate.ad840759d602",
-   "versionDescription": "qlam·2026.07.24 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.07.24",
    "version": "17.7.2",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_17.7.2_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -5385,7 +5331,7 @@
   {
    "name": "抖音_39.7.0",
    "bundleIdentifier": "cn.aggregate.78248b15d8a5",
-   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.22 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.22",
    "version": "39.7.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_39.7.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -5394,7 +5340,7 @@
   {
    "name": "快手_14.6.20",
    "bundleIdentifier": "cn.aggregate.009afbebef86",
-   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.19 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.19",
    "version": "14.6.20",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BF%AB%E6%89%8B_14.6.20.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -5412,7 +5358,7 @@
   {
    "name": "小红书_9.39",
    "bundleIdentifier": "cn.aggregate.58cb439490a9",
-   "versionDescription": "iosi·2026.07.24 / 小红书——生活方式分享社区。",
+   "versionDescription": "iosi·2026.07.24",
    "version": "9.39",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.39.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -5421,7 +5367,7 @@
   {
    "name": "优酷_11.2.5_去广告",
    "bundleIdentifier": "cn.aggregate.8b9b8c6096a6",
-   "versionDescription": "qlam·2026.07.24 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.07.24",
    "version": "11.2.5",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BC%98%E9%85%B7_11.2.5_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
@@ -5439,7 +5385,7 @@
   {
    "name": "YouTube Music_9.29.3",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "iosi·2026.07.24 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "iosi·2026.07.24",
    "version": "9.29.3",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/YouTube%20Music_9.29.3.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -5466,7 +5412,7 @@
   {
    "name": "TikTok_46.1.0_BH+Vibe",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.23 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.23",
    "version": "46.1.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_46.1.0_BH%2BVibe.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -5475,7 +5421,7 @@
   {
    "name": "TikTok_46.0.0_BH+Vibe",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.17 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.07.24 | qlam·2026.07.17",
    "version": "46.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_46.0.0_BH%2BVibe.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -5502,7 +5448,7 @@
   {
    "name": "Facebook_569.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "iosi·2026.07.24 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "iosi·2026.07.24",
    "version": "569.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_569.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -5556,7 +5502,7 @@
   {
    "name": "闲鱼_7.27.40_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.2502718ac749",
-   "versionDescription": "qlam·2026.07.22 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.07.22",
    "version": "7.27.40",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.27.40_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -5574,7 +5520,7 @@
   {
    "name": "抖音_39.5.0_纯净版",
    "bundleIdentifier": "cn.aggregate.542180ce1d7f",
-   "versionDescription": "qlam·2026.07.22 | jiejingfan·2026.07.09 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.07.22",
    "version": "39.5.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_39.5.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -5862,7 +5808,7 @@
   {
    "name": "闲鱼_7.27.30_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.59e0b8ef39f4",
-   "versionDescription": "qlam·2026.07.17 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.07.17",
    "version": "7.27.30",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.27.30_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -6033,7 +5979,7 @@
   {
    "name": "快手_14.6.10_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.60c0d35bae57",
-   "versionDescription": "qlam·2026.07.13 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.07.13",
    "version": "14.6.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.6.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -6177,7 +6123,7 @@
   {
    "name": "百度网盘_13.29.0_优化增强",
    "bundleIdentifier": "cn.aggregate.dee4d929e468",
-   "versionDescription": "qlam·2026.07.11 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "qlam·2026.07.11",
    "version": "13.29.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.29.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -6348,7 +6294,7 @@
   {
    "name": "TikTok_45.9.0_ASD+VT_支持保存视频、去广告、自动下一条、纯净模式、切换地区等，长按视频出现更多操作",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.07.08 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.07.08",
    "version": "45.9.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_45.9.0_ASD%2BVT_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F%E3%80%81%E5%88%87%E6%8D%A2%E5%9C%B0%E5%8C%BA%E7%AD%89%EF%BC%8C%E9%95%BF%E6%8C%89%E8%A7%86%E9%A2%91%E5%87%BA%E7%8E%B0%E6%9B%B4%E5%A4%9A%E6%93%8D%E4%BD%9C.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -6357,7 +6303,7 @@
   {
    "name": "闲鱼_7.27.10_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.2ba5a44bc8e2",
-   "versionDescription": "qlam·2026.07.07 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.07.07",
    "version": "7.27.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.27.10_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -6456,7 +6402,7 @@
   {
    "name": "QQ_9.3.10_防撤回",
    "bundleIdentifier": "cn.aggregate.6b63328ba8bc",
-   "versionDescription": "qlam·2026.07.04 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "qlam·2026.07.04",
    "version": "9.3.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ_9.3.10_%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -6501,7 +6447,7 @@
   {
    "name": "‎WhatsApp_26.25.73",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.07.03 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.07.03",
    "version": "26.25.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.25.73.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -6519,7 +6465,7 @@
   {
    "name": "YouTube_21.26.4",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "zgios·2026.07.03 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "zgios·2026.07.03",
    "version": "21.26.4",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.26.4.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -6528,7 +6474,7 @@
   {
    "name": "WhatsApp Business_26.25.73",
    "bundleIdentifier": "cn.aggregate.whatsappbusiness",
-   "versionDescription": "zgios·2026.07.03 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.07.03",
    "version": "26.25.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.25.73.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -6582,7 +6528,7 @@
   {
    "name": "TikTok_45.8.0_BH+Vibe",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.06.29 | qlam·2026.07.02 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.06.29 | qlam·2026.07.02",
    "version": "45.8.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_45.8.0_BH%2BVibe.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -6609,7 +6555,7 @@
   {
    "name": "Instagram_332_SR",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "iosi·2024.06.02 | qlam·2026.07.02 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "iosi·2024.06.02 | qlam·2026.07.02",
    "version": "1.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Instagram_332_SR.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -6699,7 +6645,7 @@
   {
    "name": "WhatsApp_26.24.73",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.06.30 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.06.30",
    "version": "26.24.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp_26.24.73.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -6717,7 +6663,7 @@
   {
    "name": "Twitter_12.3",
    "bundleIdentifier": "cn.aggregate.twitter",
-   "versionDescription": "zgios·2026.06.30 / Twitter / X——全球实时社交媒体平台。",
+   "versionDescription": "zgios·2026.06.30",
    "version": "12.3",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.3.ipa",
    "iconURL": "",
@@ -6816,7 +6762,7 @@
   {
    "name": "抖音_39.3.0_官替",
    "bundleIdentifier": "cn.aggregate.147830ea38b1",
-   "versionDescription": "iosi·2026.06.29 | qlam·2026.06.29 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "iosi·2026.06.29 | qlam·2026.06.29",
    "version": "39.3.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_39.3.0_%E5%AE%98%E6%9B%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -6825,7 +6771,7 @@
   {
    "name": "快手_14.5.40",
    "bundleIdentifier": "cn.aggregate.9cdd942ffd2c",
-   "versionDescription": "iosi·2026.06.29 | qlam·2026.06.29 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "iosi·2026.06.29 | qlam·2026.06.29",
    "version": "14.5.40",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BF%AB%E6%89%8B_14.5.40.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -6834,7 +6780,7 @@
   {
    "name": "小红书_9.36_图层1.21",
    "bundleIdentifier": "cn.aggregate.55cd3a1756b6",
-   "versionDescription": "iosi·2026.06.29 / 小红书——生活方式分享社区。",
+   "versionDescription": "iosi·2026.06.29",
    "version": "9.36",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.36_%E5%9B%BE%E5%B1%821.21.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -6861,7 +6807,7 @@
   {
    "name": "YouTube_21.25.5_Plus",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "iosi·2026.06.29 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "iosi·2026.06.29",
    "version": "21.25.5",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/YouTube_21.25.5_Plus.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -6906,7 +6852,7 @@
   {
    "name": "Instagram_435.0.0_RyukGram",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "iosi·2026.06.29 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "iosi·2026.06.29",
    "version": "435.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Instagram_435.0.0_RyukGram.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -6915,7 +6861,7 @@
   {
    "name": "Facebook_566.1.0_Glow",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "iosi·2026.06.29 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "iosi·2026.06.29",
    "version": "566.1.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_566.1.0_Glow.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -7023,7 +6969,7 @@
   {
    "name": "网易云音乐_9.5.37_解锁会员",
    "bundleIdentifier": "cn.aggregate.637a3bdf54df",
-   "versionDescription": "qlam·2026.06.27 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.06.27",
    "version": "9.5.37",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.37_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -7077,7 +7023,7 @@
   {
    "name": "‎WhatsApp_26.24.72",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.06.26 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.06.26",
    "version": "26.24.72",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.24.72.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -7167,7 +7113,7 @@
   {
    "name": "TikTok_45.7.0_支持保存视频、去广告、自动下一条、纯净模式、切换地区等，长按视频出现更多操作",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.06.24 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.06.24",
    "version": "45.7.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_45.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F%E3%80%81%E5%88%87%E6%8D%A2%E5%9C%B0%E5%8C%BA%E7%AD%89%EF%BC%8C%E9%95%BF%E6%8C%89%E8%A7%86%E9%A2%91%E5%87%BA%E7%8E%B0%E6%9B%B4%E5%A4%9A%E6%93%8D%E4%BD%9C.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -7248,7 +7194,7 @@
   {
    "name": "腾讯视频_9.03.85_去广告",
    "bundleIdentifier": "cn.aggregate.05eef25f9800",
-   "versionDescription": "qlam·2026.06.21 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.06.21",
    "version": "9.03.85",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91_9.03.85_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/f587153246f77af9fbf8445499400c26.png",
@@ -7257,7 +7203,7 @@
   {
    "name": "网易云音乐_9.5.30",
    "bundleIdentifier": "cn.aggregate.9656f3d1cd38",
-   "versionDescription": "zgios·2026.06.21 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "zgios·2026.06.21",
    "version": "9.5.30",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.30.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -7266,7 +7212,7 @@
   {
    "name": "爱奇艺_17.6.2_去广告",
    "bundleIdentifier": "cn.aggregate.2e6b1baf6846",
-   "versionDescription": "qlam·2026.06.21 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.06.21",
    "version": "17.6.2",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_17.6.2_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -7293,7 +7239,7 @@
   {
    "name": "优酷_11.1.98_去广告",
    "bundleIdentifier": "cn.aggregate.4524e2e37cfc",
-   "versionDescription": "qlam·2026.06.21 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.06.21",
    "version": "11.1.98",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BC%98%E9%85%B7_11.1.98_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
@@ -7302,7 +7248,7 @@
   {
    "name": "YouTube Music_9.24.3",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "zgios·2026.06.21 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "zgios·2026.06.21",
    "version": "9.24.3",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_9.24.3.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -7437,7 +7383,7 @@
   {
    "name": "TikTok_45.6.0_支持保存视频、去广告、自动下一条、纯净模式、切换地区等，长按视频出现更多操作",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.06.18 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.06.18",
    "version": "45.6.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_45.6.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F%E3%80%81%E5%88%87%E6%8D%A2%E5%9C%B0%E5%8C%BA%E7%AD%89%EF%BC%8C%E9%95%BF%E6%8C%89%E8%A7%86%E9%A2%91%E5%87%BA%E7%8E%B0%E6%9B%B4%E5%A4%9A%E6%93%8D%E4%BD%9C.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -7590,7 +7536,7 @@
   {
    "name": "QQ_9.3.0_防撤回",
    "bundleIdentifier": "cn.aggregate.27a976472ec4",
-   "versionDescription": "qlam·2026.06.16 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "qlam·2026.06.16",
    "version": "9.3.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ_9.3.0_%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -7671,7 +7617,7 @@
   {
    "name": "小红书_9.34_去水印",
    "bundleIdentifier": "cn.aggregate.6dfdb6c563c3",
-   "versionDescription": "qlam·2026.06.14 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2026.06.14",
    "version": "9.34",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.34_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -7689,7 +7635,7 @@
   {
    "name": "YouTube_21.22.4_多功能",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "qlam·2026.06.14 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "qlam·2026.06.14",
    "version": "21.22.4",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/YouTube_21.22.4_%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -7723,27 +7669,9 @@
    "size": 9702289
   },
   {
-   "name": "抖音多开_39.1.0",
-   "bundleIdentifier": "cn.aggregate.951303b3c993",
-   "versionDescription": "jiejingfan·2026.06.12 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "39.1.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_39.1.0.ipa",
-   "iconURL": "",
-   "size": 640699949
-  },
-  {
-   "name": "抖音_39.1.0纯净版",
-   "bundleIdentifier": "cn.aggregate.c6b2114ac61e",
-   "versionDescription": "qlam·2026.06.11 | jiejingfan·2026.06.12 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "39.1.0",
-   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_39.1.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 713476228
-  },
-  {
    "name": "闲鱼_7.26.70_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.c153bd5f8165",
-   "versionDescription": "qlam·2026.06.11 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.06.11",
    "version": "7.26.70",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.26.70_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -7786,9 +7714,18 @@
    "size": 290895060
   },
   {
+   "name": "抖音_39.1.0纯净版",
+   "bundleIdentifier": "cn.aggregate.c6b2114ac61e",
+   "versionDescription": "qlam·2026.06.11",
+   "version": "39.1.0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_39.1.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
+   "size": 713476228
+  },
+  {
    "name": "抖音_39.0.0纯净版",
    "bundleIdentifier": "cn.aggregate.c9c17302fd8c",
-   "versionDescription": "qlam·2026.06.11 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.06.11",
    "version": "39.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_39.0.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -7806,7 +7743,7 @@
   {
    "name": "TikTok_45.5.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复_20260614_214642",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.06.11 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.06.11",
    "version": "45.5.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_45.5.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D_20260614_214642.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -7921,24 +7858,6 @@
    "size": 166728612
   },
   {
-   "name": "抖音管替_39.0.0",
-   "bundleIdentifier": "cn.aggregate.5e8537805a3d",
-   "versionDescription": "jiejingfan·2026.06.07 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "39.0.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E7%AE%A1%E6%9B%BF_39.0.0.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 658876346
-  },
-  {
-   "name": "抖音多开_39.0.0",
-   "bundleIdentifier": "cn.aggregate.0d0b736aae24",
-   "versionDescription": "jiejingfan·2026.06.07 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "39.0.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_39.0.0.ipa",
-   "iconURL": "",
-   "size": 659118070
-  },
-  {
    "name": "懂球帝_2.2.0_去广告",
    "bundleIdentifier": "cn.aggregate.48c523695b93",
    "versionDescription": "qlam·2026.06.05",
@@ -7950,7 +7869,7 @@
   {
    "name": "快手_14.4.30_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.4108e8c9f74c",
-   "versionDescription": "qlam·2026.06.05 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.06.05",
    "version": "14.4.30",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.4.30_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -8004,7 +7923,7 @@
   {
    "name": "TikTok_ASD_45.0.0_v1.1",
    "bundleIdentifier": "cn.aggregate.tiktokasd",
-   "versionDescription": "qlam·2026.06.05 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.06.05",
    "version": "45.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_ASD_45.0.0_v1.1.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -8013,7 +7932,7 @@
   {
    "name": "TikTok_45.4.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.06.05 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.06.05",
    "version": "45.4.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_45.4.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -8022,7 +7941,7 @@
   {
    "name": "TikTok_45.3.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.06.05 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.06.05",
    "version": "45.3.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_45.3.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -8166,7 +8085,7 @@
   {
    "name": "QQ_9.2.95_防撤回",
    "bundleIdentifier": "cn.aggregate.8166fdef6048",
-   "versionDescription": "qlam·2026.05.31 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "qlam·2026.05.31",
    "version": "9.2.95",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ_9.2.95_%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -8193,7 +8112,7 @@
   {
    "name": "网易云音乐_9.5.16_解锁会员",
    "bundleIdentifier": "cn.aggregate.41ffb56e521e",
-   "versionDescription": "qlam·2026.05.29 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.05.29",
    "version": "9.5.16",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.16_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -8301,7 +8220,7 @@
   {
    "name": "快手_14.4.20_优化增强_APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.b80983a136b6",
-   "versionDescription": "qlam·2026.05.27 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.05.27",
    "version": "14.4.20",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.4.20_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -8346,7 +8265,7 @@
   {
    "name": "TikTok_45.0.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2026.05.11 | qlam·2026.05.27 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2026.05.11 | qlam·2026.05.27",
    "version": "45.0.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_45.0.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -8414,15 +8333,6 @@
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90_1.0.5_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%9C%80%E7%99%BB%E5%BD%95%E8%B4%A6%E5%8F%B7%20%E6%97%A0%E5%B9%BF%E5%91%8A%20%E6%97%A0%E5%BC%B9%E7%AA%97.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/a2da4eb95cbf572b97d536cfd5467d47.png",
    "size": 59012809
-  },
-  {
-   "name": "抖音_38.8.0管替",
-   "bundleIdentifier": "cn.aggregate.5c4bd0034c28",
-   "versionDescription": "jiejingfan·2026.05.22 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.8.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3_38.8.0%E7%AE%A1%E6%9B%BF.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 679894822
   },
   {
    "name": "中医通_3.3.16_解锁会员_登录即解锁会员",
@@ -8506,15 +8416,6 @@
    "size": 226817854
   },
   {
-   "name": "抖音多开_38.8.0",
-   "bundleIdentifier": "cn.aggregate.01c1360f1987",
-   "versionDescription": "jiejingfan·2026.05.21 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.8.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_38.8.0.ipa",
-   "iconURL": "",
-   "size": 667729648
-  },
-  {
    "name": "鲨鱼记账_5.65_解锁会员",
    "bundleIdentifier": "cn.aggregate.226a89748a25",
    "versionDescription": "qlam·2026.05.20",
@@ -8578,15 +8479,6 @@
    "size": 44238933
   },
   {
-   "name": "抖音官替_38.8.0_Plus",
-   "bundleIdentifier": "cn.aggregate.01acdfa966c8",
-   "versionDescription": "jiejingfan·2026.05.20 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.8.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%AE%98%E6%9B%BF_38.8.0_Plus.ipa",
-   "iconURL": "",
-   "size": 644480151
-  },
-  {
    "name": "懂球帝_2.1.9_去广告",
    "bundleIdentifier": "cn.aggregate.b22dc636d899",
    "versionDescription": "qlam·2026.05.20",
@@ -8598,7 +8490,7 @@
   {
    "name": "快手_14.4.10_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.5120c14d2894",
-   "versionDescription": "qlam·2026.05.20 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.05.20",
    "version": "14.4.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.4.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -8625,7 +8517,7 @@
   {
    "name": "QQ_9.2.90_防撤回",
    "bundleIdentifier": "cn.aggregate.3dafec47c875",
-   "versionDescription": "qlam·2026.05.20 / QQ——腾讯即时通讯软件，支持聊天、空间、文件传输与群组功能。",
+   "versionDescription": "qlam·2026.05.20",
    "version": "9.2.90",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ_9.2.90_%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
@@ -8688,7 +8580,7 @@
   {
    "name": "网易云音乐_9.5.12_解锁会员",
    "bundleIdentifier": "cn.aggregate.9d2aadd848a8",
-   "versionDescription": "qlam·2026.05.17 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.05.17",
    "version": "9.5.12",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.12_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -8787,7 +8679,7 @@
   {
    "name": "‎WhatsApp_26.17.74",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.05.15 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.05.15",
    "version": "26.17.74",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.17.74.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -8805,7 +8697,7 @@
   {
    "name": "WhatsApp Business_26.17.74",
    "bundleIdentifier": "cn.aggregate.whatsappbusiness",
-   "versionDescription": "zgios·2026.05.15 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.05.15",
    "version": "26.17.74",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.17.74.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -8823,7 +8715,7 @@
   {
    "name": "Facebook_561.0.0_菜单-Glow设置：隐身查看消息、禁用输入状态、隐身访问、禁用自动播放下一个故事、点赞确认，长按保存视频和照片",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "qlam·2026.05.15 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "qlam·2026.05.15",
    "version": "561.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Facebook_561.0.0_%E8%8F%9C%E5%8D%95-Glow%E8%AE%BE%E7%BD%AE%EF%BC%9A%E9%9A%90%E8%BA%AB%E6%9F%A5%E7%9C%8B%E6%B6%88%E6%81%AF%E3%80%81%E7%A6%81%E7%94%A8%E8%BE%93%E5%85%A5%E7%8A%B6%E6%80%81%E3%80%81%E9%9A%90%E8%BA%AB%E8%AE%BF%E9%97%AE%E3%80%81%E7%A6%81%E7%94%A8%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%95%85%E4%BA%8B%E3%80%81%E7%82%B9%E8%B5%9E%E7%A1%AE%E8%AE%A4%EF%BC%8C%E9%95%BF%E6%8C%89%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E5%92%8C%E7%85%A7%E7%89%87.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -8832,7 +8724,7 @@
   {
    "name": "Facebook_560.1.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "zgios·2026.05.15 | lewsky·2026.05.13 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "zgios·2026.05.15 | lewsky·2026.05.13",
    "version": "560.1.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_560.1.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -8886,7 +8778,7 @@
   {
    "name": "抖音_38.7.0纯净版",
    "bundleIdentifier": "cn.aggregate.cfe7831b7f74",
-   "versionDescription": "qlam·2026.05.13 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.05.13",
    "version": "38.7.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_38.7.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -9003,7 +8895,7 @@
   {
    "name": "网易云音乐_9.5.07",
    "bundleIdentifier": "cn.aggregate.7d2a7a0e7865",
-   "versionDescription": "zgios·2026.05.11 | qlam·2026.05.09 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "zgios·2026.05.11 | qlam·2026.05.09",
    "version": "9.5.07",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.07.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -9028,15 +8920,6 @@
    "size": 32005414
   },
   {
-   "name": "抖音官替_38.7.0",
-   "bundleIdentifier": "cn.aggregate.51303b58415b",
-   "versionDescription": "jiejingfan·2026.05.11 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.7.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%AE%98%E6%9B%BF_38.7.0.ipa",
-   "iconURL": "",
-   "size": 633581543
-  },
-  {
    "name": "SpeedGG-z_3.7",
    "bundleIdentifier": "cn.aggregate.speedggz",
    "versionDescription": "lewsky·2026.05.11",
@@ -9053,15 +8936,6 @@
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/B612_15.1.0.ipa",
    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/67/c1/5467c137-c371-ef52-6f64-4486186f315e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
    "size": 149173293
-  },
-  {
-   "name": "😡抖音多开_38.7.0",
-   "bundleIdentifier": "cn.aggregate.5dafb82a3a0f",
-   "versionDescription": "jiejingfan·2026.05.10 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.7.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%F0%9F%98%A1%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_38.7.0.ipa",
-   "iconURL": "",
-   "size": 633632209
   },
   {
    "name": "高德地图_16.16.0_优化增强_功能默认开启，如果不需要某功能，可以长按底栏1秒出菜单自行关闭",
@@ -9111,7 +8985,7 @@
   {
    "name": "微信_纯净8.0.73",
    "bundleIdentifier": "cn.aggregate.76a3b3e9426b",
-   "versionDescription": "zgios·2026.05.09 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.05.09",
    "version": "8.0.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_%E7%BA%AF%E5%87%808.0.73.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -9264,7 +9138,7 @@
   {
    "name": "QQ音乐_20.4.0_优化增强",
    "bundleIdentifier": "cn.aggregate.d85ea703707b",
-   "versionDescription": "qlam·2026.05.06 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2026.05.06",
    "version": "20.4.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90_20.4.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "",
@@ -9345,7 +9219,7 @@
   {
    "name": "抖音_38.6.1纯净版",
    "bundleIdentifier": "cn.aggregate.05ec3649091c",
-   "versionDescription": "qlam·2026.05.02 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.05.02",
    "version": "38.6.1",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_38.6.1%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -9354,7 +9228,7 @@
   {
    "name": "微信_1.0",
    "bundleIdentifier": "cn.aggregate.21ba7bed11e2",
-   "versionDescription": "zgios·2026.01.15 | qlam·2026.05.02 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.01.15 | qlam·2026.05.02",
    "version": "1.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_1.0.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -9381,7 +9255,7 @@
   {
    "name": "YouTube_21.17.3_优化增强",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "qlam·2026.05.02 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "qlam·2026.05.02",
    "version": "21.17.3",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/YouTube_21.17.3_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -9408,7 +9282,7 @@
   {
    "name": "‎WhatsApp_26.15.72@net.whatsapp.WhatsApp",
    "bundleIdentifier": "net.whatsapp.WhatsApp.ipa",
-   "versionDescription": "zgios·2026.04.30 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.04.30",
    "version": "26.15.72",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.15.72%40net.whatsapp.WhatsApp.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -9417,7 +9291,7 @@
   {
    "name": "WhatsApp Business_26.15.72@net.whatsapp.WhatsAppSMB",
    "bundleIdentifier": "net.whatsapp.WhatsAppSMB.ipa",
-   "versionDescription": "zgios·2026.04.30 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.04.30",
    "version": "26.15.72",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.15.72%40net.whatsapp.WhatsAppSMB.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -9426,7 +9300,7 @@
   {
    "name": "网易云音乐_9.5.05_解锁会员_无需登录｜但可以登陆",
    "bundleIdentifier": "cn.aggregate.0d74f905f605",
-   "versionDescription": "qlam·2026.04.29 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.04.29",
    "version": "9.5.05",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.05_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%97%A0%E9%9C%80%E7%99%BB%E5%BD%95%EF%BD%9C%E4%BD%86%E5%8F%AF%E4%BB%A5%E7%99%BB%E9%99%86.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -9471,7 +9345,7 @@
   {
    "name": "WhatsApp_26.15.72_优化增强_禁用已读回执_隐藏消息，防撤回等",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "qlam·2026.04.29 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "qlam·2026.04.29",
    "version": "26.15.72",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/WhatsApp_26.15.72_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%A6%81%E7%94%A8%E5%B7%B2%E8%AF%BB%E5%9B%9E%E6%89%A7_%E9%9A%90%E8%97%8F%E6%B6%88%E6%81%AF%EF%BC%8C%E9%98%B2%E6%92%A4%E5%9B%9E%E7%AD%89.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -9543,7 +9417,7 @@
   {
    "name": "抖音_38.5.0纯净版",
    "bundleIdentifier": "cn.aggregate.6f6170609672",
-   "versionDescription": "qlam·2026.04.27 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.04.27",
    "version": "38.5.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_38.5.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -9633,7 +9507,7 @@
   {
    "name": "闲鱼_7.25.90_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.65fc821ba122",
-   "versionDescription": "qlam·2026.04.24 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.04.24",
    "version": "7.25.90",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.25.90_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -9651,7 +9525,7 @@
   {
    "name": "快手_14.3.20_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.bffa7710bcf4",
-   "versionDescription": "qlam·2026.04.24 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.04.24",
    "version": "14.3.20",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.3.20_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -9813,25 +9687,16 @@
   {
    "name": "微信官替_8.0.71",
    "bundleIdentifier": "cn.aggregate.57bf51f5b911",
-   "versionDescription": "zgios·2026.04.21 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.04.21",
    "version": "8.0.71",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1%E5%AE%98%E6%9B%BF_8.0.71.ipa",
    "iconURL": "",
    "size": 392829974
   },
   {
-   "name": "抖音多开_38.4.0",
-   "bundleIdentifier": "cn.aggregate.204b6f9afb86",
-   "versionDescription": "jiejingfan·2026.04.20 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.4.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_38.4.0.ipa",
-   "iconURL": "",
-   "size": 619988989
-  },
-  {
    "name": "Instagram_410.1.0_Plus_iOS16.3以下",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "lewsky·2026.04.20 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "lewsky·2026.04.20",
    "version": "410.1.0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Instagram_410.1.0_Plus_iOS16.3%E4%BB%A5%E4%B8%8B.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -9849,7 +9714,7 @@
   {
    "name": "‎WhatsApp_26.14.76@net.whatsapp.WhatsApp",
    "bundleIdentifier": "net.whatsapp.WhatsApp.ipa",
-   "versionDescription": "zgios·2026.04.19 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.04.19",
    "version": "26.14.76",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.14.76%40net.whatsapp.WhatsApp.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -9858,7 +9723,7 @@
   {
    "name": "WhatsApp Business_26.14.76@net.whatsapp.WhatsAppSMB",
    "bundleIdentifier": "net.whatsapp.WhatsAppSMB.ipa",
-   "versionDescription": "zgios·2026.04.19 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.04.19",
    "version": "26.14.76",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.14.76%40net.whatsapp.WhatsAppSMB.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -9894,7 +9759,7 @@
   {
    "name": "Facebook_557.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "zgios·2026.04.19 | qlam·2026.04.18 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "zgios·2026.04.19 | qlam·2026.04.18",
    "version": "557.0.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_557.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -9903,7 +9768,7 @@
   {
    "name": "网易云音乐_9.4.95_解锁会员",
    "bundleIdentifier": "cn.aggregate.c22599f0d0c4",
-   "versionDescription": "qlam·2026.04.18 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.04.18",
    "version": "9.4.95",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.4.95_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -9948,7 +9813,7 @@
   {
    "name": "QQ音乐_20.3.5_优化增强",
    "bundleIdentifier": "cn.aggregate.34526111f213",
-   "versionDescription": "qlam·2026.04.18 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2026.04.18",
    "version": "20.3.5",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90_20.3.5_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "",
@@ -10002,7 +9867,7 @@
   {
    "name": "抖音_38.3.0_官替",
    "bundleIdentifier": "cn.aggregate.fb3d1a2ac5ff",
-   "versionDescription": "iosi·2026.04.16 | qlam·2026.04.02 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "iosi·2026.04.16 | qlam·2026.04.02",
    "version": "38.3.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_38.3.0_%E5%AE%98%E6%9B%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -10011,7 +9876,7 @@
   {
    "name": "快手_14.3.10",
    "bundleIdentifier": "cn.aggregate.845c630011dd",
-   "versionDescription": "iosi·2026.04.16 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "iosi·2026.04.16",
    "version": "14.3.10",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BF%AB%E6%89%8B_14.3.10.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -10020,7 +9885,7 @@
   {
    "name": "小红书_9.25",
    "bundleIdentifier": "cn.aggregate.4747f8871d88",
-   "versionDescription": "iosi·2026.04.16 / 小红书——生活方式分享社区。",
+   "versionDescription": "iosi·2026.04.16",
    "version": "9.25",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.25.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -10038,7 +9903,7 @@
   {
    "name": "YouTube Music_9.14.2",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "iosi·2026.04.16 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "iosi·2026.04.16",
    "version": "9.14.2",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/YouTube%20Music_9.14.2.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -10110,7 +9975,7 @@
   {
    "name": "Facebook_554.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "iosi·2026.04.16 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "iosi·2026.04.16",
    "version": "554.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_554.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -10173,7 +10038,7 @@
   {
    "name": "小红书_9.26_去水印",
    "bundleIdentifier": "cn.aggregate.7cda1407dcae",
-   "versionDescription": "qlam·2026.04.15 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2026.04.15",
    "version": "9.26",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.26_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -10218,7 +10083,7 @@
   {
    "name": "腾讯视频_9.03.40_去广告",
    "bundleIdentifier": "cn.aggregate.2a4715f2a907",
-   "versionDescription": "qlam·2026.04.12 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.04.12",
    "version": "9.03.40",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91_9.03.40_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/f587153246f77af9fbf8445499400c26.png",
@@ -10254,7 +10119,7 @@
   {
    "name": "爱奇艺_17.3.7_去广告",
    "bundleIdentifier": "cn.aggregate.012525dc0682",
-   "versionDescription": "qlam·2026.04.12 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.04.12",
    "version": "17.3.7",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_17.3.7_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -10308,7 +10173,7 @@
   {
    "name": "优酷_11.1.88_去广告",
    "bundleIdentifier": "cn.aggregate.b3f5f1541e8c",
-   "versionDescription": "qlam·2026.04.12 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.04.12",
    "version": "11.1.88",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BC%98%E9%85%B7_11.1.88_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
@@ -10326,7 +10191,7 @@
   {
    "name": "Twitter_11.81.1@com.atebits.Tweetie2",
    "bundleIdentifier": "com.atebits.Tweetie2.ipa",
-   "versionDescription": "zgios·2026.04.12 / Twitter / X——全球实时社交媒体平台。",
+   "versionDescription": "zgios·2026.04.12",
    "version": "11.81.1",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_11.81.1%40com.atebits.Tweetie2.ipa",
    "iconURL": "",
@@ -10371,7 +10236,7 @@
   {
    "name": "快手_14.2.51_去水印_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.5ba12dca612c",
-   "versionDescription": "qlam·2026.04.10 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.04.10",
    "version": "14.2.51",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.2.51_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -10425,7 +10290,7 @@
   {
    "name": "Instagram_422.1_密友功能，保存视频，照片无水印，去广告等多功能",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "qlam·2026.04.10 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "qlam·2026.04.10",
    "version": "422.1",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Instagram_422.1_%E5%AF%86%E5%8F%8B%E5%8A%9F%E8%83%BD%EF%BC%8C%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%EF%BC%8C%E7%85%A7%E7%89%87%E6%97%A0%E6%B0%B4%E5%8D%B0%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%E7%AD%89%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -10495,18 +10360,9 @@
    "size": 176925370
   },
   {
-   "name": "抖音多开_38.3.0",
-   "bundleIdentifier": "cn.aggregate.a49a604552d4",
-   "versionDescription": "jiejingfan·2026.04.07 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.3.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_38.3.0.ipa",
-   "iconURL": "",
-   "size": 620024990
-  },
-  {
    "name": "微信官替_8.0.70",
    "bundleIdentifier": "cn.aggregate.1da2d7dacc98",
-   "versionDescription": "zgios·2026.04.07 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2026.04.07",
    "version": "8.0.70",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1%E5%AE%98%E6%9B%BF_8.0.70.ipa",
    "iconURL": "",
@@ -10587,7 +10443,7 @@
   {
    "name": "闲鱼_7.25.70_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.3fd59c8aeae0",
-   "versionDescription": "qlam·2026.04.05 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.04.05",
    "version": "7.25.70",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.25.70_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -10693,15 +10549,6 @@
    "size": 14050074
   },
   {
-   "name": "😡抖音Pro_38.3.0_多开",
-   "bundleIdentifier": "cn.aggregate.37d68ce0b61c",
-   "versionDescription": "jiejingfan·2026.04.03 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
-   "version": "38.3.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%F0%9F%98%A1%E6%8A%96%E9%9F%B3Pro_38.3.0_%E5%A4%9A%E5%BC%80.ipa",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "size": 660914307
-  },
-  {
    "name": "速拍水印相机_3.2.2@com.jiadi.meirishuiyinxiangji",
    "bundleIdentifier": "com.jiadi.meirishuiyinxiangji.ipa",
    "versionDescription": "zgios·2026.04.02",
@@ -10713,7 +10560,7 @@
   {
    "name": "TikTok_44.5.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.04.02 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.04.02",
    "version": "44.5.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_44.5.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -10740,7 +10587,7 @@
   {
    "name": "网易云音乐_9.4.85_解锁会员",
    "bundleIdentifier": "cn.aggregate.6bff53a2b3da",
-   "versionDescription": "qlam·2026.04.01 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.04.01",
    "version": "9.4.85",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.4.85_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
@@ -10821,7 +10668,7 @@
   {
    "name": "QQ音乐_20.3.0_优化增强",
    "bundleIdentifier": "cn.aggregate.608eb9f0f71a",
-   "versionDescription": "qlam·2026.04.01 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2026.04.01",
    "version": "20.3.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90_20.3.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "",
@@ -10848,20 +10695,11 @@
   {
    "name": "抖音_38.2.0纯净版",
    "bundleIdentifier": "cn.aggregate.34e29bf6c652",
-   "versionDescription": "qlam·2026.03.29 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.03.29",
    "version": "38.2.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_38.2.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
    "size": 687284032
-  },
-  {
-   "name": "抖音Plus_38.2.0管替",
-   "bundleIdentifier": "cn.aggregate.plus",
-   "versionDescription": "jiejingfan·2026.03.29 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.2.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3Plus_38.2.0%E7%AE%A1%E6%9B%BF.ipa",
-   "iconURL": "",
-   "size": 687990986
   },
   {
    "name": "Picsart_29.6.3_解锁会员_登录即解锁会员",
@@ -10898,15 +10736,6 @@
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Chat%20Smith_8.260323.2_%E8%A7%A3%E9%94%81%E8%AE%A2%E9%98%85.ipa",
    "iconURL": "",
    "size": 218273867
-  },
-  {
-   "name": "😡抖音Pro_38.2.0_多开",
-   "bundleIdentifier": "cn.aggregate.ff0eb7168355",
-   "versionDescription": "jiejingfan·2026.03.28 / 抖音 Pro 增强版，提供额外功能与去广告体验。",
-   "version": "38.2.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%F0%9F%98%A1%E6%8A%96%E9%9F%B3Pro_38.2.0_%E5%A4%9A%E5%BC%80.ipa",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "size": 687902272
   },
   {
    "name": "鬼谷八荒_1.780_解锁DLC，点购买无需付费",
@@ -10992,7 +10821,7 @@
   {
    "name": "小红书_9.23_去水印",
    "bundleIdentifier": "cn.aggregate.ed5374096b83",
-   "versionDescription": "qlam·2026.03.27 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2026.03.27",
    "version": "9.23",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.23_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -11037,7 +10866,7 @@
   {
    "name": "TikTok_44.4.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.03.27 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.03.27",
    "version": "44.4.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_44.4.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -11091,7 +10920,7 @@
   {
    "name": "快手_14.2.30",
    "bundleIdentifier": "cn.aggregate.26334bcebc7f",
-   "versionDescription": "iosi·2026.03.25 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "iosi·2026.03.25",
    "version": "14.2.30",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BF%AB%E6%89%8B_14.2.30.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -11109,7 +10938,7 @@
   {
    "name": "TikTok_44.3.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.03.25 | qlam·2026.03.20 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.03.25 | qlam·2026.03.20",
    "version": "44.3.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_44.3.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -11127,7 +10956,7 @@
   {
    "name": "Facebook_553.0.0.",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "iosi·2026.03.25 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "iosi·2026.03.25",
    "version": "553.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_553.0.0..ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -11397,7 +11226,7 @@
   {
    "name": "闲鱼_7.25.40_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.bacf5291fefe",
-   "versionDescription": "qlam·2026.03.17 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.03.17",
    "version": "7.25.40",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.25.40_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -11415,34 +11244,16 @@
   {
    "name": "网易云音乐_9.4.70_解锁会员_解锁VIP极高音质_仅处理播放接口不显示会员",
    "bundleIdentifier": "cn.aggregate.5f67f77619c2",
-   "versionDescription": "qlam·2026.03.17 / 网易云音乐——音乐流媒体平台，以个性化推荐、歌单与乐评社区著称。",
+   "versionDescription": "qlam·2026.03.17",
    "version": "9.4.70",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.4.70_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E8%A7%A3%E9%94%81VIP%E6%9E%81%E9%AB%98%E9%9F%B3%E8%B4%A8_%E4%BB%85%E5%A4%84%E7%90%86%E6%92%AD%E6%94%BE%E6%8E%A5%E5%8F%A3%E4%B8%8D%E6%98%BE%E7%A4%BA%E4%BC%9A%E5%91%98.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/1262e4348dfed86dfbb28eceeac77dd9.png",
    "size": 210587845
   },
   {
-   "name": "抖音管替_38.0.0",
-   "bundleIdentifier": "cn.aggregate.542b53731139",
-   "versionDescription": "jiejingfan·2026.03.17 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.0.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E7%AE%A1%E6%9B%BF_38.0.0.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 633025311
-  },
-  {
-   "name": "抖音多开_38.0.0",
-   "bundleIdentifier": "cn.aggregate.ed1d166a1caf",
-   "versionDescription": "jiejingfan·2026.03.17 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "38.0.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_38.0.0.ipa",
-   "iconURL": "",
-   "size": 621986175
-  },
-  {
    "name": "抖音_38.0.0纯净版",
    "bundleIdentifier": "cn.aggregate.e2455896f638",
-   "versionDescription": "qlam·2026.03.17 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.03.17",
    "version": "38.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_38.0.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -11460,7 +11271,7 @@
   {
    "name": "TikTok_44.2.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2026.03.17 | qlam·2026.03.13 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2026.03.17 | qlam·2026.03.13",
    "version": "44.2.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_44.2.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -11469,7 +11280,7 @@
   {
    "name": "QQ音乐_20.2.0_优化增强_免费解锁臻品音质2.0",
    "bundleIdentifier": "cn.aggregate.728d75250469",
-   "versionDescription": "qlam·2026.03.17 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2026.03.17",
    "version": "20.2.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90_20.2.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E5%85%8D%E8%B4%B9%E8%A7%A3%E9%94%81%E8%87%BB%E5%93%81%E9%9F%B3%E8%B4%A82.0.ipa",
    "iconURL": "",
@@ -11496,7 +11307,7 @@
   {
    "name": "Facebook_552.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "zgios·2026.03.17 | qlam·2026.03.17 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "zgios·2026.03.17 | qlam·2026.03.17",
    "version": "552.0.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_552.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -11602,24 +11413,6 @@
    "size": 98132697
   },
   {
-   "name": "抖音多开_37.9.0",
-   "bundleIdentifier": "cn.aggregate.09c0092649b5",
-   "versionDescription": "jiejingfan·2026.03.10 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "37.9.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3%E5%A4%9A%E5%BC%80_37.9.0.ipa",
-   "iconURL": "",
-   "size": 631918018
-  },
-  {
-   "name": "抖音_37.9.0",
-   "bundleIdentifier": "cn.aggregate.5382e53b6298",
-   "versionDescription": "jiejingfan·2026.03.10 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "37.9.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/%E6%8A%96%E9%9F%B3_37.9.0.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 642824666
-  },
-  {
    "name": "Spotify_9.1.24_Eevee6.6_解锁会员功能",
    "bundleIdentifier": "cn.aggregate.spotify",
    "versionDescription": "qlam·2026.03.10",
@@ -11667,7 +11460,7 @@
   {
    "name": "闲鱼_7.25.30_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.e8c143ff5439",
-   "versionDescription": "qlam·2026.03.09 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.03.09",
    "version": "7.25.30",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.25.30_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -11712,7 +11505,7 @@
   {
    "name": "快手_14.2.10_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.27e061da17db",
-   "versionDescription": "qlam·2026.03.09 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.03.09",
    "version": "14.2.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.2.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -11802,7 +11595,7 @@
   {
    "name": "腾讯视频_9.03.15_去广告",
    "bundleIdentifier": "cn.aggregate.1742a803ed01",
-   "versionDescription": "qlam·2026.03.04 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.03.04",
    "version": "9.03.15",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91_9.03.15_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/f587153246f77af9fbf8445499400c26.png",
@@ -11811,7 +11604,7 @@
   {
    "name": "爱奇艺_17.2.5_去广告",
    "bundleIdentifier": "cn.aggregate.63bec1144db4",
-   "versionDescription": "qlam·2026.03.04 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.03.04",
    "version": "17.2.5",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_17.2.5_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -11901,7 +11694,7 @@
   {
    "name": "闲鱼_7.25.20_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.9d9f3fce9ec2",
-   "versionDescription": "qlam·2026.03.02 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.03.02",
    "version": "7.25.20",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.25.20_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -11910,7 +11703,7 @@
   {
    "name": "抖音_37.8.0纯净版",
    "bundleIdentifier": "cn.aggregate.fb771f5c3b46",
-   "versionDescription": "qlam·2026.03.02 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.03.02",
    "version": "37.8.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_37.8.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -12018,7 +11811,7 @@
   {
    "name": "TikTok_43.9.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.02.27 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.02.27",
    "version": "43.9.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_43.9.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -12081,7 +11874,7 @@
   {
    "name": "支付宝_10.8.30",
    "bundleIdentifier": "cn.aggregate.9656dfe85dd9",
-   "versionDescription": "zgios·2026.02.26 | qlam·2026.02.23 / 支付宝——蚂蚁集团移动支付与生活服务平台，支持付款、理财、缴费与城市服务。",
+   "versionDescription": "zgios·2026.02.26 | qlam·2026.02.23",
    "version": "10.8.30",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%94%AF%E4%BB%98%E5%AE%9D_10.8.30.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231110/715333fdda09c354c3a662122af07997.png",
@@ -12117,7 +11910,7 @@
   {
    "name": "‎WhatsApp_26.4.73",
    "bundleIdentifier": "cn.aggregate.whatsapp",
-   "versionDescription": "zgios·2026.02.26 / WhatsApp——Meta 旗下跨平台即时通讯应用。",
+   "versionDescription": "zgios·2026.02.26",
    "version": "26.4.73",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E2%80%8EWhatsApp_26.4.73.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
@@ -12144,7 +11937,7 @@
   {
    "name": "Facebook_550.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "zgios·2026.02.26 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "zgios·2026.02.26",
    "version": "550.0.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_550.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -12423,7 +12216,7 @@
   {
    "name": "爱奇艺_17.2.0_去广告",
    "bundleIdentifier": "cn.aggregate.700d4b040c79",
-   "versionDescription": "qlam·2026.02.16 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.02.16",
    "version": "17.2.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_17.2.0_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -12468,7 +12261,7 @@
   {
    "name": "优酷_11.1.79_去广告",
    "bundleIdentifier": "cn.aggregate.971a4e0b94d8",
-   "versionDescription": "qlam·2026.02.16 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.02.16",
    "version": "11.1.79",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BC%98%E9%85%B7_11.1.79_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
@@ -12639,7 +12432,7 @@
   {
    "name": "TikTok_43.8.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.02.13 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.02.13",
    "version": "43.8.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_43.8.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -13062,7 +12855,7 @@
   {
    "name": "抖音_37.7.0纯净版",
    "bundleIdentifier": "cn.aggregate.36648754a98c",
-   "versionDescription": "qlam·2026.02.08 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.02.08",
    "version": "37.7.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_37.7.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -13161,7 +12954,7 @@
   {
    "name": "抖音_37.6.0纯净版",
    "bundleIdentifier": "cn.aggregate.2e9d6e2f4351",
-   "versionDescription": "qlam·2026.02.03 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.02.03",
    "version": "37.6.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_37.6.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -13170,7 +12963,7 @@
   {
    "name": "YouTube Music_9.04.1",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "zgios·2026.02.03 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "zgios·2026.02.03",
    "version": "9.04.1",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_9.04.1.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -13251,7 +13044,7 @@
   {
    "name": "TikTok_43.6.1_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.02.02 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.02.02",
    "version": "43.6.1",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_43.6.1_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -13260,7 +13053,7 @@
   {
    "name": "QQ音乐_20.1.0_优化增强",
    "bundleIdentifier": "cn.aggregate.dc9da2a3411e",
-   "versionDescription": "qlam·2026.02.02 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2026.02.02",
    "version": "20.1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90_20.1.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "",
@@ -13323,7 +13116,7 @@
   {
    "name": "TikTok_43.6.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2026.02.01 | qlam·2026.01.30 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2026.02.01 | qlam·2026.01.30",
    "version": "43.6.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_43.6.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -13350,7 +13143,7 @@
   {
    "name": "快手_14.0.30_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.d32ec55e8ca2",
-   "versionDescription": "qlam·2026.01.30 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.01.30",
    "version": "14.0.30",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.0.30_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -13465,15 +13258,6 @@
    "size": 179615884
   },
   {
-   "name": "抖音_37.5.0_多开",
-   "bundleIdentifier": "cn.aggregate.7b1b2ad9ad81",
-   "versionDescription": "iosi·2026.01.23 | qlam·2026.01.24 | jiejingfan·2026.01.25 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
-   "version": "37.5.0",
-   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_37.5.0_%E5%A4%9A%E5%BC%80.ipa",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "size": 713431333
-  },
-  {
    "name": "酷我音乐-破解版_需登录账号 无广告 无弹窗",
    "bundleIdentifier": "cn.aggregate.d01ddf06e219",
    "versionDescription": "qlam·2026.01.24 / 酷我音乐——在线音乐与音频内容平台。",
@@ -13508,6 +13292,15 @@
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.2.8_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
    "size": 179168241
+  },
+  {
+   "name": "抖音_37.5.0_多开",
+   "bundleIdentifier": "cn.aggregate.7b1b2ad9ad81",
+   "versionDescription": "iosi·2026.01.23 | qlam·2026.01.24",
+   "version": "37.5.0",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_37.5.0_%E5%A4%9A%E5%BC%80.ipa",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
+   "size": 713431333
   },
   {
    "name": "全民K歌_10.4.38_优化增强",
@@ -13602,7 +13395,7 @@
   {
    "name": "抖音_36.9.0_官替",
    "bundleIdentifier": "cn.aggregate.0970da94a540",
-   "versionDescription": "iosi·2026.01.23 | qlam·2025.12.04 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "iosi·2026.01.23 | qlam·2025.12.04",
    "version": "36.9.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_36.9.0_%E5%AE%98%E6%9B%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -13611,7 +13404,7 @@
   {
    "name": "快手_14.0.20_@tkdashen",
    "bundleIdentifier": "tkdashen.ipa",
-   "versionDescription": "iosi·2026.01.23 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "iosi·2026.01.23",
    "version": "14.0.20",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BF%AB%E6%89%8B_14.0.20_%40tkdashen.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -13647,7 +13440,7 @@
   {
    "name": "小红书_9.18",
    "bundleIdentifier": "cn.aggregate.19d4349aa493",
-   "versionDescription": "iosi·2026.01.23 / 小红书——生活方式分享社区。",
+   "versionDescription": "iosi·2026.01.23",
    "version": "9.18",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.18.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -13719,7 +13512,7 @@
   {
    "name": "YouTube_20.50.10_Plus",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "iosi·2026.01.23 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "iosi·2026.01.23",
    "version": "20.50.10",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/YouTube_20.50.10_Plus.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -13728,7 +13521,7 @@
   {
    "name": "YouTube_20.49.5_Plus",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "iosi·2026.01.23 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "iosi·2026.01.23",
    "version": "20.49.5",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/YouTube_20.49.5_Plus.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -13737,7 +13530,7 @@
   {
    "name": "YouTube Music_8.51.1",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "iosi·2026.01.23 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "iosi·2026.01.23",
    "version": "8.51.1",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/YouTube%20Music_8.51.1.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -13809,7 +13602,7 @@
   {
    "name": "TikTok_43.5.0_VB",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.01.23 | qlam·2026.01.22 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.01.23 | qlam·2026.01.22",
    "version": "43.5.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_43.5.0_VB.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -13818,7 +13611,7 @@
   {
    "name": "TikTok_43.0.0_BH",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "iosi·2026.01.23 | qlam·2025.12.23 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "iosi·2026.01.23 | qlam·2025.12.23",
    "version": "43.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/TikTok_43.0.0_BH.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -13854,7 +13647,7 @@
   {
    "name": "Instagram_412.0.0_RE",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "iosi·2026.01.23 | qlam·2026.01.17 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "iosi·2026.01.23 | qlam·2026.01.17",
    "version": "412.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Instagram_412.0.0_RE.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -13881,7 +13674,7 @@
   {
    "name": "Facebook_544.0.0",
    "bundleIdentifier": "cn.aggregate.facebook",
-   "versionDescription": "iosi·2026.01.23 / Facebook——Meta 旗下社交网络平台。",
+   "versionDescription": "iosi·2026.01.23",
    "version": "544.0.0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_544.0.0.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
@@ -14187,7 +13980,7 @@
   {
    "name": "闲鱼_7.24.60_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.f2f897fa56c4",
-   "versionDescription": "qlam·2026.01.17 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.01.17",
    "version": "7.24.60",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.24.60_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -14205,7 +13998,7 @@
   {
    "name": "抖音_37.4.0纯净版",
    "bundleIdentifier": "cn.aggregate.8517299d0d65",
-   "versionDescription": "qlam·2026.01.17 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.01.17",
    "version": "37.4.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_37.4.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -14214,7 +14007,7 @@
   {
    "name": "小红书_9.17.3_去水印",
    "bundleIdentifier": "cn.aggregate.02ba008d8ed6",
-   "versionDescription": "qlam·2026.01.17 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2026.01.17",
    "version": "9.17.3",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.17.3_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -14358,7 +14151,7 @@
   {
    "name": "快手_14.0.10_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.342c50f82dc1",
-   "versionDescription": "qlam·2026.01.13 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2026.01.13",
    "version": "14.0.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_14.0.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -14403,7 +14196,7 @@
   {
    "name": "TikTok_43.1.0@com.zhiliaoapp.musically",
    "bundleIdentifier": "com.zhiliaoapp.musically.ipa",
-   "versionDescription": "zgios·2026.01.13 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2026.01.13",
    "version": "43.1.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_43.1.0%40com.zhiliaoapp.musically.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -14439,7 +14232,7 @@
   {
    "name": "Alook_21.8_AppStore付费应用",
    "bundleIdentifier": "cn.aggregate.alook",
-   "versionDescription": "qlam·2026.01.13 | jiejingfan·2025.12.17 / Alook 浏览器——轻量快速 iOS 浏览器，支持广告拦截与多标签。",
+   "versionDescription": "qlam·2026.01.13 / Alook 浏览器——轻量快速 iOS 浏览器，支持广告拦截与多标签。",
    "version": "21.8",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Alook_21.8_AppStore%E4%BB%98%E8%B4%B9%E5%BA%94%E7%94%A8.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231210/0491078dd3a9bd40e6f528edc79af0a9.png",
@@ -14502,7 +14295,7 @@
   {
    "name": "TikTok_43.1.0_首次进入如果进入没网，打开设置，在第一个BHTikTok Plus选择国家区域，设置地区即可恢复",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "qlam·2026.01.10 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "qlam·2026.01.10",
    "version": "43.1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/TikTok_43.1.0_%E9%A6%96%E6%AC%A1%E8%BF%9B%E5%85%A5%E5%A6%82%E6%9E%9C%E8%BF%9B%E5%85%A5%E6%B2%A1%E7%BD%91%EF%BC%8C%E6%89%93%E5%BC%80%E8%AE%BE%E7%BD%AE%EF%BC%8C%E5%9C%A8%E7%AC%AC%E4%B8%80%E4%B8%AABHTikTok%20Plus%E9%80%89%E6%8B%A9%E5%9B%BD%E5%AE%B6%E5%8C%BA%E5%9F%9F%EF%BC%8C%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%8C%BA%E5%8D%B3%E5%8F%AF%E6%81%A2%E5%A4%8D.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -14520,7 +14313,7 @@
   {
    "name": "Instagram_411.0.0_密友功能，保存视频，照片无水印，去广告等多功能",
    "bundleIdentifier": "cn.aggregate.instagram",
-   "versionDescription": "qlam·2026.01.10 / Instagram——Meta 旗下图片与短视频社交平台。",
+   "versionDescription": "qlam·2026.01.10",
    "version": "411.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Instagram_411.0.0_%E5%AF%86%E5%8F%8B%E5%8A%9F%E8%83%BD%EF%BC%8C%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%EF%BC%8C%E7%85%A7%E7%89%87%E6%97%A0%E6%B0%B4%E5%8D%B0%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%E7%AD%89%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
@@ -14556,7 +14349,7 @@
   {
    "name": "微信_赵子龙改UI终版",
    "bundleIdentifier": "cn.aggregate.de1ac77ca325",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1_%E8%B5%B5%E5%AD%90%E9%BE%99%E6%94%B9UI%E7%BB%88%E7%89%88.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14565,7 +14358,7 @@
   {
    "name": "微信_皮卡丘终版",
    "bundleIdentifier": "cn.aggregate.34b00b7f9b1f",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1_%E7%9A%AE%E5%8D%A1%E4%B8%98%E7%BB%88%E7%89%88.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14574,7 +14367,7 @@
   {
    "name": "微信_独角兽新UI终版",
    "bundleIdentifier": "cn.aggregate.6f4fcafb9540",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1_%E7%8B%AC%E8%A7%92%E5%85%BD%E6%96%B0UI%E7%BB%88%E7%89%88.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14583,7 +14376,7 @@
   {
    "name": "微信_战狼免费终版",
    "bundleIdentifier": "cn.aggregate.2a71e9e1fcff",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1_%E6%88%98%E7%8B%BC%E5%85%8D%E8%B4%B9%E7%BB%88%E7%89%88.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14592,7 +14385,7 @@
   {
    "name": "微信_凡尔赛1.7（自签）",
    "bundleIdentifier": "cn.aggregate.7e18e9160452",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.7",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1_%E5%87%A1%E5%B0%94%E8%B5%9B1.7%EF%BC%88%E8%87%AA%E7%AD%BE%EF%BC%89.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14601,7 +14394,7 @@
   {
    "name": "微信_8.0.60官替",
    "bundleIdentifier": "cn.aggregate.21510b577b57",
-   "versionDescription": "iosi·2025.06.07 | qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "iosi·2025.06.07 | qlam·2026.01.08",
    "version": "8.0.60",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1_8.0.60%E5%AE%98%E6%9B%BF.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14610,7 +14403,7 @@
   {
    "name": "微信_1@com.qlam.asia",
    "bundleIdentifier": "com.qlam.asia.ipa",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1_1%40com.qlam.asia.ipa",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
@@ -14619,7 +14412,7 @@
   {
    "name": "微信@com.tencent.xin",
    "bundleIdentifier": "com.tencent.xin.ipa",
-   "versionDescription": "qlam·2026.01.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "qlam·2026.01.08",
    "version": "1.0",
    "downloadURL": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/%E5%BE%AE%E4%BF%A1%E5%BE%AE%E5%95%86%EF%BC%88%E8%87%AA%E6%B5%8B%E6%98%AF%E5%90%A6%E5%8F%AF%E7%94%A8%EF%BC%89/%E5%BE%AE%E4%BF%A1%40com.tencent.xin.ipa",
    "iconURL": "",
@@ -14763,7 +14556,7 @@
   {
    "name": "闲鱼_7.24.50_去广告_双指长按打开操作面板",
    "bundleIdentifier": "cn.aggregate.0944dfcca5b4",
-   "versionDescription": "qlam·2026.01.07 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2026.01.07",
    "version": "7.24.50",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.24.50_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -14781,7 +14574,7 @@
   {
    "name": "腾讯视频_9.02.85_去广告",
    "bundleIdentifier": "cn.aggregate.47b2504d7e3c",
-   "versionDescription": "qlam·2026.01.07 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.01.07",
    "version": "9.02.85",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91_9.02.85_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/f587153246f77af9fbf8445499400c26.png",
@@ -14817,7 +14610,7 @@
   {
    "name": "爱奇艺_16.12.7_去广告",
    "bundleIdentifier": "cn.aggregate.d76d12481ce3",
-   "versionDescription": "qlam·2026.01.07 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.01.07",
    "version": "16.12.7",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_16.12.7_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -14826,7 +14619,7 @@
   {
    "name": "抖音_37.3.0纯净版",
    "bundleIdentifier": "cn.aggregate.0bd899403fd8",
-   "versionDescription": "qlam·2026.01.07 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2026.01.07",
    "version": "37.3.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_37.3.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -14844,7 +14637,7 @@
   {
    "name": "小红书_9.16_去水印_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.b6fc5183fc01",
-   "versionDescription": "qlam·2026.01.07 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2026.01.07",
    "version": "9.16",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.16_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -14853,7 +14646,7 @@
   {
    "name": "优酷_11.1.71_去广告",
    "bundleIdentifier": "cn.aggregate.0878bd6fbd33",
-   "versionDescription": "qlam·2026.01.07 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2026.01.07",
    "version": "11.1.71",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BC%98%E9%85%B7_11.1.71_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
@@ -15168,7 +14961,7 @@
   {
    "name": "百度网盘 - [v13.17.1]_百度网盘去开屏以及摇一摇",
    "bundleIdentifier": "cn.aggregate.54b5a56f64f6",
-   "versionDescription": "qlam·2025.12.28 / 百度网盘——云存储服务，支持文件备份、分享与在线预览。",
+   "versionDescription": "qlam·2025.12.28",
    "version": "13.17.1",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%20-%20%5Bv13.17.1%5D_%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%E5%8E%BB%E5%BC%80%E5%B1%8F%E4%BB%A5%E5%8F%8A%E6%91%87%E4%B8%80%E6%91%87.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/318b3182df9cdff765c554198db8ba22.jpeg",
@@ -15195,7 +14988,7 @@
   {
    "name": "抖音_37.2.0纯净版",
    "bundleIdentifier": "cn.aggregate.ccae2f5eec14",
-   "versionDescription": "qlam·2025.12.28 | jiejingfan·2025.12.25 / 抖音——字节跳动短视频社交平台，收录海量创意短视频、直播与音乐内容。",
+   "versionDescription": "qlam·2025.12.28",
    "version": "37.2.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_37.2.0%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
@@ -15204,7 +14997,7 @@
   {
    "name": "快手 - [v13.11.31]_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.27c63cfd214c",
-   "versionDescription": "qlam·2025.12.28 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2025.12.28",
    "version": "13.11.31",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B%20-%20%5Bv13.11.31%5D_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -15222,7 +15015,7 @@
   {
    "name": "小红书 - [v9.15]_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.4115db839fb4",
-   "versionDescription": "qlam·2025.12.28 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.28",
    "version": "9.15",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6%20-%20%5Bv9.15%5D_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -15231,7 +15024,7 @@
   {
    "name": "小红书 - [v9.14.2]_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.1a83d9b80299",
-   "versionDescription": "qlam·2025.12.28 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.28",
    "version": "9.14.2",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6%20-%20%5Bv9.14.2%5D_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -15294,7 +15087,7 @@
   {
    "name": "QQ音乐 - [v20.0.0]_免费解锁臻品音质2.0",
    "bundleIdentifier": "cn.aggregate.16e8a905f4e3",
-   "versionDescription": "qlam·2025.12.28 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2025.12.28",
    "version": "20.0.0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90%20-%20%5Bv20.0.0%5D_%E5%85%8D%E8%B4%B9%E8%A7%A3%E9%94%81%E8%87%BB%E5%93%81%E9%9F%B3%E8%B4%A82.0.ipa",
    "iconURL": "",
@@ -15310,18 +15103,9 @@
    "size": 37995810
   },
   {
-   "name": "dy_37.2.0管替",
-   "bundleIdentifier": "cn.aggregate.4cd7cf843c33",
-   "versionDescription": "jiejingfan·2025.12.25",
-   "version": "37.2.0",
-   "downloadURL": "https://alist.jiejingfan.vip/d/ipa%E8%B5%84%E6%BA%90/iOS%E5%BA%94%E7%94%A8/dy/dy_37.2.0%E7%AE%A1%E6%9B%BF.ipa",
-   "iconURL": "",
-   "size": 564920632
-  },
-  {
    "name": "闲鱼_7.24.30_去广告",
    "bundleIdentifier": "cn.aggregate.9bbf12761df8",
-   "versionDescription": "qlam·2025.12.23 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2025.12.23",
    "version": "7.24.30",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.24.30_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -15465,7 +15249,7 @@
   {
    "name": "快手_13.11.20_优化增强_点击 APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.9b6410015e92",
-   "versionDescription": "qlam·2025.12.19 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2025.12.19",
    "version": "13.11.20",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_13.11.20_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E7%82%B9%E5%87%BB%20APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -15474,7 +15258,7 @@
   {
    "name": "小红书_9.14_去水印_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.aeeb272e64d3",
-   "versionDescription": "qlam·2025.12.19 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.19",
    "version": "9.14",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.14_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -15537,7 +15321,7 @@
   {
    "name": "小红书_9.13_去水印_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.1fe901355e44",
-   "versionDescription": "qlam·2025.12.15 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.15",
    "version": "9.13",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.13_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -15564,7 +15348,7 @@
   {
    "name": "YouTube_20.50.6",
    "bundleIdentifier": "cn.aggregate.youtube",
-   "versionDescription": "zgios·2025.12.15 / YouTube——全球最大视频分享平台，可在线观看与订阅海量视频内容。",
+   "versionDescription": "zgios·2025.12.15",
    "version": "20.50.6",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_20.50.6.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -15573,7 +15357,7 @@
   {
    "name": "YouTube Music_8.49.2",
    "bundleIdentifier": "cn.aggregate.youtubemusic",
-   "versionDescription": "zgios·2025.12.15 / YouTube Music——谷歌音乐流媒体服务，含官方曲库与 MV。",
+   "versionDescription": "zgios·2025.12.15",
    "version": "8.49.2",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_8.49.2.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
@@ -15591,7 +15375,7 @@
   {
    "name": "TikTok_42.9.0",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2025.12.15 | qlam·2025.12.15 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2025.12.15 | qlam·2025.12.15",
    "version": "42.9.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_42.9.0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -15627,7 +15411,7 @@
   {
    "name": "腾讯视频_9.02.61_去广告",
    "bundleIdentifier": "cn.aggregate.4deecc7b5e9e",
-   "versionDescription": "qlam·2025.12.11 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2025.12.11",
    "version": "9.02.61",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91_9.02.61_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/f587153246f77af9fbf8445499400c26.png",
@@ -15645,7 +15429,7 @@
   {
    "name": "爱奇艺_16.11.7_去广告",
    "bundleIdentifier": "cn.aggregate.bc3efd7c6a85",
-   "versionDescription": "qlam·2025.12.11 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2025.12.11",
    "version": "16.11.7",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%88%B1%E5%A5%87%E8%89%BA_16.11.7_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/b0653a6d92f997122589ba0f1b85cd3b.png",
@@ -15654,7 +15438,7 @@
   {
    "name": "快手_13.11.10_优化增强_APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
    "bundleIdentifier": "cn.aggregate.46dd8d86c3af",
-   "versionDescription": "qlam·2025.12.11 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2025.12.11",
    "version": "13.11.10",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_13.11.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_APP%E5%8F%B3%E4%B8%8B%E8%A7%92-%E6%88%91-%E7%82%B9%E5%BC%80%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%89%E6%A8%AA-%E9%95%BF%E6%8C%89%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%BC%80%E5%90%AF%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -15690,7 +15474,7 @@
   {
    "name": "优酷_11.1.65_去广告",
    "bundleIdentifier": "cn.aggregate.fc6305351fa7",
-   "versionDescription": "qlam·2025.12.11 / 全局去广告。会员无解",
+   "versionDescription": "qlam·2025.12.11",
    "version": "11.1.65",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BC%98%E9%85%B7_11.1.65_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
@@ -15825,7 +15609,7 @@
   {
    "name": "微信WX_8.0.66",
    "bundleIdentifier": "cn.aggregate.5e1d8ed6905b",
-   "versionDescription": "zgios·2025.12.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.12.08",
    "version": "8.0.66",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1WX_8.0.66.ipa",
    "iconURL": "",
@@ -15834,7 +15618,7 @@
   {
    "name": "微信QY_8.0.66",
    "bundleIdentifier": "cn.aggregate.c96770ebf921",
-   "versionDescription": "zgios·2025.12.08 / 微信（WeChat）——腾讯出品的即时通讯与社交生活平台，支持文字/语音/视频通话、朋友圈、支付及小程序。",
+   "versionDescription": "zgios·2025.12.08",
    "version": "8.0.66",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1QY_8.0.66.ipa",
    "iconURL": "",
@@ -15843,7 +15627,7 @@
   {
    "name": "小红书_9.12_去水印_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.b5927a6e0645",
-   "versionDescription": "qlam·2025.12.08 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.08",
    "version": "9.12",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.12_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -15852,7 +15636,7 @@
   {
    "name": "小红书_9.11.2_去水印_设置界面右上角打开菜单功能",
    "bundleIdentifier": "cn.aggregate.4a2dba250005",
-   "versionDescription": "qlam·2025.12.08 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.08",
    "version": "9.11.2",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.11.2_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -15888,7 +15672,7 @@
   {
    "name": "QQ音乐_14.11.5_优化增强",
    "bundleIdentifier": "cn.aggregate.4895ffc4984c",
-   "versionDescription": "qlam·2025.12.08 / QQ 音乐——腾讯音乐平台，海量正版曲库与高品质音频。",
+   "versionDescription": "qlam·2025.12.08",
    "version": "14.11.5",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/QQ%E9%9F%B3%E4%B9%90_14.11.5_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "",
@@ -15906,7 +15690,7 @@
   {
    "name": "闲鱼_7.23.90_去广告",
    "bundleIdentifier": "cn.aggregate.fd10c43135e0",
-   "versionDescription": "qlam·2025.12.04 / 官方砸壳，分身版",
+   "versionDescription": "qlam·2025.12.04",
    "version": "7.23.90",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.23.90_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
@@ -15942,7 +15726,7 @@
   {
    "name": "快手_13.10.40_优化增强",
    "bundleIdentifier": "cn.aggregate.1dc543007b84",
-   "versionDescription": "qlam·2025.12.04 / 支持无水印下载，登录后在我-右上角三条杠-点击下方中间空白处",
+   "versionDescription": "qlam·2025.12.04",
    "version": "13.10.40",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_13.10.40_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
@@ -15951,7 +15735,7 @@
   {
    "name": "小红书_9.11_去水印",
    "bundleIdentifier": "cn.aggregate.8df91d612a42",
-   "versionDescription": "qlam·2025.12.04 / 小红书——生活方式分享社区。",
+   "versionDescription": "qlam·2025.12.04",
    "version": "9.11",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.11_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
@@ -16113,7 +15897,7 @@
   {
    "name": "支付宝XD_10.8.6@com.alipay.iphoneclient",
    "bundleIdentifier": "com.alipay.iphoneclient.ipa",
-   "versionDescription": "zgios·2025.11.29 / 支付宝——蚂蚁集团移动支付与生活服务平台，支持付款、理财、缴费与城市服务。",
+   "versionDescription": "zgios·2025.11.29",
    "version": "10.8.6",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%94%AF%E4%BB%98%E5%AE%9DXD_10.8.6%40com.alipay.iphoneclient.ipa",
    "iconURL": "",
@@ -16122,7 +15906,7 @@
   {
    "name": "TikTok_42.7.0_BH",
    "bundleIdentifier": "cn.aggregate.tiktok",
-   "versionDescription": "zgios·2025.11.29 | qlam·2025.11.29 / TikTok——抖音国际版，全球短视频社交平台。",
+   "versionDescription": "zgios·2025.11.29 | qlam·2025.11.29",
    "version": "42.7.0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_42.7.0_BH.ipa",
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
@@ -16194,7 +15978,7 @@
  ],
  "_meta": {
   "generated_at": "2026-11-29 07:16:46",
-  "total_apps": 1798,
+  "total_apps": 1774,
   "stats": {
    "before": 8626,
    "after": 3000,
@@ -16204,10 +15988,10 @@
     "zgios": 327,
     "iosi": 195,
     "lewsky": 190,
-    "aifeng": 29,
-    "jiejingfan": 24
+    "aifeng": 29
    },
-   "excluded_by_category": 3668
+   "excluded_by_category": 3668,
+   "disabled_source_removed": 24
   },
   "changes": {
    "added": 3000,
@@ -16219,8 +16003,7 @@
    "zgios": 327,
    "iosi": 195,
    "lewsky": 190,
-   "aifeng": 29,
-   "jiejingfan": 24
+   "aifeng": 29
   },
   "filter": {
    "excluded_by_category": 3668,

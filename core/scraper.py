@@ -19,7 +19,7 @@ from typing import List, Dict, Any, Optional, Tuple
 
 from .config import SourceConfig, AppSettings
 from .models import AppRecord
-from .filter import is_excluded_dir
+from .filter import is_excluded_dir, is_game_name
 
 CTX = ssl._create_unverified_context()
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
@@ -186,6 +186,9 @@ class AListScraper:
                 if size < self.settings.min_size_mb * 1024 * 1024:
                     continue
                 if any(kw.lower() in name.lower() for kw in self.settings.skip_keywords):
+                    continue
+                # 采集阶段游戏词硬过滤：文件名命中 53 词表即不入采集名单
+                if is_game_name(name):
                     continue
                 results.append(AppRecord(
                     name=name,

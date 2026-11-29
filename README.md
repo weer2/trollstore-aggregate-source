@@ -27,15 +27,13 @@
 | 4 | lewsky | 乐玩 iOS | ios.lewsky.top | /iOS资源 等 |
 | 5 | qlam | 清烟资源库 | pan.qlam.cc | /苹果应用 等 |
 | 6 | iossq | IOS神器 | pan.iossq.top | /苹果 |
-| 7 | iosqh | 情海网盘 | wp.iosqh.top | /iOS资源专区 /情海定制 /Torllstore |
-| 8 | iosi | IOSI 网盘 | pan.iosi.vip | /砸壳 /自签 /巨魔 |
-| 9 | jiejingfan | 晴天网盘 | alist.jiejingfan.vip | /ipa资源 /Trollstore |
-| 10 | w56 | 小胡爱折腾 | alist.5-6.vip | /01苹果IPA /trollstore |
-| 11 | nyxz | NYXZ 分享 | share.nyxz166.com | /IOS-Games /IOS-TrollStore |
+| 7 | iosi | IOSI 网盘 | pan.iosi.vip | /砸壳 /自签 /巨魔 |
+| 8 | nyxz | NYXZ 分享 | share.nyxz166.com | /IOS-Games /IOS-TrollStore |
+
+> 已删除（不再抓取）：`iosqh` 情海网盘、`jiejingfan` 晴天网盘、`w56` 小胡爱折腾（存储损坏）。
 
 > **为什么不需要密码？** 实测 11 站的 `/api/fs/list` 传空密码均返回 `code:200`，所有采集目录（含宅哥 / 清烟 / 叶子库等原"带密码"站的 IPA 目录）都是 AList 公开可读的。网站前端的 `const PWD` / `let password` 只是 UI 门禁，不保护 API。仅真正的 VIP 目录（如 `pan.iosi.vip/VIP`）返回 403，但不在采集范围内。密码抓取模块保留为可选（`--fetch-passwords`），默认关闭。
 >
-> 情海网盘（wp.iosqh.top）的 WAF 会拦截部分出口 IP（返回 418/502）；GitHub Actions 的海外出口 IP 不受影响，部署后自动采集。本机采集报 WAF 错误属正常，不影响云端定时任务。
 
 ## 目录结构
 
@@ -146,19 +144,21 @@ GitHub 提供免费的 Actions 运行时（每月 2000 分钟）和 Pages 静态
 ## 下载直链说明
 
 - **签名站自动补签**：部分 AList 站（如乐玩 lewsky）的 `/d/` 直链需要签名，否则返回 51 字节的 `{"code":401,"message":"expire missing"}`。采集器会调用 `/api/fs/get` 获取形如 `xxx=:0` 的永久签名并拼到直链，保证下载到真实 IPA。
-- **故障站剔除**：晴天网盘 jiejingfan 在部分网络环境不可达，小胡 5-6.vip 的 AList 存储配置损坏（`storage not found`），已从配置中禁用。
-- **来源标注**：网盘 KEY 一律用域名主品牌简称（gfm.zgios.cn→`zgios`、wp.iosqh.top→`iosqh`，其余 `aifeng`/`yeziku`/`lewsky`/`qlam`/`iossq`/`iosi`/`jiejingfan`/`nyxz` 同理）；`developerName` 取主源 Key，应用描述以 `<KEY>·<日期>` 开头，多源以 ` | ` 并列。
-- **游戏过滤**：游戏、美化、越狱、电脑、安卓、证书类应用及插件全部剔除；文件名含 `_全功能.ipa` 的条目一律按游戏剔除；源文件控制在 1MB 内。另有 **49 个游戏关键词硬表**（无限/无敌/秒杀/全功能/端游/手游/锁血/通关/部落/狙杀/荒野/封号/狂野/飞车/对决/透视/钻石/英雄/神魔/战神/冰之龙/重生/江湖/修改器/霸王/无尽/暖雪/精灵/国服/游戏/狙击/突围/避难/物语/终极/逃亡/传说/大亨/法师/物种/点杀/征战/竞速/格斗/地牢/国际服/敌人/特工/失落），对**应用名称和应用描述**任一命中即剔除，全局生效（含 jiejingfan / iosqh 两源）。
+- **故障站剔除**：晴天网盘 jiejingfan、情海网盘 iosqh 按用户要求删除，小胡 5-6.vip 的 AList 存储配置损坏（`storage not found`），均已从配置中禁用。
+- **来源标注**：网盘 KEY 一律用域名主品牌简称（gfm.zgios.cn→`zgios`、pan.qlam.cc→`qlam`，其余 `aifeng`/`yeziku`/`lewsky`/`iossq`/`iosi`/`nyxz` 同理）；应用描述以 `<KEY>·<日期>` 开头，多源以 ` | ` 并列。
+- **游戏过滤**：游戏、美化、越狱、电脑、安卓、证书类应用及插件全部剔除；文件名含 `_全功能.ipa` 的条目一律按游戏剔除；源文件控制在 1MB 内。另有 **53 个游戏关键词硬表**（49 词 + 勇士/僵尸/之战/神域），对**应用名称和应用描述**任一命中即剔除；文件名命中即在**采集阶段**不入采集名单，全局生效。
+- **停用源**：`jiejingfan`（晴天网盘）与 `iosqh`（情海网盘）已按用户要求删除，不再抓取；重建时仅来自这两源的条目整条剔除，多源条目去掉其来源标记。当前启用 8 源：zgios / aifeng / yeziku / lewsky / qlam / iossq / iosi / nyxz。
+- **常用软件描述**：微信、抖音、QQ、支付宝、淘宝、快手、小红书、YouTube、Telegram 等常用软件的 `versionDescription` 只保留来源 Key 与网盘日期，不写软件介绍；其他软件保留简短介绍。
 
 
 ## 图标与来源标注
 
 - 软件源图标：`assets/logo.png`（紫粉渐变随机配色 + 8 个聚合节点），顶层 `iconURL` 指向该文件的 raw 地址，巨魔增强版列表中直接显示。
 - 应用图标：`core/icon_enricher.py` 从参考源 `ipa.312752.cn/appstore` 的 564 条图标映射表匹配（精确核心名 + 相似度 ≥0.86 的模糊匹配防错配），不足部分由 iTunes Search API 低频补抓（命中即写入 `data/icon_meta_cache.json`，永久缓存、重复运行零请求；iTunes 出口 IP 被 403 限流时自动熔断）。匹配不到则 `iconURL` 留空。
-- 应用来源仅用网盘源 Key（域名主品牌简称），例如 `lewsky`、`zgios`、`iosqh`、`qlam`；`developerName`、副标题、公告不出现中文网盘名。应用描述格式为 `<源Key>·<网盘更新日期> | <源Key>·<日期> / <软件介绍>`，例如 `jiejingfan·2026.11.26 / 抖音——字节跳动短视频社交平台…`；多网盘按 ` | ` 并列各自的更新日期，例如 `zgios·2026.11.26 | yeziku·2026.09.01 | qlam·2026.11.24 / 悬浮按钮可以开启功能…`。无真实介绍时只列来源与日期，绝不生成「XX —— 来自 YY 的 iOS 应用」占位文案。
+- 应用来源仅用网盘源 Key（域名主品牌简称），例如 `lewsky`、`zgios`、`qlam`；副标题、公告不出现中文网盘名。应用描述格式为 `<源Key>·<网盘更新日期> | <源Key>·<日期> / <软件介绍>`，例如 `zgios·2026.11.26 / 悬浮按钮可以开启功能…`；多网盘按 ` | ` 并列各自的更新日期。**微信/抖音/QQ 等常用软件与无介绍的软件只列来源与日期**（如 `qlam·2026.11.26`），绝不生成「XX —— 来自 YY 的 iOS 应用」占位文案。
 - 软件介绍来源：内置词典 → 参考源 `versionDescription` 短句 → iTunes `description` 截取首句（≤46 字），均无则留空。
 - 游戏目录硬过滤：`/ipa分享/游戏ipa` 及其全部子目录（5/4/3/游/游1/游2 等）在**采集阶段整棵剪枝**，并在 `filter.py` 再次兜底；不再依赖文件名关键词。
-- 源文件约 500KB（字段精简 + 49 词硬过滤后，1326 应用），低于 1MB。
+- 源文件约 754KB（8 源、1774 应用、53 词硬过滤 + 常用软件去介绍后），低于 1MB。
 
 
 ## 巨魔增强版字段兼容说明
@@ -181,4 +181,4 @@ App 对象精简为最小 7 字段（用户要求）：
 
 `TSIPASource` 读取顶层 `sourceicon`/`iconURL` 作为源图标，`apps`（或 `packages`）作为应用数组——两者都已写入。
 
-情海网盘（wp.iosqh.top）采集器已做两处修复：① `list_dir` 自动翻页（旧版只取第一页，单目录 >500 项时子目录被漏采，是「抓取不全」的根因）；② 只抓 `/iOS资源专区`、`/情海定制`、`/Torllstore` 三个目录，递归深度 5，单站时限 180s。
+情海网盘（wp.iosqh.top）曾做两处修复（`list_dir` 自动翻页 + 指定三目录深递归），但该站已按用户要求删除，不再抓取。

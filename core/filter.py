@@ -88,7 +88,7 @@ _GAME_KEYWORDS = (
     "霸王", "无尽", "暖雪", "精灵", "国服", "游戏", "狙击", "突围",
     "避难", "物语", "终极", "逃亡", "传说", "大亨", "法师", "物种",
     "点杀", "征战", "竞速", "格斗", "地牢", "国际服", "敌人", "特工",
-    "失落",
+    "失落", "勇士", "僵尸", "之战", "神域",
 )
 _GAME_KW_RX = re.compile("|".join(re.escape(k) for k in _GAME_KEYWORDS), re.I)
 
@@ -149,6 +149,11 @@ def is_excluded_dir(path: str) -> bool:
 
 
 _CERT_PATH_RX = re.compile(r"/(?:越狱工具|Dylib插件|巨魔插件|TrollFools|砸壳工具)", re.I)
+
+
+def is_game_name(name: str) -> bool:
+    """采集阶段判定：仅凭 IPA 文件名命中游戏关键词即剔除（无需描述）。"""
+    return bool(_GAME_KW_RX.search(name or ""))
 
 
 def filter_apps(apps: List[Any]) -> Tuple[List[Any], int]:

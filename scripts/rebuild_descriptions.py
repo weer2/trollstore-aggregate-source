@@ -35,6 +35,19 @@ from core.merger import latest_date
 
 _, settings = load_config()
 
+# 停用源：sites.json 中 enabled=false 的源，重建时从已有数据里清除。
+# - 仅来自停用源的条目整条剔除
+# - 多源条目去掉停用源 Key 与日期，保留其余来源
+def _disabled_keys() -> set:
+    path = os.path.join(BASE_DIR, "config", "sites.json")
+    try:
+        raw = json.load(open(path, encoding="utf-8"))
+        return {s["key"] for s in raw.get("sources", []) if not s.get("enabled", True)}
+    except Exception:
+        return set()
+
+DISABLED_KEYS = _disabled_keys()
+
 DOMAIN_PREFIX = re.compile(r"^(?:(?:[a-z0-9-]+\.)+[a-z]{2,}|aggregate)\s*\|\s*", re.I)
 
 # 旧 KEY -> 域名主品牌简称（用户约定：网盘 KEY 一律用域名主品牌）
@@ -100,9 +113,13 @@ def extract_intro(app: dict, enricher: AppEnricher) -> str:
     return enricher.lookup_description(app.get("name", "")) or ""
 
 
-def convert(app: dict, enricher: AppEnricher) -> AppRecord:
-    srcs = extract_sources(app)
+def convert(app: dict, enricher: AppEnricher) -> AppRecord | None:
+    srcs = [s for s in extract_sources(app) if s not in DISABLED_KEYS]
+    # 仅来自停用源的条目不再保留
+    if not srcs:
+        return None
     _, source_dates, intro = parse_old_description(old_text(app))
+    source_dates = {k: v for k, v in source_dates.items() if k not in DISABLED_KEYS}
     return AppRecord(
         name=app.get("name", ""),
         download_url=app.get("downloadURL", ""),
@@ -149,7 +166,8 @@ def main() -> None:
 
     raw, removed = filter_apps(data.get("apps", []))
     enricher = AppEnricher(enabled=True)
-    records = [convert(a, enricher) for a in raw]
+    records = [r for a in raw if (r := convert(a, enricher)) is not None]
+    disabled_removed = len(raw) - len(records)
     records, dup_removed = dedup_and_sort(records)
     apps = [r.to_altstore_app(settings) for r in records]
 
@@ -163,6 +181,7 @@ def main() -> None:
     meta["total_apps"] = len(apps)
     stats = meta.setdefault("stats", {})
     stats["excluded_by_category"] = int(stats.get("excluded_by_category", 0)) + removed
+    stats["disabled_source_removed"] = disabled_removed
     stats["duplicates_removed"] = stats.get("duplicates_removed", 0) + dup_removed
     stats["by_source"] = dict(by_source.most_common())
     meta["sources"] = stats["by_source"]

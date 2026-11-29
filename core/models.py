@@ -105,6 +105,24 @@ class AppRecord:
         re.I,
     )
 
+    # 常用软件：介绍是常识，描述只保留来源 Key + 日期，不写软件介绍。
+    # 用规范化名匹配（去版本号/括号/@id 后），覆盖多开/Pro/管替等变体。
+    _COMMON_APPS = (
+        "微信", "wechat", "抖音", "tiktok", "qq", "支付宝", "alipay",
+        "淘宝", "京东", "拼多多", "百度", "高德地图", "腾讯视频", "爱奇艺",
+        "优酷", "哔哩哔哩", "bilibili", "网易云音乐", "qq音乐", "微博",
+        "小红书", "快手", "美团", "饿了么", "滴滴出行", "12306", "知乎",
+        "豆瓣", "闲鱼", "钉钉", "企业微信", "wps", "腾讯会议", "飞书",
+        "夸克", "uc浏览器", "youtube", "telegram", "instagram", "facebook",
+        "whatsapp", "twitter", "netflix", "spotify", "gmail", "chrome",
+        "safari", "百度网盘", "阿里云盘", "迅雷",
+    )
+
+    @classmethod
+    def _is_common_app(cls, name: str) -> bool:
+        core = normalize_app_name(name)
+        return bool(core) and any(c in core for c in cls._COMMON_APPS)
+
     @staticmethod
     def _fmt_date(value: str) -> str:
         """把 ISO 日期转成 YYYY.MM.DD；无效返回空串。"""
@@ -151,7 +169,9 @@ class AppRecord:
         srcs = list(dict.fromkeys(
             self.all_sources or ([self.source_key] if self.source_key else [])
         ))
-        desc = self.build_description(srcs, self.description, self.source_dates)
+        # 常用软件（微信/抖音等）只列来源 Key 与日期，不写软件介绍
+        intro = "" if self._is_common_app(self.name) else self.description
+        desc = self.build_description(srcs, intro, self.source_dates)
 
         # bundle id：优先真实 id，否则用规范化名的 ASCII 部分；全中文名用指纹哈希兜底
         if self.bundle_id:
