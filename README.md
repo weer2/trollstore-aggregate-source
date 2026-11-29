@@ -149,34 +149,39 @@ GitHub 提供免费的 Actions 运行时（每月 2000 分钟）和 Pages 静态
 - **游戏过滤**：游戏、美化、越狱、电脑、安卓、证书类应用及插件全部剔除；文件名含 `_全功能.ipa` 的条目一律按游戏剔除；源文件控制在 1MB 内。另有 **53 个游戏关键词硬表**（49 词 + 勇士/僵尸/之战/神域），对**应用名称和应用描述**任一命中即剔除；文件名命中即在**采集阶段**不入采集名单，全局生效。
 - **停用源**：`jiejingfan`（晴天网盘）与 `iosqh`（情海网盘）已按用户要求删除，不再抓取；重建时仅来自这两源的条目整条剔除，多源条目去掉其来源标记。当前启用 8 源：zgios / aifeng / yeziku / lewsky / qlam / iossq / iosi / nyxz。
 - **常用软件描述**：微信、抖音、QQ、支付宝、淘宝、快手、小红书、YouTube、Telegram、番茄畅听/小说、千阅、酷狗、酷我、美图秀秀、扫描全能王、YouTube Music、汽水音乐、TrollInstallerX、Alook 等常见软件的 `versionDescription` 留空（通用介绍无意义）；其他软件保留简短介绍。
-- **字段搬迁**：源 Key 与网盘日期从 `versionDescription` 移到 `bundleIdentifier`（如 `qlam·2026.11.28 | zgios·2026.11.26`）；`versionDescription` 只保留软件介绍。重建脚本同时兼容新旧两种格式。
+- **字段格式**：按参考源 `ipa.312752.cn/appstore` 同构输出，恢复 `type` / `lock` / `isLanZouCloud` / `versionDate` / `tintColor`，`size` 用字符串；源 Key 与网盘日期写入合法 bundle id `com.leon.<源Key>.<日期>`，`versionDescription` 只保留软件介绍。重建脚本兼容新旧两种格式。
 
 
 ## 图标与来源标注
 
 - 软件源图标：`assets/logo.png`（紫粉渐变随机配色 + 8 个聚合节点），顶层 `iconURL` 指向该文件的 raw 地址，巨魔增强版列表中直接显示。
 - 应用图标：`core/icon_enricher.py` 从参考源 `ipa.312752.cn/appstore` 的 564 条图标映射表匹配（精确核心名 + 相似度 ≥0.86 的模糊匹配防错配），不足部分由 iTunes Search API 低频补抓（命中即写入 `data/icon_meta_cache.json`，永久缓存、重复运行零请求；iTunes 出口 IP 被 403 限流时自动熔断）。匹配不到则 `iconURL` 留空。
-- 应用来源仅用网盘源 Key（域名主品牌简称），例如 `lewsky`、`zgios`、`qlam`；副标题、公告不出现中文网盘名。**来源与日期写入 `bundleIdentifier`**：`<源Key>·<网盘更新日期> | <源Key>·<日期>`，例如 `zgios·2026.11.26 | qlam·2026.11.24`；`versionDescription` 只留软件介绍（如 `悬浮按钮可以开启功能…`）。常用软件与无介绍的软件描述留空，绝不生成「XX —— 来自 YY 的 iOS 应用」占位文案。
+- 应用来源仅用网盘源 Key（域名主品牌简称），例如 `lewsky`、`zgios`、`qlam`；副标题、公告不出现中文网盘名。**来源与日期写入合法 `bundleIdentifier`**：`com.leon.<源Key>.<yyyymmdd>`，多源用 `.x.` 并列，例如 `com.leon.lewsky.20261128.x.qlam.20261128`；`versionDescription` 只留软件介绍（如 `悬浮按钮可以开启功能…`）。常用软件与无介绍的软件描述留空，绝不生成「XX —— 来自 YY 的 iOS 应用」占位文案。
 - 软件介绍来源：内置词典 → 参考源 `versionDescription` 短句 → iTunes `description` 截取首句（≤46 字），均无则留空。
 - 游戏目录硬过滤：`/ipa分享/游戏ipa` 及其全部子目录（5/4/3/游/游1/游2 等）在**采集阶段整棵剪枝**，并在 `filter.py` 再次兜底；不再依赖文件名关键词。
-- 源文件约 702KB（8 源、1773 应用、53 词硬过滤 + 常用软件去介绍 + 字段搬迁后），低于 1MB。
+- 源文件约 884KB（8 源、1773 应用、53 词硬过滤 + 常用软件去介绍 + 兼容字段恢复后），低于 1MB。
 
 
 ## 巨魔增强版字段兼容说明
 
-App 对象精简为最小 7 字段（用户要求）：
+曾精简为 7 字段，但客户端软件源列表刷新空白。与 `ipa.312752.cn/appstore` 逐字段对照后确认：`type` / `lock` / `isLanZouCloud` / `versionDate` / `tintColor` 是客户端渲染 App 所需字段，`size` 必须是字符串，`bundleIdentifier` 必须是合法反域名。现按参考源同构输出 12 字段：
 
 | 字段 | 说明 |
 |---|---|
 | `name` | 应用名（去 `.ipa` 后缀） |
-| `bundleIdentifier` | 源标签 = `<源Key>·<网盘日期>`，多源按 ` \| ` 并列（用户要求，原 `cn.aggregate.*` 已删除） |
-| `versionDescription` | 只有软件介绍（常用软件留空），来源与日期已移到 `bundleIdentifier` |
+| `bundleIdentifier` | 合法反域名 `com.leon.<源Key>.<yyyymmdd>`，多源 `.x.` 并列；保留来源与日期 |
+| `type` | `0`（IPA 条目） |
 | `version` | 版本号（从文件名解析） |
+| `versionDate` | 最新网盘日期，ISO 格式 |
+| `versionDescription` | 只有软件介绍（常用软件留空） |
+| `lock` | `"0"`（无需解锁码） |
 | `downloadURL` | AList 签名永久直链 |
+| `isLanZouCloud` | `"0"`（非蓝奏云分享页） |
 | `iconURL` | 应用图标 |
-| `size` | 字节数整数（客户端按 NSNumber 展示大小） |
+| `tintColor` | `""` |
+| `size` | 字节数字符串（与参考源一致） |
 
-已移除字段：`identifier`、`developerName`、`description`、`versionDate`、`lock`、`type`，以及此前的 `isLanZouCloud`、`localizedDescription`、`tintColor`、`versions[]`。来源信息不丢——源 Key 与日期已并入 `bundleIdentifier`。
+已移除字段：`identifier`、`developerName`、`description`、`localizedDescription`、`versions[]`。顶层另含 `payURL` / `unlockURL`，与参考源一致。旧格式「`<源Key>·<日期> | …`」仍可解析，重建时会自动转成合法 bundle id。
 
 **去重规则**：指纹 = 软件标识 + 版本号，同名同版本只保留一个、同名不同版本各自保留；重复项按源顺序 `zgios → lewsky → iosi → qlam → 其余` 择优保留。**排序规则**：按该软件在全部网盘中的最新更新日期降序，最新的排最前。
 
