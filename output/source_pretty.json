@@ -2,8 +2,8 @@
  "name": "LEON🍎源",
  "identifier": "cn.aggregate.trollstore.daily",
  "subtitle": "多网盘聚合 · 每日自动同步",
- "message": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-16 16:19:51\n📦 应用总数：1841（体积上限保护）\n🔄 去重：7593 → 2726（去除重复 1738）\n📚 来源分布：zgios 801、nyxz 1、qlam 4329、iosi 441、lewsky 283\n✨ 变更：新增 411 / 移除 3 / 更新 49\n🚫 分类剔除 2550 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
- "description": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-16 16:19:51\n📦 应用总数：1841（体积上限保护）\n🔄 去重：7593 → 2726（去除重复 1738）\n📚 来源分布：zgios 801、nyxz 1、qlam 4329、iosi 441、lewsky 283\n✨ 变更：新增 411 / 移除 3 / 更新 49\n🚫 分类剔除 2550 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
+ "message": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-17 07:42:56\n📦 应用总数：1841（体积上限保护）\n🔄 去重：8527 → 3000（去除重复 1931）\n📚 来源分布：zgios 802、nyxz 1、lewsky 297、iosi 1315、qlam 4181\n✨ 变更：新增 351 / 移除 77 / 更新 12\n🚫 分类剔除 2633 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
+ "description": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-17 07:42:56\n📦 应用总数：1841（体积上限保护）\n🔄 去重：8527 → 3000（去除重复 1931）\n📚 来源分布：zgios 802、nyxz 1、lewsky 297、iosi 1315、qlam 4181\n✨ 变更：新增 351 / 移除 77 / 更新 12\n🚫 分类剔除 2633 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
  "website": "https://github.com/weer2/trollstore-aggregate-source",
  "sourceicon": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/assets/logo.png",
  "iconURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/assets/logo.png",
@@ -11,6 +11,48 @@
  "payURL": "",
  "unlockURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/output/leon.json",
  "apps": [
+  {
+   "name": "VideoGo_7.9.9",
+   "bundleIdentifier": "20261216.gfm.zgios.cn",
+   "type": 0,
+   "version": "7.9.9",
+   "versionDate": "2026-12-16T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/VideoGo_7.9.9.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "344480885"
+  },
+  {
+   "name": "Facet_0.2.5",
+   "bundleIdentifier": "20261216.ios.lewsky.top",
+   "type": 0,
+   "version": "0.2.5",
+   "versionDate": "2026-12-16T00:00:00+08:00",
+   "versionDescription": "Facet is designed for anyone seeking real",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Facet/Facet_0.2.5.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/22/1a/46/221a46eb-b8e8-f003-cbe5-6b888a293241/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+   "tintColor": "",
+   "size": "1621341"
+  },
+  {
+   "name": "Facet_0.2.4",
+   "bundleIdentifier": "20261216.ios.lewsky.top",
+   "type": 0,
+   "version": "0.2.4",
+   "versionDate": "2026-12-16T00:00:00+08:00",
+   "versionDescription": "Facet is designed for anyone seeking real",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Facet/Facet_0.2.4.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/22/1a/46/221a46eb-b8e8-f003-cbe5-6b888a293241/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+   "tintColor": "",
+   "size": "1620319"
+  },
   {
    "name": "Andarium_1.3-20",
    "bundleIdentifier": "20261216.ios.lewsky.top",
@@ -609,7 +651,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.27_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%97%AA%E9%80%80%E7%94%A8%E6%88%B7%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%95%86%E5%BA%97%E4%B8%8B%E8%BD%BD%E6%AD%A3%E7%89%88%E8%A6%86%E7%9B%96%EF%BC%8C%E4%BC%9A%E5%91%98%E8%BF%98%E5%9C%A8.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "47345074"
   },
@@ -647,11 +689,11 @@
    "type": 0,
    "version": "1.5.6",
    "versionDate": "2026-12-10T00:00:00+08:00",
-   "versionDescription": "",
+   "versionDescription": "本应用是一款照片拼图与成片工具。支持宫格排版、自由叠放、长图拼接、形状裁切、像素风格、照片美",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/%E7%8E%BB%E7%92%83%E5%8A%A9%E6%89%8B/%E7%8E%BB%E7%92%83%E5%8A%A9%E6%89%8B_1.5.6.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/7a/68/727a68d5-40ab-25dd-4c50-a5cb2fb84c46/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
    "tintColor": "",
    "size": "1270155"
   },
@@ -731,11 +773,11 @@
    "type": 0,
    "version": "1.5.2",
    "versionDate": "2026-12-10T00:00:00+08:00",
-   "versionDescription": "",
+   "versionDescription": "本应用是一款照片拼图与成片工具。支持宫格排版、自由叠放、长图拼接、形状裁切、像素风格、照片美",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/%E7%8E%BB%E7%92%83%E5%8A%A9%E6%89%8B/%E7%8E%BB%E7%92%83%E5%8A%A9%E6%89%8B_1.5.2.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/7a/68/727a68d5-40ab-25dd-4c50-a5cb2fb84c46/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
    "tintColor": "",
    "size": "1170480"
   },
@@ -857,11 +899,11 @@
    "type": 0,
    "version": "1.2.1",
    "versionDate": "2026-12-07T00:00:00+08:00",
-   "versionDescription": "",
+   "versionDescription": "本应用是一款照片拼图与成片工具。支持宫格排版、自由叠放、长图拼接、形状裁切、像素风格、照片美",
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%8E%BB%E7%92%83%E5%8A%A9%E6%89%8B_1.2.1_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3b1_%E6%94%AF%E6%8C%81%E5%BE%AE%E4%BF%A1QQ%E6%8E%A8%E7%89%B9.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/7a/68/727a68d5-40ab-25dd-4c50-a5cb2fb84c46/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
    "tintColor": "",
    "size": "1013312"
   },
@@ -1491,7 +1533,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.149.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "216041933"
   },
@@ -2131,11 +2173,11 @@
    "type": 0,
    "version": "1.1.0",
    "versionDate": "2026-11-18T00:00:00+08:00",
-   "versionDescription": "Your AI coding agent runs on your computer.",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/DSH%20Go_1.1.0.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/bb/ce/59bbce91-238f-aba6-55c5-0134709c4e5a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "123421588"
   },
@@ -3997,7 +4039,7 @@
    "lock": "0",
    "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.21.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "60062543"
   },
@@ -5542,20 +5584,6 @@
    "size": "202336586"
   },
   {
-   "name": "Filza_4.0_破解加中文翻译",
-   "bundleIdentifier": "20241224.pan.qlam.cc",
-   "type": 0,
-   "version": "4.0",
-   "versionDate": "2024-12-24T00:00:00+08:00",
-   "versionDescription": "Filza——iOS 文件管理器，越狱环境可访问系统目录。",
-   "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Filza_4.0_%E7%A0%B4%E8%A7%A3%E5%8A%A0%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "14701681"
-  },
-  {
    "name": "闪卡_2.20.2_解锁会员",
    "bundleIdentifier": "20261011.pan.qlam.cc",
    "type": 0,
@@ -6391,7 +6419,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.14_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%8B%A6%E6%88%AA%E5%90%84%E7%A7%8D%E5%9E%83%E5%9C%BE%E7%9F%AD%E4%BF%A1%EF%BC%8C%E9%AA%9A%E6%89%B0%E7%94%B5%E8%AF%9D%E7%AD%89.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "74700011"
   },
@@ -6433,7 +6461,7 @@
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.140.0.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "213493549"
   },
@@ -6951,7 +6979,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.11_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "45527717"
   },
@@ -7259,7 +7287,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.94.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%80%82%E9%85%8DiOS16%E4%BB%A5%E4%B8%8B.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "202966090"
   },
@@ -7273,7 +7301,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.137.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%80%82%E9%85%8DiOS17%E4%BB%A5%E4%B8%8A.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "222414559"
   },
@@ -7287,7 +7315,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.101.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%80%82%E9%85%8DiOS17%E4%BB%A5%E4%B8%8B.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "188439117"
   },
@@ -8113,7 +8141,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.8_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E4%BA%91%E7%AB%AF%E5%BA%93%E4%B8%8B%E8%BD%BD%E9%97%AA%E9%80%80%E7%94%A8%E6%88%B7%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%95%86%E5%BA%97%E4%B8%8B%E8%BD%BD%E6%AD%A3%E7%89%88%E8%A6%86%E7%9B%96%EF%BC%8C%E4%BC%9A%E5%91%98%E8%BF%98%E5%9C%A8.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "36811486"
   },
@@ -9191,7 +9219,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.6_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "36053984"
   },
@@ -11380,6 +11408,20 @@
    "size": "1701672"
   },
   {
+   "name": "DowngradeApp_1.1-7",
+   "bundleIdentifier": "20251128.ios.lewsky.top",
+   "type": 0,
+   "version": "1.1",
+   "versionDate": "2025-11-28T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/DowngradeApp/DowngradeApp_1.1-7.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "545356"
+  },
+  {
    "name": "SOUL_6.25.0_解锁私聊限制防撤回",
    "bundleIdentifier": "20260702.pan.qlam.cc",
    "type": 0,
@@ -11422,18 +11464,18 @@
    "size": "23393835"
   },
   {
-   "name": "Instagram_436_密友功能，保存视频，照片无水印，去广告等多功能",
-   "bundleIdentifier": "20260702.pan.qlam.cc",
+   "name": "Instagram_332_SR",
+   "bundleIdentifier": "20240602.pan.iosi.vip",
    "type": 0,
    "version": "1.0",
    "versionDate": "2026-07-02T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Instagram_436_%E5%AF%86%E5%8F%8B%E5%8A%9F%E8%83%BD%EF%BC%8C%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%EF%BC%8C%E7%85%A7%E7%89%87%E6%97%A0%E6%B0%B4%E5%8D%B0%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%E7%AD%89%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Instagram_332_SR.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
    "tintColor": "",
-   "size": "332770355"
+   "size": "155255388"
   },
   {
    "name": "中医精华_2.8_解锁会员_登录即解锁会员",
@@ -14166,14 +14208,14 @@
    "size": "50161986"
   },
   {
-   "name": "Quantumult X_1.6.0",
-   "bundleIdentifier": "20260527.pan.qlam.cc",
+   "name": "Quantumult  X_1.6.0",
+   "bundleIdentifier": "20260524.ios.lewsky.top",
    "type": 0,
    "version": "1.6.0",
    "versionDate": "2026-05-27T00:00:00+08:00",
    "versionDescription": "Quantumult X仅限巨魔安装",
    "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/Quantumult%20X_1.6.0.ipa",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/Quantumult%20X/Quantumult%20%20X_1.6.0.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20250920/f6a40f6c00364e5bb7827a7c5fdd26eb.png",
    "tintColor": "",
@@ -16205,7 +16247,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.119.0_%E8%A7%A3%E9%94%81MIX.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "122410064"
   },
@@ -16933,7 +16975,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.5.61_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "42339485"
   },
@@ -19038,14 +19080,14 @@
    "size": "5006912"
   },
   {
-   "name": "分屏2.0Free到期2038年",
-   "bundleIdentifier": "20260314.pan.qlam.cc",
+   "name": "分屏_2.0Free_2038年到期",
+   "bundleIdentifier": "20250711.ios.lewsky.top",
    "type": 0,
    "version": "2.0",
    "versionDate": "2026-03-14T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F2.0Free%E5%88%B0%E6%9C%9F2038%E5%B9%B4.ipa",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/%E5%B7%A8%E9%AD%94%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_2.0Free_2038%E5%B9%B4%E5%88%B0%E6%9C%9F.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
@@ -22981,7 +23023,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A4%9A%E9%82%BB%E5%9B%BD_7.105.0_%E8%A7%A3%E9%94%81MAX.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/f3/6b/a9f36bb3-dc18-fbe5-6acd-2130afea7929/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/76/33/ce763314-c53e-e66f-2ea4-7b478bbd7182/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "122410065"
   },
@@ -23784,18 +23826,18 @@
    "size": "291299688"
   },
   {
-   "name": "微信_8.0.57_dump",
+   "name": "微信_8.0.57多开",
    "bundleIdentifier": "20250326.pan.iosi.vip",
    "type": 0,
    "version": "8.0.57",
    "versionDate": "2026-01-08T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.57_dump.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1_8.0.57%E5%A4%9A%E5%BC%80.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
    "tintColor": "",
-   "size": "289709421"
+   "size": "333249659"
   },
   {
    "name": "微信_8.0.56_20251011_114021",
@@ -23868,18 +23910,18 @@
    "size": "282471633"
   },
   {
-   "name": "微信_8.0.49_dump",
+   "name": "微信(凡尔赛)_8.0.49",
    "bundleIdentifier": "20240509.pan.iosi.vip",
    "type": 0,
    "version": "8.0.49",
    "versionDate": "2026-01-08T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.49_dump.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%28%E5%87%A1%E5%B0%94%E8%B5%9B%29_8.0.49.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
    "tintColor": "",
-   "size": "284690296"
+   "size": "340420213"
   },
   {
    "name": "微信_金尊_8.0.49",
@@ -23938,18 +23980,18 @@
    "size": "282553619"
   },
   {
-   "name": "微信_8.0.47_dump",
+   "name": "微信（计算器）_8.0.47",
    "bundleIdentifier": "20240222.pan.iosi.vip",
    "type": 0,
    "version": "8.0.47",
    "versionDate": "2026-01-08T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.47_dump.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%EF%BC%88%E8%AE%A1%E7%AE%97%E5%99%A8%EF%BC%89_8.0.47.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
    "tintColor": "",
-   "size": "296314948"
+   "size": "342198350"
   },
   {
    "name": "微信_8.0.46_dump",
@@ -24120,18 +24162,18 @@
    "size": "292168317"
   },
   {
-   "name": "微信_8.0.37_dump",
+   "name": "微信(计算器)_8.0.37",
    "bundleIdentifier": "20240222.pan.iosi.vip",
    "type": 0,
    "version": "8.0.37",
    "versionDate": "2026-01-08T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.37_dump.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%28%E8%AE%A1%E7%AE%97%E5%99%A8%29_8.0.37.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
    "tintColor": "",
-   "size": "282437695"
+   "size": "302682858"
   },
   {
    "name": "微信pure推送_8.0.36",
@@ -25095,7 +25137,7 @@
    "lock": "0",
    "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/6a/22/106a2230-20d2-6b5a-ad71-77be918b8392/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1b/cf/c21bcfc9-6985-0ee5-15aa-d8ae5c9f5a1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "40483610"
   },
@@ -25742,80 +25784,38 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240930/727bb5fb8c08a503e670265b3c981776.png",
    "tintColor": "",
    "size": "203306831"
-  },
-  {
-   "name": "iBox_2.3.9_资源丰富，可挂载阿里云盘",
-   "bundleIdentifier": "20251211.pan.qlam.cc",
-   "type": 0,
-   "version": "2.3.9",
-   "versionDate": "2025-12-11T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/iBox_2.3.9_%E8%B5%84%E6%BA%90%E4%B8%B0%E5%AF%8C%EF%BC%8C%E5%8F%AF%E6%8C%82%E8%BD%BD%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "82364542"
-  },
-  {
-   "name": "台球世界_6.69_超级延长线",
-   "bundleIdentifier": "20251211.pan.qlam.cc",
-   "type": 0,
-   "version": "6.69",
-   "versionDate": "2025-12-11T00:00:00+08:00",
-   "versionDescription": "延长辅助线",
-   "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%8F%B0%E7%90%83%E4%B8%96%E7%95%8C_6.69_%E8%B6%85%E7%BA%A7%E5%BB%B6%E9%95%BF%E7%BA%BF.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20250317/c0243a96f4cd1d73113d937f55e7f81d.png",
-   "tintColor": "",
-   "size": "299638300"
-  },
-  {
-   "name": "番茄小说_6.9.9",
-   "bundleIdentifier": "20251208.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.9.9",
-   "versionDate": "2025-12-11T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_6.9.9.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
-   "tintColor": "",
-   "size": "236133955"
   }
  ],
  "_meta": {
-  "generated_at": "2026-12-16 16:19:51",
+  "generated_at": "2026-12-17 07:42:56",
   "total_apps": 1841,
   "stats": {
-   "before": 7593,
-   "after": 2726,
-   "duplicates_removed": 1738,
+   "before": 8527,
+   "after": 3000,
+   "duplicates_removed": 1931,
    "by_source": {
-    "zgios": 801,
+    "zgios": 802,
     "nyxz": 1,
-    "qlam": 4329,
-    "iosi": 441,
-    "lewsky": 283
+    "lewsky": 297,
+    "iosi": 1315,
+    "qlam": 4181
    },
-   "excluded_by_category": 2550
+   "excluded_by_category": 2633
   },
   "changes": {
-   "added": 411,
-   "removed": 3,
-   "updated": 49
+   "added": 351,
+   "removed": 77,
+   "updated": 12
   },
   "sources": {
-   "zgios": 801,
+   "zgios": 802,
    "nyxz": 1,
-   "qlam": 4329,
-   "iosi": 441,
-   "lewsky": 283
+   "lewsky": 297,
+   "iosi": 1315,
+   "qlam": 4181
   },
   "filter": {
-   "excluded_by_category": 2550,
+   "excluded_by_category": 2633,
    "categories": [
     "游戏",
     "美化",
