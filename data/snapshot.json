@@ -1,5 +1,54 @@
 {
   "apps": {
+    "bid:com.taobao.fleamarket.ipa@7.29.70": {
+      "name": "闲鱼_7.29.70@com.taobao.fleamarket.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E9%97%B2%E9%B1%BC_7.29.70%40com.taobao.fleamarket.ipa",
+      "size": 173172595,
+      "modified": "2026-12-23T12:19:06.472+08:00",
+      "source_key": "zgios"
+    },
+    "name:9b0d6dc2dce694f03a4bd5abc48dddcc@1.2.4": {
+      "name": "GestaltX_1.2.4.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/GestaltX_1.2.4.ipa",
+      "size": 7142403,
+      "modified": "2026-12-23T10:33:35.492+08:00",
+      "source_key": "zgios"
+    },
+    "name:142351f6b3a166f4d7a66cd7ec2125c7@1.0.6": {
+      "name": "LiquidGlassHelper-1.0.6.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/LiquidGlassHelper-1.0.6.ipa",
+      "size": 1959221,
+      "modified": "2026-12-23T11:00:44.834+08:00",
+      "source_key": "zgios"
+    },
+    "name:bb7243325117612009326887cc316539@2.7": {
+      "name": "Samae-v2.7-1.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Samae-v2.7-1.ipa",
+      "size": 8624989,
+      "modified": "2026-12-23T10:40:01.229+08:00",
+      "source_key": "zgios"
+    },
+    "name:c6f84c51e17ada4e3f4e7c6c9339b385@1.4": {
+      "name": "MLoc_1.4.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/MLoc_1.4.ipa",
+      "size": 4095886,
+      "modified": "2026-12-23T10:39:07.531+08:00",
+      "source_key": "zgios"
+    },
+    "name:fb0814a8ae8cf06c15733bd81b13866d@1.0.2": {
+      "name": "GlobalRefresh_1.0.2全局高刷120hz破解版.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/GlobalRefresh_1.0.2%E5%85%A8%E5%B1%80%E9%AB%98%E5%88%B7120hz%E7%A0%B4%E8%A7%A3%E7%89%88.ipa",
+      "size": 5346115,
+      "modified": "2026-12-23T10:38:32.94+08:00",
+      "source_key": "zgios"
+    },
+    "name:212a6ca558a05c50bd0b230ae1503f5e@0.9.90": {
+      "name": "WQFiles-0.9.90.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WQFiles-0.9.90.ipa",
+      "size": 4304521,
+      "modified": "2026-12-23T10:32:44.47+08:00",
+      "source_key": "zgios"
+    },
     "name:1e994904b1911d7985ebfb79e1927d34@0.2.6": {
       "name": "Facet_0.2.6新版.ipa",
       "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facet%E3%80%90%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%E3%80%91/Facet_0.2.6%E6%96%B0%E7%89%88.ipa",
@@ -9689,18 +9738,18 @@
       "source_key": "qlam"
     },
     "name:37e25a4abd021e03fc48d6c1d5fcc2d8@1.1": {
-      "name": "分屏_1.1.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/%E5%BA%94%E7%94%A8%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_1.1.ipa",
-      "size": 4985074,
-      "modified": "2025-03-08T03:49:45.994+08:00",
-      "source_key": "lewsky"
+      "name": "分屏_1.1无最小化.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_1.1%E6%97%A0%E6%9C%80%E5%B0%8F%E5%8C%96.ipa",
+      "size": 5006912,
+      "modified": "2026-03-14T03:09:27.602+08:00",
+      "source_key": "qlam"
     },
     "name:37e25a4abd021e03fc48d6c1d5fcc2d8@2.0": {
-      "name": "分屏_2.0Free_2038年到期.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/%E5%B7%A8%E9%AD%94%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_2.0Free_2038%E5%B9%B4%E5%88%B0%E6%9C%9F.ipa",
+      "name": "分屏2.0Free到期2038年.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F2.0Free%E5%88%B0%E6%9C%9F2038%E5%B9%B4.ipa",
       "size": 10027917,
-      "modified": "2025-07-11T23:26:40.998+08:00",
-      "source_key": "lewsky"
+      "modified": "2026-03-14T03:09:27.379+08:00",
+      "source_key": "qlam"
     },
     "name:92ad868717ff09980ed32924c42c861b@7.0.0": {
       "name": "车来了_7.0.0_去广告_精准实时公交地铁查询.ipa",
@@ -12208,103 +12257,12 @@
       "modified": "2024-02-22T21:47:44+08:00",
       "source_key": "iosi"
     },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.40": {
-      "name": "微信_8.0.40_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.40_dump.ipa",
-      "size": 297324587,
-      "modified": "2024-02-22T21:47:39+08:00",
-      "source_key": "iosi"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.39": {
-      "name": "微信_8.0.39_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.39_dump.ipa",
-      "size": 301372739,
-      "modified": "2024-02-22T21:47:32+08:00",
-      "source_key": "iosi"
-    },
-    "name:855a3b1b5f04a16bb093201a1e8c4910@8.0.39": {
-      "name": "WeChat_8.0.39TF.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.39/WeChat_8.0.39TF.ipa",
-      "size": 295299442,
-      "modified": "2026-01-08T01:13:20.872+08:00",
-      "source_key": "qlam"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.38": {
-      "name": "微信_8.0.38_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.38_dump.ipa",
-      "size": 292168317,
-      "modified": "2024-02-22T21:47:26+08:00",
-      "source_key": "iosi"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.37": {
-      "name": "微信(计算器)_8.0.37.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%28%E8%AE%A1%E7%AE%97%E5%99%A8%29_8.0.37.ipa",
-      "size": 302682858,
-      "modified": "2024-01-09T00:34:50+08:00",
-      "source_key": "iosi"
-    },
-    "name:10093792291254441a6f6a301382324d@8.0.36": {
-      "name": "微信pure推送_8.0.36.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.36/%E5%BE%AE%E4%BF%A1pure%E6%8E%A8%E9%80%81_8.0.36.ipa",
-      "size": 245630703,
-      "modified": "2026-01-08T01:12:36.51+08:00",
-      "source_key": "qlam"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.36": {
-      "name": "微信_8.0.36_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.36_dump.ipa",
-      "size": 276558039,
-      "modified": "2024-02-22T21:47:13+08:00",
-      "source_key": "iosi"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.34": {
-      "name": "微信_8.0.34_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.34_dump.ipa",
-      "size": 267445121,
-      "modified": "2024-02-22T21:47:07+08:00",
-      "source_key": "iosi"
-    },
     "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.33": {
       "name": "微信_8.0.33_dump.ipa",
       "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.33_dump.ipa",
       "size": 258341954,
       "modified": "2024-02-22T21:47:01+08:00",
       "source_key": "iosi"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.32": {
-      "name": "微信_8.0.32_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.32_dump.ipa",
-      "size": 255262484,
-      "modified": "2024-02-22T21:46:55+08:00",
-      "source_key": "iosi"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.31": {
-      "name": "微信_8.0.31_dump.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.31_dump.ipa",
-      "size": 247249130,
-      "modified": "2024-02-22T21:46:49+08:00",
-      "source_key": "iosi"
-    },
-    "name:6feb7f8df426f9d5a6eddabb4254acb9@8.0.30": {
-      "name": "微商微信_胡巴_v8.0.30.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.30/%E5%BE%AE%E5%95%86%E5%BE%AE%E4%BF%A1_%E8%83%A1%E5%B7%B4_v8.0.30.ipa",
-      "size": 255908760,
-      "modified": "2026-01-08T01:06:07.183+08:00",
-      "source_key": "qlam"
-    },
-    "bid:com.tencent.xin1.ipa@8.0.30": {
-      "name": "微信_8.0.30@com.tencent.xin1.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.30/%E5%BE%AE%E4%BF%A1_8.0.30%40com.tencent.xin1.ipa",
-      "size": 264846893,
-      "modified": "2026-01-08T01:06:07.181+08:00",
-      "source_key": "qlam"
-    },
-    "name:d16f94b7359a7dfb5324eff246c01bb6@8.0.27": {
-      "name": "微商微信_红钱袋_v8.0.27.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.27/%E5%BE%AE%E5%95%86%E5%BE%AE%E4%BF%A1_%E7%BA%A2%E9%92%B1%E8%A2%8B_v8.0.27.ipa",
-      "size": 301057177,
-      "modified": "2026-01-08T01:05:28.862+08:00",
-      "source_key": "qlam"
     },
     "name:78ab5121007c472fb95e69bb0fb9b239@9.02.85": {
       "name": "腾讯视频_9.02.85_去广告.ipa",
@@ -14868,6 +14826,27 @@
       "modified": "2025-10-25T12:30:38.676+08:00",
       "source_key": "qlam"
     },
+    "name:16a3e34edf29aa663e4dc1a1297bc176@6.1.2": {
+      "name": "番茄畅听_6.1.2_解锁会员.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.1.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+      "size": 170918144,
+      "modified": "2025-10-25T12:30:37.102+08:00",
+      "source_key": "qlam"
+    },
+    "name:5fa6c4924480a26571dfcf4f974b785b@2.9.6": {
+      "name": "合声_2.9.6_解锁订阅.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%90%88%E5%A3%B0_2.9.6_%E8%A7%A3%E9%94%81%E8%AE%A2%E9%98%85.ipa",
+      "size": 129055744,
+      "modified": "2025-10-25T12:30:35.92+08:00",
+      "source_key": "qlam"
+    },
+    "name:86d394f755e6ef742ebb0f4a93f5c777@8.0.4": {
+      "name": "两步路户外助手_8.0.4_解锁会员.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%B8%A4%E6%AD%A5%E8%B7%AF%E6%88%B7%E5%A4%96%E5%8A%A9%E6%89%8B_8.0.4_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+      "size": 73881204,
+      "modified": "2025-10-25T12:30:32.513+08:00",
+      "source_key": "qlam"
+    },
     "name:293a792e95959169e91d20cb22d1f9c4@11.22.0": {
       "name": "美图秀秀_11.22.0.ipa",
       "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_11.22.0.ipa",
@@ -17024,13 +17003,6 @@
       "modified": "2025-06-24T15:54:37.864+08:00",
       "source_key": "zgios"
     },
-    "name:aa63125bf844458d61bca5a99d4e91a9@2.0": {
-      "name": "LingDongGG_2.0.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/LingDongGG/LingDongGG_2.0.ipa",
-      "size": 3099037,
-      "modified": "2025-06-23T00:21:18.665+08:00",
-      "source_key": "lewsky"
-    },
     "name:ba9bf05693b9fa202d922dd43a08f281@20.21.6": {
       "name": "YouTube_20.21.6_Plus_iOS15+.ipa",
       "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/YouTube_20.21.6_Plus_iOS15%2B.ipa",
@@ -17044,13 +17016,6 @@
       "size": 116342625,
       "modified": "2025-06-22T17:22:48.886+08:00",
       "source_key": "lewsky"
-    },
-    "name:d41d8cd98f00b204e9800998ecf8427e@1.1": {
-      "name": "120Hz强制开启_1.1_1726737732.ipa",
-      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/120Hz%E5%BC%BA%E5%88%B6%E5%BC%80%E5%90%AF_1.1_1726737732.ipa",
-      "size": 877412,
-      "modified": "2024-09-19T17:23:23.922+08:00",
-      "source_key": "zgios"
     },
     "bid:com.lightricks.enlight@2.70": {
       "name": "Videoleap_2.70@com.lightricks.Enlight-Video.ipa",
@@ -20998,6 +20963,41 @@
       "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Instagram_351.0.1_Rocket.ipa",
       "size": 177850701,
       "modified": "2024-10-05T21:10:36.221+08:00",
+      "source_key": "iosi"
+    },
+    "name:9dd4e461268c8034f5c8564e155c67a6@10.61": {
+      "name": "X_10.61.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/X_10.61.ipa",
+      "size": 133432757,
+      "modified": "2024-10-05T21:09:52.345+08:00",
+      "source_key": "iosi"
+    },
+    "name:26cae7718c32180a7a0f8e19d6d40a59@484.0.0": {
+      "name": "Facebook_484.0.0.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Facebook_484.0.0.ipa",
+      "size": 165328260,
+      "modified": "2024-10-05T21:09:24.892+08:00",
+      "source_key": "iosi"
+    },
+    "name:2b93fbdf27d43547bec8794054c28e00@13.4.0": {
+      "name": "SNOW_13.4.0.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/SNOW_13.4.0.ipa",
+      "size": 116693919,
+      "modified": "2024-10-05T21:08:37.197+08:00",
+      "source_key": "iosi"
+    },
+    "name:ad3699fc55569233903c3c98602e5e65@1.197.1": {
+      "name": "Mojo_1.197.1.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Mojo_1.197.1.ipa",
+      "size": 208522130,
+      "modified": "2024-10-05T21:08:06.674+08:00",
+      "source_key": "iosi"
+    },
+    "name:9dd4e461268c8034f5c8564e155c67a6@10.61.2": {
+      "name": "X_10.61.2.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/X_10.61.2.ipa",
+      "size": 133444719,
+      "modified": "2024-10-05T21:07:58.28+08:00",
       "source_key": "iosi"
     }
   }

@@ -1,5 +1,96 @@
 [
   {
+    "timestamp": "2026-12-24 06:30:14",
+    "total": 3000,
+    "added": 15,
+    "removed": 15,
+    "updated": 2,
+    "duplicates_removed": 1914,
+    "excluded_by_category": 2577,
+    "by_source": {
+      "zgios": 817,
+      "iosi": 1319,
+      "lewsky": 305,
+      "qlam": 4180
+    },
+    "site_report": [
+      {
+        "key": "iossq",
+        "name": "IOS神器",
+        "priority": 6,
+        "count": 0,
+        "api_calls": 1,
+        "errors": 0,
+        "files": 0
+      },
+      {
+        "key": "aifeng",
+        "name": "爱锋助手 iOS 网盘",
+        "priority": 2,
+        "count": 0,
+        "api_calls": 0,
+        "errors": 5,
+        "files": 0
+      },
+      {
+        "key": "nyxz",
+        "name": "NYXZ 分享网盘",
+        "priority": 11,
+        "count": 0,
+        "api_calls": 0,
+        "errors": 3,
+        "files": 0,
+        "waf_blocked": 3
+      },
+      {
+        "key": "zgios",
+        "name": "宅哥技术网盘（主源）",
+        "priority": 1,
+        "count": 919,
+        "api_calls": 12,
+        "errors": 0,
+        "files": 919
+      },
+      {
+        "key": "iosi",
+        "name": "IOSI 网盘",
+        "priority": 8,
+        "count": 1541,
+        "api_calls": 28,
+        "errors": 0,
+        "files": 1541
+      },
+      {
+        "key": "yeziku",
+        "name": "叶子库网盘",
+        "priority": 3,
+        "count": 0,
+        "api_calls": 0,
+        "errors": 2,
+        "files": 0
+      },
+      {
+        "key": "lewsky",
+        "name": "乐玩 iOS 资源站",
+        "priority": 4,
+        "count": 353,
+        "api_calls": 86,
+        "errors": 0,
+        "files": 353
+      },
+      {
+        "key": "qlam",
+        "name": "清烟资源库",
+        "priority": 5,
+        "count": 8299,
+        "api_calls": 151,
+        "errors": 0,
+        "files": 8299
+      }
+    ],
+    "size_kb": 957
+  },
+  {
     "timestamp": "2026-12-23 06:42:24",
     "total": 3000,
     "added": 34,
