@@ -2,8 +2,8 @@
  "name": "LEON🍎源",
  "identifier": "cn.aggregate.trollstore.daily",
  "subtitle": "多网盘聚合 · 每日自动同步",
- "message": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-25 06:26:03\n📦 应用总数：1848（体积上限保护）\n🔄 去重：8184 → 3000（去除重复 1572）\n📚 来源分布：zgios 817、iosi 1319、lewsky 299、qlam 4177\n✨ 变更：新增 19 / 移除 19 / 更新 4\n🚫 分类剔除 2254 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
- "description": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-25 06:26:03\n📦 应用总数：1848（体积上限保护）\n🔄 去重：8184 → 3000（去除重复 1572）\n📚 来源分布：zgios 817、iosi 1319、lewsky 299、qlam 4177\n✨ 变更：新增 19 / 移除 19 / 更新 4\n🚫 分类剔除 2254 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
+ "message": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-26 06:23:49\n📦 应用总数：1826（体积上限保护）\n🔄 去重：7874 → 3000（去除重复 1515）\n📚 来源分布：zgios 496、iosi 1330、lewsky 311、qlam 4222\n✨ 变更：新增 264 / 移除 264 / 更新 47\n🚫 分类剔除 2251 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
+ "description": "LEON🍎源 · 每日自动更新\n📅 本次更新：2026-12-26 06:23:49\n📦 应用总数：1826（体积上限保护）\n🔄 去重：7874 → 3000（去除重复 1515）\n📚 来源分布：zgios 496、iosi 1330、lewsky 311、qlam 4222\n✨ 变更：新增 264 / 移除 264 / 更新 47\n🚫 分类剔除 2251 条（游戏/美化/越狱/电脑/安卓/证书/插件）\n💡 来源与网盘日期见标识符；按最新网盘日期排序。",
  "website": "https://github.com/weer2/trollstore-aggregate-source",
  "sourceicon": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/assets/logo.png",
  "iconURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/assets/logo.png",
@@ -11,6 +11,76 @@
  "payURL": "",
  "unlockURL": "https://raw.githubusercontent.com/weer2/trollstore-aggregate-source/refs/heads/main/output/leon.json",
  "apps": [
+  {
+   "name": "小红书_9.59",
+   "bundleIdentifier": "20261215.gfm.zgios.cn",
+   "type": 0,
+   "version": "9.59",
+   "versionDate": "2026-12-25T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.59.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
+   "tintColor": "",
+   "size": "222728250"
+  },
+  {
+   "name": "黄果短剧_3.9.3",
+   "bundleIdentifier": "20261225.pan.iosi.vip",
+   "type": 0,
+   "version": "3.9.3",
+   "versionDate": "2026-12-25T00:00:00+08:00",
+   "versionDescription": "去会员，去广告",
+   "lock": "0",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E9%BB%84%E6%9E%9C%E7%9F%AD%E5%89%A7_3.9.3.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://ipa.312752.cn/uploads/20261015/d8a937c9ef84ecfb25c6bf47e8e1a4d1.png",
+   "tintColor": "",
+   "size": "8208212"
+  },
+  {
+   "name": "WCMigrate-1.0.5",
+   "bundleIdentifier": "20261225.gfm.zgios.cn",
+   "type": 0,
+   "version": "1.0.5",
+   "versionDate": "2026-12-25T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WCMigrate-1.0.5.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "2028469"
+  },
+  {
+   "name": "WQFiles0992",
+   "bundleIdentifier": "20261225.gfm.zgios.cn",
+   "type": 0,
+   "version": "1.0",
+   "versionDate": "2026-12-25T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WQFiles0992.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "4390961"
+  },
+  {
+   "name": "Filza501原版",
+   "bundleIdentifier": "20261225.gfm.zgios.cn",
+   "type": 0,
+   "version": "1.0",
+   "versionDate": "2026-12-25T00:00:00+08:00",
+   "versionDescription": "Filza——iOS 文件管理器，越狱环境可访问系统目录。",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Filza501%E5%8E%9F%E7%89%88.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "20709945"
+  },
   {
    "name": "ALink Apps+_1.3.3-build296",
    "bundleIdentifier": "20261224.ios.lewsky.top",
@@ -768,20 +838,6 @@
    "size": "255858"
   },
   {
-   "name": "小红书_9.59",
-   "bundleIdentifier": "20261215.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.59",
-   "versionDate": "2026-12-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.59.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "222728250"
-  },
-  {
    "name": "iReloc_1.1.0@com.ireloc.ios",
    "bundleIdentifier": "20261215.gfm.zgios.cn",
    "type": 0,
@@ -955,11 +1011,11 @@
    "type": 0,
    "version": "1.3.0",
    "versionDate": "2026-12-14T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Reloc%20%20Trajectory/Reloc%20Trajectory_1.3.0.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "4935225"
   },
@@ -1186,34 +1242,6 @@
    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/7a/68/727a68d5-40ab-25dd-4c50-a5cb2fb84c46/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
    "tintColor": "",
    "size": "1270155"
-  },
-  {
-   "name": "抖音_41.5.0",
-   "bundleIdentifier": "20261210.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.5.0",
-   "versionDate": "2026-12-10T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.5.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "715959118"
-  },
-  {
-   "name": "抖音Pro_41.5.0",
-   "bundleIdentifier": "20261210.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.5.0",
-   "versionDate": "2026-12-10T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3Pro_41.5.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "715959203"
   },
   {
    "name": "twoyi_1.5.0",
@@ -1473,11 +1501,11 @@
    "type": 0,
    "version": "8.0.81",
    "versionDate": "2026-12-06T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.81.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "493547131"
   },
@@ -1536,20 +1564,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20250512/3e05de90433152960c334541f8826743.png",
    "tintColor": "",
    "size": "24875752"
-  },
-  {
-   "name": "抖音_41.4.0(1)",
-   "bundleIdentifier": "20261203.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.4.0",
-   "versionDate": "2026-12-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.4.0%281%29.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "720503125"
   },
   {
    "name": "TrollSpeed_2.0-13_增强版",
@@ -1641,11 +1655,11 @@
    "type": 0,
    "version": "1.0.6",
    "versionDate": "2026-12-01T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Reloc/Reloc_1.0.6_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "4452977"
   },
@@ -1655,11 +1669,11 @@
    "type": 0,
    "version": "1.0.7",
    "versionDate": "2026-12-01T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Reloc/Reloc_1.0.7_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "4749498"
   },
@@ -1762,20 +1776,6 @@
    "size": "4749498"
   },
   {
-   "name": "小红书_9.55@com.xingin.discover",
-   "bundleIdentifier": "20261130.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.55",
-   "versionDate": "2026-11-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55%40com.xingin.discover.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "218830619"
-  },
-  {
    "name": "电影猎手_3.1.2.4",
    "bundleIdentifier": "20261130.gfm.zgios.cn",
    "type": 0,
@@ -1788,34 +1788,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240110/0eb0468f15cfc039494be7347b719f14.png",
    "tintColor": "",
    "size": "37544283"
-  },
-  {
-   "name": "抖音_41.3.0@com.ss.iphone.ugc.Aweme",
-   "bundleIdentifier": "20261130.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.3.0",
-   "versionDate": "2026-11-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.3.0%40com.ss.iphone.ugc.Aweme.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "732013229"
-  },
-  {
-   "name": "抖音pro_41.3.0",
-   "bundleIdentifier": "20261130.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.3.0",
-   "versionDate": "2026-11-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_41.3.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "713054056"
   },
   {
    "name": "APP_2.8.0@com.pxx917144686.App",
@@ -1851,11 +1823,11 @@
    "type": 0,
    "version": "1.0.5",
    "versionDate": "2026-11-29T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Reloc_1.0.5_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "3777311"
   },
@@ -1893,11 +1865,11 @@
    "type": 0,
    "version": "1.0.4",
    "versionDate": "2026-11-28T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Reloc/Reloc_1.0.4_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "3475407"
   },
@@ -1907,11 +1879,11 @@
    "type": 0,
    "version": "1.0.2",
    "versionDate": "2026-11-28T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Reloc/Reloc_1.0.2_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "4533520"
   },
@@ -1921,11 +1893,11 @@
    "type": 0,
    "version": "1.0.1",
    "versionDate": "2026-11-28T00:00:00+08:00",
-   "versionDescription": "Moving to Bali? reloc shows you whether an",
+   "versionDescription": "Moving is hundreds of small steps. ReLoc",
    "lock": "0",
    "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Reloc/Reloc_1.0.1_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e8/de/cde8de7b-e51f-7383-9325-43a95484a2c5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/a0/80/8aa0808b-2c6c-a5e6-7444-7092ceb6659a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
    "tintColor": "",
    "size": "4441557"
   },
@@ -2308,20 +2280,6 @@
    "size": "178368192"
   },
   {
-   "name": "SOUL_6.42.0",
-   "bundleIdentifier": "20261121.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.42.0",
-   "versionDate": "2026-11-21T00:00:00+08:00",
-   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/SOUL_6.42.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
-   "tintColor": "",
-   "size": "222345681"
-  },
-  {
    "name": "i短剧_1.5",
    "bundleIdentifier": "20261121.gfm.zgios.cn",
    "type": 0,
@@ -2376,48 +2334,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "7870265"
-  },
-  {
-   "name": "抖音_41.2.0",
-   "bundleIdentifier": "20261121.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.2.0",
-   "versionDate": "2026-11-21T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.2.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "755061274"
-  },
-  {
-   "name": "抖音pro_41.2.0",
-   "bundleIdentifier": "20261121.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.2.0",
-   "versionDate": "2026-11-21T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_41.2.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "755061007"
-  },
-  {
-   "name": "小红书_9.55",
-   "bundleIdentifier": "20261121.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.55",
-   "versionDate": "2026-11-21T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "211307512"
   },
   {
    "name": "iPadn_2.3.0",
@@ -2560,6 +2476,20 @@
    "size": "50642919"
   },
   {
+   "name": "抖音_41.2.0_纯净版",
+   "bundleIdentifier": "20261118.pan.qlam.cc",
+   "type": 0,
+   "version": "41.2.0",
+   "versionDate": "2026-11-18T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_41.2.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
+   "tintColor": "",
+   "size": "720034470"
+  },
+  {
    "name": "大师兄影视_1.0.7_去广告",
    "bundleIdentifier": "20261118.pan.qlam.cc",
    "type": 0,
@@ -2572,20 +2502,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20231115/816b01a379a8aeb2163b3c16ab3f6c7c.png",
    "tintColor": "",
    "size": "55506171"
-  },
-  {
-   "name": "扫描全能王_7.29.5",
-   "bundleIdentifier": "20261118.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.29.5",
-   "versionDate": "2026-11-18T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.29.5.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/d1/0a/e2d10af3-400d-9de1-fdee-f8672c89014c/AppIconPlus-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
-   "tintColor": "",
-   "size": "203197298"
   },
   {
    "name": "小明计算器_4.0",
@@ -2628,6 +2544,20 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "5753848"
+  },
+  {
+   "name": "小红书_9.55_液态玻璃+去水印",
+   "bundleIdentifier": "20261118.pan.qlam.cc",
+   "type": 0,
+   "version": "9.55",
+   "versionDate": "2026-11-18T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55_%E6%B6%B2%E6%80%81%E7%8E%BB%E7%92%83%2B%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
+   "tintColor": "",
+   "size": "218835455"
   },
   {
    "name": "DSH Go_1.1.0",
@@ -3036,20 +2966,6 @@
    "size": "626750"
   },
   {
-   "name": "QQ_9.3.85",
-   "bundleIdentifier": "20261112.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.3.85",
-   "versionDate": "2026-11-12T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ_9.3.85.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
-   "tintColor": "",
-   "size": "358450720"
-  },
-  {
    "name": "闲鱼_7.29.10",
    "bundleIdentifier": "20261112.gfm.zgios.cn",
    "type": 0,
@@ -3118,34 +3034,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "53888421"
-  },
-  {
-   "name": "红果短剧_7.4.3",
-   "bundleIdentifier": "20261112.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.4.3",
-   "versionDate": "2026-11-12T00:00:00+08:00",
-   "versionDescription": "解锁全部内容，登录就是vip",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.4.3.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
-   "tintColor": "",
-   "size": "319014291"
-  },
-  {
-   "name": "红果漫剧_7.4.3",
-   "bundleIdentifier": "20261112.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.4.3",
-   "versionDate": "2026-11-12T00:00:00+08:00",
-   "versionDescription": "解锁vip，漫剧随心看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.4.3.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260803/961fe7220f3ee0752d24492c634c58c4.png",
-   "tintColor": "",
-   "size": "337863500"
   },
   {
    "name": "网易云音乐_9.6.20",
@@ -3302,20 +3190,6 @@
    "size": "2942882"
   },
   {
-   "name": "SOUL_6.40.0",
-   "bundleIdentifier": "20261111.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.40.0",
-   "versionDate": "2026-11-11T00:00:00+08:00",
-   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/SOUL_6.40.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
-   "tintColor": "",
-   "size": "218332283"
-  },
-  {
    "name": "iPadn_1.9.0",
    "bundleIdentifier": "20261111.ios.lewsky.top",
    "type": 0,
@@ -3440,48 +3314,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20261121/d73c7f911620dda67711534f5f0eb2f9.png",
    "tintColor": "",
    "size": "2454693"
-  },
-  {
-   "name": "抖音pro_41.0.0",
-   "bundleIdentifier": "20261109.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.0.0",
-   "versionDate": "2026-11-09T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_41.0.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "766296617"
-  },
-  {
-   "name": "抖音_41.0.0",
-   "bundleIdentifier": "20261109.gfm.zgios.cn",
-   "type": 0,
-   "version": "41.0.0",
-   "versionDate": "2026-11-09T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.0.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "766296477"
-  },
-  {
-   "name": "小红书_9.54",
-   "bundleIdentifier": "20261109.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.54",
-   "versionDate": "2026-11-09T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.54.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "206494422"
   },
   {
    "name": "Kumone_0.3.29",
@@ -4604,6 +4436,20 @@
    "size": "175795118"
   },
   {
+   "name": "红果短剧_7.4.3",
+   "bundleIdentifier": "20261103.pan.iosi.vip",
+   "type": 0,
+   "version": "7.4.3",
+   "versionDate": "2026-11-03T00:00:00+08:00",
+   "versionDescription": "解锁全部内容，登录就是vip",
+   "lock": "0",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.4.3.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
+   "tintColor": "",
+   "size": "322309033"
+  },
+  {
    "name": "iScreen_5.1.25",
    "bundleIdentifier": "20261103.pan.iosi.vip",
    "type": 0,
@@ -4661,17 +4507,17 @@
   },
   {
    "name": "扫描全能王_7.27.5",
-   "bundleIdentifier": "20261029.gfm.zgios.cn",
+   "bundleIdentifier": "20261103.pan.iosi.vip",
    "type": 0,
    "version": "7.27.5",
    "versionDate": "2026-11-03T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.27.5.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.27.5.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/d1/0a/e2d10af3-400d-9de1-fdee-f8672c89014c/AppIconPlus-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
    "tintColor": "",
-   "size": "202405237"
+   "size": "207367794"
   },
   {
    "name": "Wallcraft_3.43",
@@ -4717,17 +4563,17 @@
   },
   {
    "name": "小红书_9.52",
-   "bundleIdentifier": "20261030.gfm.zgios.cn",
+   "bundleIdentifier": "20261101.pan.iosi.vip",
    "type": 0,
    "version": "9.52",
    "versionDate": "2026-11-01T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.52.ipa",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.52.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
    "tintColor": "",
-   "size": "207682844"
+   "size": "199525745"
   },
   {
    "name": "Facebook_585.0.0",
@@ -4898,34 +4744,6 @@
    "size": "70089065"
   },
   {
-   "name": "抖音pro_40.9.0",
-   "bundleIdentifier": "20261030.gfm.zgios.cn",
-   "type": 0,
-   "version": "40.9.0",
-   "versionDate": "2026-10-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_40.9.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "779849867"
-  },
-  {
-   "name": "抖音_40.9.0",
-   "bundleIdentifier": "20261030.gfm.zgios.cn",
-   "type": 0,
-   "version": "40.9.0",
-   "versionDate": "2026-10-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_40.9.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "779849710"
-  },
-  {
    "name": "TikTok_47.4.0",
    "bundleIdentifier": "20261030.gfm.zgios.cn",
    "type": 0,
@@ -4938,20 +4756,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
    "tintColor": "",
    "size": "526492313"
-  },
-  {
-   "name": "YouTube_21.42.4",
-   "bundleIdentifier": "20261030.gfm.zgios.cn",
-   "type": 0,
-   "version": "21.42.4",
-   "versionDate": "2026-10-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.42.4.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "170677951"
   },
   {
    "name": "Facebook_584.1.0",
@@ -4980,20 +4784,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260511/ab35b0f8473147a8db8e0e6fbba4b744.png",
    "tintColor": "",
    "size": "85443593"
-  },
-  {
-   "name": "企业微信_5.0.13",
-   "bundleIdentifier": "20261030.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.0.13",
-   "versionDate": "2026-10-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.13.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
-   "tintColor": "",
-   "size": "418696275"
   },
   {
    "name": "国际短剧_47.1.0",
@@ -5078,6 +4868,20 @@
    "iconURL": "http://ipa.312752.cn/uploads/20250512/3e05de90433152960c334541f8826743.png",
    "tintColor": "",
    "size": "31176376"
+  },
+  {
+   "name": "抖音_40.9.0",
+   "bundleIdentifier": "20261029.pan.iosi.vip",
+   "type": 0,
+   "version": "40.9.0",
+   "versionDate": "2026-10-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_40.9.0.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
+   "tintColor": "",
+   "size": "749152144"
   },
   {
    "name": "微信_8.0.80_多开",
@@ -5416,20 +5220,6 @@
    "size": "279793908"
   },
   {
-   "name": "SOUL_6.39.0",
-   "bundleIdentifier": "20261025.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.39.0",
-   "versionDate": "2026-10-25T00:00:00+08:00",
-   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/SOUL_6.39.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
-   "tintColor": "",
-   "size": "220686939"
-  },
-  {
    "name": "扫描王_5.17.13",
    "bundleIdentifier": "20261025.gfm.zgios.cn",
    "type": 0,
@@ -5640,20 +5430,6 @@
    "size": "30800424"
   },
   {
-   "name": "QQ_9.3.75",
-   "bundleIdentifier": "20261019.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.3.75",
-   "versionDate": "2026-10-19T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ_9.3.75.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
-   "tintColor": "",
-   "size": "346833452"
-  },
-  {
    "name": "Sifu_1.0.254260_最终版本",
    "bundleIdentifier": "20261015.pan.qlam.cc",
    "type": 0,
@@ -5682,46 +5458,18 @@
    "size": "212251528"
   },
   {
-   "name": "抖音_40.7.0(1)",
-   "bundleIdentifier": "20261017.gfm.zgios.cn",
+   "name": "抖音_40.7.0_纯净版",
+   "bundleIdentifier": "20261018.pan.qlam.cc",
    "type": 0,
    "version": "40.7.0",
    "versionDate": "2026-10-18T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_40.7.0%281%29.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_40.7.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
    "tintColor": "",
-   "size": "696838758"
-  },
-  {
-   "name": "小红书_9.50.1",
-   "bundleIdentifier": "20261017.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.50.1",
-   "versionDate": "2026-10-17T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.50.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "211991440"
-  },
-  {
-   "name": "抖音pro_40.7.0",
-   "bundleIdentifier": "20261017.gfm.zgios.cn",
-   "type": 0,
-   "version": "40.7.0",
-   "versionDate": "2026-10-17T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_40.7.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "696838753"
+   "size": "683160202"
   },
   {
    "name": "动听播放器_1.0",
@@ -5792,20 +5540,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "574382401"
-  },
-  {
-   "name": "企业微信_5.0.12",
-   "bundleIdentifier": "20261014.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.0.12",
-   "versionDate": "2026-10-14T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.12.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
-   "tintColor": "",
-   "size": "418488327"
   },
   {
    "name": "字幕翻译_1.7.8",
@@ -5990,20 +5724,6 @@
    "size": "3305290"
   },
   {
-   "name": "番茄小说_7.3.9",
-   "bundleIdentifier": "20261012.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.3.9",
-   "versionDate": "2026-10-12T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.3.9.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
-   "tintColor": "",
-   "size": "301228169"
-  },
-  {
    "name": "Airbeep_2.3.0",
    "bundleIdentifier": "20261010.ios.lewsky.top",
    "type": 0,
@@ -6102,20 +5822,6 @@
    "size": "71052812"
   },
   {
-   "name": "QQ_9.3.70",
-   "bundleIdentifier": "20261008.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.3.70",
-   "versionDate": "2026-10-08T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ_9.3.70.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
-   "tintColor": "",
-   "size": "339390158"
-  },
-  {
    "name": "Pillow_6.6.1",
    "bundleIdentifier": "20261008.gfm.zgios.cn",
    "type": 0,
@@ -6158,20 +5864,6 @@
    "size": "271735698"
   },
   {
-   "name": "Twitter_12.31.1",
-   "bundleIdentifier": "20261008.gfm.zgios.cn",
-   "type": 0,
-   "version": "12.31.1",
-   "versionDate": "2026-10-08T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.31.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "273078164"
-  },
-  {
    "name": "红果鉴_0.2.51",
    "bundleIdentifier": "20261008.gfm.zgios.cn",
    "type": 0,
@@ -6184,20 +5876,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240802/56602344a2658cb0568573d588a0d893.png",
    "tintColor": "",
    "size": "33491712"
-  },
-  {
-   "name": "SOUL_6.38.0",
-   "bundleIdentifier": "20261008.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.38.0",
-   "versionDate": "2026-10-08T00:00:00+08:00",
-   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/SOUL_6.38.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
-   "tintColor": "",
-   "size": "203793322"
   },
   {
    "name": "闲鱼_7.28.50",
@@ -6312,32 +5990,46 @@
    "size": "366471607"
   },
   {
-   "name": "红果漫剧_7.3.9",
-   "bundleIdentifier": "20261005.gfm.zgios.cn",
+   "name": "红果漫剧_7.3.9_解锁会员",
+   "bundleIdentifier": "20261005.pan.qlam.cc",
    "type": 0,
    "version": "7.3.9",
    "versionDate": "2026-10-05T00:00:00+08:00",
    "versionDescription": "解锁vip，漫剧随心看",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.3.9.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.3.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20260803/961fe7220f3ee0752d24492c634c58c4.png",
    "tintColor": "",
-   "size": "315165894"
+   "size": "330117203"
   },
   {
-   "name": "红果短剧_7.3.9",
-   "bundleIdentifier": "20261005.gfm.zgios.cn",
+   "name": "红果短剧_7.3.9_解锁会员",
+   "bundleIdentifier": "20261005.pan.qlam.cc",
    "type": 0,
    "version": "7.3.9",
    "versionDate": "2026-10-05T00:00:00+08:00",
    "versionDescription": "解锁全部内容，登录就是vip",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.9.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
    "tintColor": "",
-   "size": "291471577"
+   "size": "306542331"
+  },
+  {
+   "name": "番茄小说_7.3.9_解锁会员",
+   "bundleIdentifier": "20261005.pan.qlam.cc",
+   "type": 0,
+   "version": "7.3.9",
+   "versionDate": "2026-10-05T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.3.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
+   "tintColor": "",
+   "size": "306307750"
   },
   {
    "name": "动听播放器_1.1_解锁会员",
@@ -6396,20 +6088,6 @@
    "size": "43213551"
   },
   {
-   "name": "小红书_9.49",
-   "bundleIdentifier": "20261005.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.49",
-   "versionDate": "2026-10-05T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.49.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "208220656"
-  },
-  {
    "name": "支付宝_12.12.30",
    "bundleIdentifier": "20261005.gfm.zgios.cn",
    "type": 0,
@@ -6438,48 +6116,6 @@
    "size": "4587968"
   },
   {
-   "name": "SOUL_6.37.0",
-   "bundleIdentifier": "20260928.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.37.0",
-   "versionDate": "2026-09-28T00:00:00+08:00",
-   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/SOUL_6.37.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
-   "tintColor": "",
-   "size": "192094952"
-  },
-  {
-   "name": "Wallcraft_3.41",
-   "bundleIdentifier": "20260928.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.41",
-   "versionDate": "2026-09-28T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.41.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "94407543"
-  },
-  {
-   "name": "扫描全能王_7.26.6",
-   "bundleIdentifier": "20260928.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.26.6",
-   "versionDate": "2026-09-28T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.26.6.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/d1/0a/e2d10af3-400d-9de1-fdee-f8672c89014c/AppIconPlus-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
-   "tintColor": "",
-   "size": "202617515"
-  },
-  {
    "name": "闲鱼_7.28.30",
    "bundleIdentifier": "20260928.gfm.zgios.cn",
    "type": 0,
@@ -6506,20 +6142,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20250727/b999c754674319f840955432b7568852.png",
    "tintColor": "",
    "size": "52271553"
-  },
-  {
-   "name": "DJ串烧集_2.5.9",
-   "bundleIdentifier": "20260928.gfm.zgios.cn",
-   "type": 0,
-   "version": "2.5.9",
-   "versionDate": "2026-09-28T00:00:00+08:00",
-   "versionDescription": "去广告，解锁会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E4%B8%B2%E7%83%A7%E9%9B%86_2.5.9.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260509/dfe0dbd57c488b3928d035a264dde72a.png",
-   "tintColor": "",
-   "size": "68030314"
   },
   {
    "name": "MiniWatts_1.4.1",
@@ -6648,34 +6270,6 @@
    "size": "3264456"
   },
   {
-   "name": "抖音_40.5.0",
-   "bundleIdentifier": "20260923.gfm.zgios.cn",
-   "type": 0,
-   "version": "40.5.0",
-   "versionDate": "2026-09-23T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_40.5.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
-   "tintColor": "",
-   "size": "709345028"
-  },
-  {
-   "name": "抖音pro_40.5.0",
-   "bundleIdentifier": "20260923.gfm.zgios.cn",
-   "type": 0,
-   "version": "40.5.0",
-   "versionDate": "2026-09-23T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3pro_40.5.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231115/2c043771fa61c491a7528b6d4e38b596.png",
-   "tintColor": "",
-   "size": "709344722"
-  },
-  {
    "name": "TikTok_47.0.0_支持保存视频、去广告、自动下一条、纯净模式",
    "bundleIdentifier": "20260923.pan.qlam.cc",
    "type": 0,
@@ -6702,20 +6296,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
    "tintColor": "",
    "size": "494202218"
-  },
-  {
-   "name": "小红书_9.47.2",
-   "bundleIdentifier": "20260922.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.47.2",
-   "versionDate": "2026-09-22T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.47.2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
-   "tintColor": "",
-   "size": "197282889"
   },
   {
    "name": "软眠眠_1.8.9",
@@ -6793,11 +6373,11 @@
    "type": 0,
    "version": "8.0.78",
    "versionDate": "2026-09-19T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.78.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "426636480"
   },
@@ -7012,20 +6592,6 @@
    "size": "270493179"
   },
   {
-   "name": "企业微信_5.0.11",
-   "bundleIdentifier": "20260915.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.0.11",
-   "versionDate": "2026-09-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.11.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231219/c7e864b5eebaa63a5598d3695c598c63.png",
-   "tintColor": "",
-   "size": "415497439"
-  },
-  {
    "name": "Y2002电音_3.8.3",
    "bundleIdentifier": "20260915.gfm.zgios.cn",
    "type": 0,
@@ -7068,20 +6634,6 @@
    "size": "176151512"
   },
   {
-   "name": "Wallcraft_3.40",
-   "bundleIdentifier": "20260915.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.40",
-   "versionDate": "2026-09-15T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.40.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "94474184"
-  },
-  {
    "name": "‎WhatsApp_26.35.74",
    "bundleIdentifier": "20260915.gfm.zgios.cn",
    "type": 0,
@@ -7096,34 +6648,6 @@
    "size": "165999688"
   },
   {
-   "name": "红果短剧_7.3.7",
-   "bundleIdentifier": "20260915.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.3.7",
-   "versionDate": "2026-09-15T00:00:00+08:00",
-   "versionDescription": "解锁全部内容，登录就是vip",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.7.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
-   "tintColor": "",
-   "size": "282161375"
-  },
-  {
-   "name": "红果漫剧_7.3.7",
-   "bundleIdentifier": "20260915.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.3.7",
-   "versionDate": "2026-09-15T00:00:00+08:00",
-   "versionDescription": "解锁vip，漫剧随心看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.3.7.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260803/961fe7220f3ee0752d24492c634c58c4.png",
-   "tintColor": "",
-   "size": "308834939"
-  },
-  {
    "name": "微信_凡8.0.78",
    "bundleIdentifier": "20260915.gfm.zgios.cn",
    "type": 0,
@@ -7136,20 +6660,6 @@
    "iconURL": "https://ipa.312752.cn/uploads/20260509/902b6f510fee94e70661ef04e1a35c43.png",
    "tintColor": "",
    "size": "435642468"
-  },
-  {
-   "name": "QQ+_9.3.60@com.tencent.mqq",
-   "bundleIdentifier": "20260915.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.3.60",
-   "versionDate": "2026-09-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/QQ%2B_9.3.60%40com.tencent.mqq.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260509/0164e831e1c539b282a4b3e001b6e6cb.jpeg",
-   "tintColor": "",
-   "size": "347987203"
   },
   {
    "name": "微信计算_8.0.78",
@@ -7206,6 +6716,34 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
    "tintColor": "",
    "size": "257872523"
+  },
+  {
+   "name": "红果漫剧_7.3.7_解锁会员",
+   "bundleIdentifier": "20260914.pan.qlam.cc",
+   "type": 0,
+   "version": "7.3.7",
+   "versionDate": "2026-09-14T00:00:00+08:00",
+   "versionDescription": "解锁vip，漫剧随心看",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.3.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20260803/961fe7220f3ee0752d24492c634c58c4.png",
+   "tintColor": "",
+   "size": "323602416"
+  },
+  {
+   "name": "红果短剧_7.3.7_解锁会员",
+   "bundleIdentifier": "20260914.pan.qlam.cc",
+   "type": 0,
+   "version": "7.3.7",
+   "versionDate": "2026-09-14T00:00:00+08:00",
+   "versionDescription": "解锁全部内容，登录就是vip",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
+   "tintColor": "",
+   "size": "297125859"
   },
   {
    "name": "极简阅读_2.2.0_解锁会员_可导入书源的软件",
@@ -7852,20 +7390,6 @@
    "size": "200236523"
   },
   {
-   "name": "YouTube_21.34.3",
-   "bundleIdentifier": "20260901.gfm.zgios.cn",
-   "type": 0,
-   "version": "21.34.3",
-   "versionDate": "2026-09-01T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.34.3.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "160040647"
-  },
-  {
    "name": "番茄音乐_6.6.7",
    "bundleIdentifier": "20260901.gfm.zgios.cn",
    "type": 0,
@@ -7906,20 +7430,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
    "tintColor": "",
    "size": "40054796"
-  },
-  {
-   "name": "扫描王_5.16.17",
-   "bundleIdentifier": "20260901.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.16.17",
-   "versionDate": "2026-09-01T00:00:00+08:00",
-   "versionDescription": "登录就是会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%89%AB%E6%8F%8F%E7%8E%8B_5.16.17.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240805/c56d4cafa220274d3b88b3269e9ecbfb.png",
-   "tintColor": "",
-   "size": "118796187"
   },
   {
    "name": "Jump VPN_1.1.0_解锁会员",
@@ -8328,20 +7838,6 @@
    "size": "20480413"
   },
   {
-   "name": "Wallcraft_3.39",
-   "bundleIdentifier": "20260823.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.39",
-   "versionDate": "2026-08-23T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.39.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "94492765"
-  },
-  {
    "name": "抖音_40.1.0_纯净版",
    "bundleIdentifier": "20260822.pan.qlam.cc",
    "type": 0,
@@ -8539,7 +8035,7 @@
   },
   {
    "name": "_1.0",
-   "bundleIdentifier": "20241231.gfm.zgios.cn",
+   "bundleIdentifier": "20260106.gfm.zgios.cn",
    "type": 0,
    "version": "1.0",
    "versionDate": "2026-08-17T00:00:00+08:00",
@@ -8564,20 +8060,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "4228516"
-  },
-  {
-   "name": "快手_14.7.10",
-   "bundleIdentifier": "20260817.gfm.zgios.cn",
-   "type": 0,
-   "version": "14.7.10",
-   "versionDate": "2026-08-17T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BF%AB%E6%89%8B_14.7.10.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
-   "tintColor": "",
-   "size": "263534263"
   },
   {
    "name": "唔语_1.3.12_听书（需有账号才可使用）",
@@ -8692,18 +8174,18 @@
    "size": "15098727"
   },
   {
-   "name": "DJ多多_4.3.4",
-   "bundleIdentifier": "20260808.gfm.zgios.cn",
+   "name": "DJ多多_4.3.4_解锁会员_超嗨电音播放器",
+   "bundleIdentifier": "20260815.pan.qlam.cc",
    "type": 0,
    "version": "4.3.4",
    "versionDate": "2026-08-15T00:00:00+08:00",
    "versionDescription": "登录就解锁至尊永久SVIP会员",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E5%A4%9A%E5%A4%9A_4.3.4.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/DJ%E5%A4%9A%E5%A4%9A_4.3.4_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E8%B6%85%E5%97%A8%E7%94%B5%E9%9F%B3%E6%92%AD%E6%94%BE%E5%99%A8.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
    "tintColor": "",
-   "size": "43974426"
+   "size": "40710347"
   },
   {
    "name": "EplayerX_10.0.17_解锁会员",
@@ -9084,20 +8566,6 @@
    "size": "150027704"
   },
   {
-   "name": "WhatsApp Business_26.30.77",
-   "bundleIdentifier": "20260808.gfm.zgios.cn",
-   "type": 0,
-   "version": "26.30.77",
-   "versionDate": "2026-08-08T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.30.77.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
-   "tintColor": "",
-   "size": "159223514"
-  },
-  {
    "name": "wps office_12.2.1",
    "bundleIdentifier": "20260808.gfm.zgios.cn",
    "type": 0,
@@ -9110,20 +8578,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240523/e05c0763ecdcb1826b7ef3dc9d39931c.png",
    "tintColor": "",
    "size": "273147001"
-  },
-  {
-   "name": "YouTube_21.30.5",
-   "bundleIdentifier": "20260808.gfm.zgios.cn",
-   "type": 0,
-   "version": "21.30.5",
-   "versionDate": "2026-08-08T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.30.5.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "143110002"
   },
   {
    "name": "番茄畅听_6.6.2_解锁会员",
@@ -9336,20 +8790,6 @@
    "size": "55030660"
   },
   {
-   "name": "番茄小说_7.2.9",
-   "bundleIdentifier": "20260803.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.2.9",
-   "versionDate": "2026-08-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.2.9.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
-   "tintColor": "",
-   "size": "287318801"
-  },
-  {
    "name": "Y2002电音_3.8.1",
    "bundleIdentifier": "20260803.gfm.zgios.cn",
    "type": 0,
@@ -9362,34 +8802,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240514/708bc4fd8cd9a327a54a7b18a76cabc7.png",
    "tintColor": "",
    "size": "85863954"
-  },
-  {
-   "name": "YouTube Music_9.30.2",
-   "bundleIdentifier": "20260803.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.30.2",
-   "versionDate": "2026-08-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_9.30.2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "108931838"
-  },
-  {
-   "name": "番茄畅听_6.6.0",
-   "bundleIdentifier": "20260803.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.6.0",
-   "versionDate": "2026-08-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.6.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
-   "tintColor": "",
-   "size": "237040536"
   },
   {
    "name": "番茄音乐_6.6.0",
@@ -9460,20 +8872,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
    "tintColor": "",
    "size": "148865888"
-  },
-  {
-   "name": "Picsart 美易_30.4.1",
-   "bundleIdentifier": "20260803.gfm.zgios.cn",
-   "type": 0,
-   "version": "30.4.1",
-   "versionDate": "2026-08-03T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Picsart%20%E7%BE%8E%E6%98%93_30.4.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
-   "tintColor": "",
-   "size": "105502307"
   },
   {
    "name": "PancakeStore_1.3.1",
@@ -9812,34 +9210,6 @@
    "size": "94940541"
   },
   {
-   "name": "Twitter_12.11",
-   "bundleIdentifier": "20260730.gfm.zgios.cn",
-   "type": 0,
-   "version": "12.11",
-   "versionDate": "2026-07-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.11.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "244175759"
-  },
-  {
-   "name": "毛豆爱古诗_5.27.00",
-   "bundleIdentifier": "20260730.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.27.00",
-   "versionDate": "2026-07-30T00:00:00+08:00",
-   "versionDescription": "解锁终生会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%AF%9B%E8%B1%86%E7%88%B1%E5%8F%A4%E8%AF%97_5.27.00.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20250820/bc61f9e854d0646c30276139ff4b6dc3.png",
-   "tintColor": "",
-   "size": "349440426"
-  },
-  {
    "name": "微信_凡8.0.75",
    "bundleIdentifier": "20260730.gfm.zgios.cn",
    "type": 0,
@@ -9922,6 +9292,20 @@
    "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
    "tintColor": "",
    "size": "299611915"
+  },
+  {
+   "name": "番茄小说_7.2.9_解锁会员",
+   "bundleIdentifier": "20260729.pan.qlam.cc",
+   "type": 0,
+   "version": "7.2.9",
+   "versionDate": "2026-07-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.2.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
+   "tintColor": "",
+   "size": "301875612"
   },
   {
    "name": "菜鸟_8.11.727_去广告",
@@ -10055,11 +9439,11 @@
    "type": 0,
    "version": "8.0.75",
    "versionDate": "2026-07-27T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.75.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "393863004"
   },
@@ -10484,20 +9868,6 @@
    "size": "170206614"
   },
   {
-   "name": "Picsart 美易_30.3.3",
-   "bundleIdentifier": "20260722.gfm.zgios.cn",
-   "type": 0,
-   "version": "30.3.3",
-   "versionDate": "2026-07-22T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Picsart%20%E7%BE%8E%E6%98%93_30.3.3.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
-   "tintColor": "",
-   "size": "107016141"
-  },
-  {
    "name": "uz影视_1.6.76",
    "bundleIdentifier": "20260722.gfm.zgios.cn",
    "type": 0,
@@ -10524,6 +9894,20 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
    "tintColor": "",
    "size": "619372143"
+  },
+  {
+   "name": "毛豆爱古诗_5.27.00_解锁会员_需要登录解锁所有视频资源练习等",
+   "bundleIdentifier": "20260722.pan.qlam.cc",
+   "type": 0,
+   "version": "5.27.00",
+   "versionDate": "2026-07-22T00:00:00+08:00",
+   "versionDescription": "解锁终生会员",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%AF%9B%E8%B1%86%E7%88%B1%E5%8F%A4%E8%AF%97_5.27.00_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%9C%80%E8%A6%81%E7%99%BB%E5%BD%95%E8%A7%A3%E9%94%81%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91%E8%B5%84%E6%BA%90%E7%BB%83%E4%B9%A0%E7%AD%89.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250820/bc61f9e854d0646c30276139ff4b6dc3.png",
+   "tintColor": "",
+   "size": "349731130"
   },
   {
    "name": "SOUL_6.28.0_解锁私聊限制防撤回",
@@ -11744,34 +11128,6 @@
    "size": "188629586"
   },
   {
-   "name": "WhatsApp Business_26.25.73",
-   "bundleIdentifier": "20260703.gfm.zgios.cn",
-   "type": 0,
-   "version": "26.25.73",
-   "versionDate": "2026-07-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.25.73.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
-   "tintColor": "",
-   "size": "196221555"
-  },
-  {
-   "name": "YouTube_21.26.4",
-   "bundleIdentifier": "20260703.gfm.zgios.cn",
-   "type": 0,
-   "version": "21.26.4",
-   "versionDate": "2026-07-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_21.26.4.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "153948253"
-  },
-  {
    "name": "OmoFun_1.1.63",
    "bundleIdentifier": "20260703.gfm.zgios.cn",
    "type": 0,
@@ -12001,27 +11357,13 @@
    "type": 0,
    "version": "8.0.76",
    "versionDate": "2026-06-30T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.76.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-   "tintColor": "",
-   "size": "383180234"
-  },
-  {
-   "name": "Twitter_12.3",
-   "bundleIdentifier": "20260630.gfm.zgios.cn",
-   "type": 0,
-   "version": "12.3",
-   "versionDate": "2026-06-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_12.3.ipa",
-   "isLanZouCloud": "0",
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
-   "size": "241534624"
+   "size": "383180234"
   },
   {
    "name": "B612咔叽_15.2.1",
@@ -12682,20 +12024,6 @@
    "size": "148132108"
   },
   {
-   "name": "Wallcraft_3.37",
-   "bundleIdentifier": "20260626.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.37",
-   "versionDate": "2026-06-26T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.37.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "98274312"
-  },
-  {
    "name": "樱花动漫_1.0.1",
    "bundleIdentifier": "20260626.gfm.zgios.cn",
    "type": 0,
@@ -12962,34 +12290,6 @@
    "size": "258559472"
   },
   {
-   "name": "汽水音乐_19.7.1",
-   "bundleIdentifier": "20260621.gfm.zgios.cn",
-   "type": 0,
-   "version": "19.7.1",
-   "versionDate": "2026-06-21T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90_19.7.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/bbe08682a5663ac10da3ad23393098fd.png",
-   "tintColor": "",
-   "size": "201844624"
-  },
-  {
-   "name": "YouTube Music_9.24.3",
-   "bundleIdentifier": "20260621.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.24.3",
-   "versionDate": "2026-06-21T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_9.24.3.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "99579564"
-  },
-  {
    "name": "DJ串烧库_2.0.4",
    "bundleIdentifier": "20260621.gfm.zgios.cn",
    "type": 0,
@@ -13004,18 +12304,18 @@
    "size": "74959825"
   },
   {
-   "name": "Picsart_30.1.3",
-   "bundleIdentifier": "20260621.gfm.zgios.cn",
+   "name": "汽水音乐_19.7.1_秒去广告",
+   "bundleIdentifier": "20260621.pan.qlam.cc",
    "type": 0,
-   "version": "30.1.3",
+   "version": "19.7.1",
    "versionDate": "2026-06-21T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
+   "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Picsart_30.1.3.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90_19.7.1_%E7%A7%92%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/bbe08682a5663ac10da3ad23393098fd.png",
    "tintColor": "",
-   "size": "107173317"
+   "size": "208401423"
   },
   {
    "name": "优酷_11.1.98_去广告",
@@ -13324,34 +12624,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260617/2d573d908cd2350fecbc2fa0ef886225.png",
    "tintColor": "",
    "size": "179132066"
-  },
-  {
-   "name": "美图秀秀_12.11.0",
-   "bundleIdentifier": "20260617.gfm.zgios.cn",
-   "type": 0,
-   "version": "12.11.0",
-   "versionDate": "2026-06-17T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.11.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
-   "tintColor": "",
-   "size": "330450137"
-  },
-  {
-   "name": "扫描王_5.14.46",
-   "bundleIdentifier": "20260617.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.14.46",
-   "versionDate": "2026-06-17T00:00:00+08:00",
-   "versionDescription": "登录就是会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%89%AB%E6%8F%8F%E7%8E%8B_5.14.46.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240805/c56d4cafa220274d3b88b3269e9ecbfb.png",
-   "tintColor": "",
-   "size": "112601482"
   },
   {
    "name": "帮帮识字_3.49.0",
@@ -13718,20 +12990,6 @@
    "size": "100004416"
   },
   {
-   "name": "汽水音乐_19.6.0",
-   "bundleIdentifier": "20260614.gfm.zgios.cn",
-   "type": 0,
-   "version": "19.6.0",
-   "versionDate": "2026-06-14T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90_19.6.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/bbe08682a5663ac10da3ad23393098fd.png",
-   "tintColor": "",
-   "size": "199863165"
-  },
-  {
    "name": "闲鱼_7.26.70_去广告_双指长按打开操作面板",
    "bundleIdentifier": "20260611.pan.qlam.cc",
    "type": 0,
@@ -13786,6 +13044,20 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
    "tintColor": "",
    "size": "191790968"
+  },
+  {
+   "name": "汽水音乐_19.6.0_秒过广告多开",
+   "bundleIdentifier": "20260611.pan.qlam.cc",
+   "type": 0,
+   "version": "19.6.0",
+   "versionDate": "2026-06-11T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90_19.6.0_%E7%A7%92%E8%BF%87%E5%B9%BF%E5%91%8A%E5%A4%9A%E5%BC%80.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/bbe08682a5663ac10da3ad23393098fd.png",
+   "tintColor": "",
+   "size": "206001335"
   },
   {
    "name": "抖音_39.1.0纯净版",
@@ -13844,6 +13116,20 @@
    "size": "6504354"
   },
   {
+   "name": "美图秀秀_12.11.0_解锁会员_免登陆解锁部分功能",
+   "bundleIdentifier": "20260611.pan.qlam.cc",
+   "type": 0,
+   "version": "12.11.0",
+   "versionDate": "2026-06-11T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.11.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E5%85%8D%E7%99%BB%E9%99%86%E8%A7%A3%E9%94%81%E9%83%A8%E5%88%86%E5%8A%9F%E8%83%BD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
+   "tintColor": "",
+   "size": "341534308"
+  },
+  {
    "name": "番茄小说_7.2.3_解锁会员",
    "bundleIdentifier": "20260611.pan.qlam.cc",
    "type": 0,
@@ -13870,20 +13156,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "145439095"
-  },
-  {
-   "name": "Picsart 美易_30.0.1",
-   "bundleIdentifier": "20260610.gfm.zgios.cn",
-   "type": 0,
-   "version": "30.0.1",
-   "versionDate": "2026-06-10T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Picsart%20%E7%BE%8E%E6%98%93_30.0.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
-   "tintColor": "",
-   "size": "106047105"
   },
   {
    "name": "CARROT_6.6_解锁会员",
@@ -14248,20 +13520,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260602/7d672c1a387cd8baa2125cc68a879dbc.png",
    "tintColor": "",
    "size": "319137821"
-  },
-  {
-   "name": "汽水音乐_19.5.0",
-   "bundleIdentifier": "20260602.gfm.zgios.cn",
-   "type": 0,
-   "version": "19.5.0",
-   "versionDate": "2026-06-02T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90_19.5.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231109/bbe08682a5663ac10da3ad23393098fd.png",
-   "tintColor": "",
-   "size": "199681415"
   },
   {
    "name": "酷我纯净版_1.0.5",
@@ -14712,18 +13970,18 @@
    "size": "259429260"
   },
   {
-   "name": "DJ多多_4.3.3",
-   "bundleIdentifier": "20260522.gfm.zgios.cn",
+   "name": "DJ多多_4.3.3_解锁会员",
+   "bundleIdentifier": "20260524.pan.qlam.cc",
    "type": 0,
    "version": "4.3.3",
    "versionDate": "2026-05-24T00:00:00+08:00",
    "versionDescription": "登录就解锁至尊永久SVIP会员",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E5%A4%9A%E5%A4%9A_4.3.3.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/DJ%E5%A4%9A%E5%A4%9A_4.3.3_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
    "tintColor": "",
-   "size": "40254226"
+   "size": "40863191"
   },
   {
    "name": "Shadowrocket_2.2.85",
@@ -15104,20 +14362,6 @@
    "size": "59341033"
   },
   {
-   "name": "央视频_3.2.7",
-   "bundleIdentifier": "20260518.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.2.7",
-   "versionDate": "2026-05-18T00:00:00+08:00",
-   "versionDescription": "解锁会员权限，一款看CCTV的工具",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%A4%AE%E8%A7%86%E9%A2%91_3.2.7.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260518/2724815af62f66478fa86b198947e2f1.png",
-   "tintColor": "",
-   "size": "126597941"
-  },
-  {
    "name": "Shadowrocket-2.2.81",
    "bundleIdentifier": "20260518.gfm.zgios.cn",
    "type": 0,
@@ -15230,20 +14474,6 @@
    "size": "3836900"
   },
   {
-   "name": "YBox_1.0.6",
-   "bundleIdentifier": "20260515.gfm.zgios.cn",
-   "type": 0,
-   "version": "1.0.6",
-   "versionDate": "2026-05-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YBox_1.0.6.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "19944765"
-  },
-  {
    "name": "软眠眠_1.8.8",
    "bundleIdentifier": "20260515.gfm.zgios.cn",
    "type": 0,
@@ -15270,34 +14500,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20250808/61df252af2baafa6d26c5aa0550a948e.png",
    "tintColor": "",
    "size": "144276397"
-  },
-  {
-   "name": "Facebook_560.1.0",
-   "bundleIdentifier": "20260515.gfm.zgios.cn",
-   "type": 0,
-   "version": "560.1.0",
-   "versionDate": "2026-05-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_560.1.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
-   "tintColor": "",
-   "size": "218754533"
-  },
-  {
-   "name": "WhatsApp Business_26.17.74",
-   "bundleIdentifier": "20260515.gfm.zgios.cn",
-   "type": 0,
-   "version": "26.17.74",
-   "versionDate": "2026-05-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.17.74.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
-   "tintColor": "",
-   "size": "188889137"
   },
   {
    "name": "‎WhatsApp_26.17.74",
@@ -15398,6 +14600,20 @@
    "size": "26095240"
   },
   {
+   "name": "Facebook_560.1.0_Glow",
+   "bundleIdentifier": "20260513.ios.lewsky.top",
+   "type": 0,
+   "version": "560.1.0",
+   "versionDate": "2026-05-13T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Facebook_560.1.0_Glow.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
+   "tintColor": "",
+   "size": "213487594"
+  },
+  {
    "name": "抖音_38.7.0纯净版",
    "bundleIdentifier": "20260513.pan.qlam.cc",
    "type": 0,
@@ -15482,18 +14698,18 @@
    "size": "116545845"
   },
   {
-   "name": "Picsart_29.9.2",
-   "bundleIdentifier": "20260511.gfm.zgios.cn",
+   "name": "Picsart_29.9.2_解锁会员_登录即解锁会员",
+   "bundleIdentifier": "20260513.pan.qlam.cc",
    "type": 0,
    "version": "29.9.2",
    "versionDate": "2026-05-13T00:00:00+08:00",
    "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Picsart_29.9.2.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Picsart_29.9.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E7%99%BB%E5%BD%95%E5%8D%B3%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
    "tintColor": "",
-   "size": "113619726"
+   "size": "109848094"
   },
   {
    "name": "AListServer_2.7_AList服务端，可在ios 设备上成功运行的 AList， 可以把自己的多种存储接入到 AList 中统一管理",
@@ -15608,20 +14824,6 @@
    "size": "203584605"
   },
   {
-   "name": "Wallcraft_3.35",
-   "bundleIdentifier": "20260512.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.35",
-   "versionDate": "2026-05-12T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.35.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "98358418"
-  },
-  {
    "name": "用心读书_2.6.3",
    "bundleIdentifier": "20260511.gfm.zgios.cn",
    "type": 0,
@@ -15725,11 +14927,11 @@
    "type": 0,
    "version": "8.0.73",
    "versionDate": "2026-05-09T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.73.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "394128759"
   },
@@ -16222,20 +15424,6 @@
    "iconURL": "https://ipa.312752.cn/uploads/20251009/3e6bbaa6ad0fb45e603b8a3d84fb136e.png",
    "tintColor": "",
    "size": "79451042"
-  },
-  {
-   "name": "WhatsApp Business_26.15.72@net.whatsapp.WhatsAppSMB",
-   "bundleIdentifier": "20260430.gfm.zgios.cn",
-   "type": 0,
-   "version": "26.15.72",
-   "versionDate": "2026-04-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.15.72%40net.whatsapp.WhatsAppSMB.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
-   "tintColor": "",
-   "size": "180768793"
   },
   {
    "name": "‎WhatsApp_26.15.72@net.whatsapp.WhatsApp",
@@ -16966,34 +16154,6 @@
    "size": "14070975"
   },
   {
-   "name": "Facebook_557.0.0",
-   "bundleIdentifier": "20260419.gfm.zgios.cn",
-   "type": 0,
-   "version": "557.0.0",
-   "versionDate": "2026-04-19T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_557.0.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
-   "tintColor": "",
-   "size": "272659660"
-  },
-  {
-   "name": "WhatsApp Business_26.14.76@net.whatsapp.WhatsAppSMB",
-   "bundleIdentifier": "20260419.gfm.zgios.cn",
-   "type": 0,
-   "version": "26.14.76",
-   "versionDate": "2026-04-19T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/WhatsApp%20Business_26.14.76%40net.whatsapp.WhatsAppSMB.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20240104/261358a5a9697afa0bd78b61b9baf3e1.png",
-   "tintColor": "",
-   "size": "179608732"
-  },
-  {
    "name": "‎WhatsApp_26.14.76@net.whatsapp.WhatsApp",
    "bundleIdentifier": "20260419.gfm.zgios.cn",
    "type": 0,
@@ -17076,6 +16236,20 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "33234881"
+  },
+  {
+   "name": "Facebook_557.0.0_菜单-Glow设置：隐身查看消息、禁用输入状态、隐身访问、禁用自动播放下一个故事、点赞确认，长按保存视频和照片",
+   "bundleIdentifier": "20260418.pan.qlam.cc",
+   "type": 0,
+   "version": "557.0.0",
+   "versionDate": "2026-04-18T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Facebook_557.0.0_%E8%8F%9C%E5%8D%95-Glow%E8%AE%BE%E7%BD%AE%EF%BC%9A%E9%9A%90%E8%BA%AB%E6%9F%A5%E7%9C%8B%E6%B6%88%E6%81%AF%E3%80%81%E7%A6%81%E7%94%A8%E8%BE%93%E5%85%A5%E7%8A%B6%E6%80%81%E3%80%81%E9%9A%90%E8%BA%AB%E8%AE%BF%E9%97%AE%E3%80%81%E7%A6%81%E7%94%A8%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%95%85%E4%BA%8B%E3%80%81%E7%82%B9%E8%B5%9E%E7%A1%AE%E8%AE%A4%EF%BC%8C%E9%95%BF%E6%8C%89%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E5%92%8C%E7%85%A7%E7%89%87.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
+   "tintColor": "",
+   "size": "184398026"
   },
   {
    "name": "私人健身教练_1.49.0_解锁会员",
@@ -17610,34 +16784,6 @@
    "size": "62940495"
   },
   {
-   "name": "美图秀秀_12.7.0",
-   "bundleIdentifier": "20260412.gfm.zgios.cn",
-   "type": 0,
-   "version": "12.7.0",
-   "versionDate": "2026-04-12T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.7.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
-   "tintColor": "",
-   "size": "339015132"
-  },
-  {
-   "name": "番茄小说_7.1.5",
-   "bundleIdentifier": "20260412.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.1.5",
-   "versionDate": "2026-04-12T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.1.5.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
-   "tintColor": "",
-   "size": "283957486"
-  },
-  {
    "name": "河马剧场_3.1.0",
    "bundleIdentifier": "20260412.gfm.zgios.cn",
    "type": 0,
@@ -17680,20 +16826,6 @@
    "size": "145045421"
   },
   {
-   "name": "Twitter_11.81.1@com.atebits.Tweetie2",
-   "bundleIdentifier": "20260412.gfm.zgios.cn",
-   "type": 0,
-   "version": "11.81.1",
-   "versionDate": "2026-04-12T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Twitter_11.81.1%40com.atebits.Tweetie2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "207547492"
-  },
-  {
    "name": "智域悟空_1.2.2(1)",
    "bundleIdentifier": "20260412.gfm.zgios.cn",
    "type": 0,
@@ -17720,6 +16852,20 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "7079068"
+  },
+  {
+   "name": "美图秀秀_12.7.0_解锁会员",
+   "bundleIdentifier": "20260410.pan.qlam.cc",
+   "type": 0,
+   "version": "12.7.0",
+   "versionDate": "2026-04-10T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.7.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
+   "tintColor": "",
+   "size": "347437759"
   },
   {
    "name": "Instagram_422.1_密友功能，保存视频，照片无水印，去广告等多功能",
@@ -17776,6 +16922,20 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240917/9b6ac9eeebc37ca2370e470714fca0cd.png",
    "tintColor": "",
    "size": "14203949"
+  },
+  {
+   "name": "番茄小说_7.1.5_解锁会员",
+   "bundleIdentifier": "20260410.pan.qlam.cc",
+   "type": 0,
+   "version": "7.1.5",
+   "versionDate": "2026-04-10T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.1.5_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
+   "tintColor": "",
+   "size": "292993273"
   },
   {
    "name": "YBox_1.0.4_第一次进入软件选择网络后大退在重新进入即可",
@@ -17860,34 +17020,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "35799599"
-  },
-  {
-   "name": "DJ多多_4.3.2",
-   "bundleIdentifier": "20260408.gfm.zgios.cn",
-   "type": 0,
-   "version": "4.3.2",
-   "versionDate": "2026-04-08T00:00:00+08:00",
-   "versionDescription": "登录就解锁至尊永久SVIP会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E5%A4%9A%E5%A4%9A_4.3.2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
-   "tintColor": "",
-   "size": "38468609"
-  },
-  {
-   "name": "Wallcraft_3.34@com.wallpaperscraft.wallpapers",
-   "bundleIdentifier": "20260408.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.34",
-   "versionDate": "2026-04-08T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.34%40com.wallpaperscraft.wallpapers.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "98732427"
   },
   {
    "name": "StikDebug_3.1.1",
@@ -18016,20 +17148,6 @@
    "size": "133366082"
   },
   {
-   "name": "番茄畅听_6.4.0@com.xs.fm",
-   "bundleIdentifier": "20260407.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.4.0",
-   "versionDate": "2026-04-07T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.4.0%40com.xs.fm.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
-   "tintColor": "",
-   "size": "176925370"
-  },
-  {
    "name": "微信官替_8.0.70",
    "bundleIdentifier": "20260407.gfm.zgios.cn",
    "type": 0,
@@ -18049,11 +17167,11 @@
    "type": 0,
    "version": "8.0.70",
    "versionDate": "2026-04-07T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.70.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "389595739"
   },
@@ -18534,20 +17652,6 @@
    "size": "88203029"
   },
   {
-   "name": "儿歌点点_4.7.7",
-   "bundleIdentifier": "20260327.gfm.zgios.cn",
-   "type": 0,
-   "version": "4.7.7",
-   "versionDate": "2026-03-27T00:00:00+08:00",
-   "versionDescription": "一款儿童听歌看动画片的，解锁永久会员，登录就是会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%84%BF%E6%AD%8C%E7%82%B9%E7%82%B9_4.7.7.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20250808/61df252af2baafa6d26c5aa0550a948e.png",
-   "tintColor": "",
-   "size": "73802616"
-  },
-  {
    "name": "光遇_0.32.7_国际版",
    "bundleIdentifier": "20260327.pan.qlam.cc",
    "type": 0,
@@ -18800,6 +17904,20 @@
    "size": "58042553"
   },
   {
+   "name": "儿歌点点_4.7.7_解锁会员",
+   "bundleIdentifier": "20260327.pan.qlam.cc",
+   "type": 0,
+   "version": "4.7.7",
+   "versionDate": "2026-03-27T00:00:00+08:00",
+   "versionDescription": "一款儿童听歌看动画片的，解锁永久会员，登录就是会员",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%84%BF%E6%AD%8C%E7%82%B9%E7%82%B9_4.7.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250808/61df252af2baafa6d26c5aa0550a948e.png",
+   "tintColor": "",
+   "size": "75096594"
+  },
+  {
    "name": "TikTok_44.3.0",
    "bundleIdentifier": "20260325.pan.iosi.vip",
    "type": 0,
@@ -18996,20 +18114,6 @@
    "size": "41042399"
   },
   {
-   "name": "番茄畅听_6.3.5",
-   "bundleIdentifier": "20260323.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.3.5",
-   "versionDate": "2026-03-23T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.3.5.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
-   "tintColor": "",
-   "size": "178541236"
-  },
-  {
    "name": "人人剧场TV_3.0.5",
    "bundleIdentifier": "20260323.gfm.zgios.cn",
    "type": 0,
@@ -19024,20 +18128,6 @@
    "size": "43508502"
   },
   {
-   "name": "美图秀秀_12.5.0",
-   "bundleIdentifier": "20260323.gfm.zgios.cn",
-   "type": 0,
-   "version": "12.5.0",
-   "versionDate": "2026-03-23T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.5.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
-   "tintColor": "",
-   "size": "303350586"
-  },
-  {
    "name": "超级制图_1.5.0",
    "bundleIdentifier": "20260323.gfm.zgios.cn",
    "type": 0,
@@ -19050,20 +18140,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260509/693134dcec9ae32be940ba2d3655ded2.png",
    "tintColor": "",
    "size": "57582815"
-  },
-  {
-   "name": "小影_9.35.0",
-   "bundleIdentifier": "20260323.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.35.0",
-   "versionDate": "2026-03-23T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E5%BD%B1_9.35.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "146725236"
   },
   {
    "name": "蜜桃小剧场_2.3.1",
@@ -19234,20 +18310,6 @@
    "size": "8798690"
   },
   {
-   "name": "番茄小说_7.1.1",
-   "bundleIdentifier": "20260319.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.1.1",
-   "versionDate": "2026-03-19T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.1.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
-   "tintColor": "",
-   "size": "276614305"
-  },
-  {
    "name": "StikDebug_3.0.1",
    "bundleIdentifier": "20260318.ios.lewsky.top",
    "type": 0,
@@ -19332,20 +18394,6 @@
    "size": "4878682"
   },
   {
-   "name": "Facebook_552.0.0",
-   "bundleIdentifier": "20260317.gfm.zgios.cn",
-   "type": 0,
-   "version": "552.0.0",
-   "versionDate": "2026-03-17T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_552.0.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
-   "tintColor": "",
-   "size": "189678061"
-  },
-  {
    "name": "TikTok_44.2.0",
    "bundleIdentifier": "20260317.gfm.zgios.cn",
    "type": 0,
@@ -19365,11 +18413,11 @@
    "type": 0,
    "version": "8.0.67",
    "versionDate": "2026-03-17T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.67.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "376450068"
   },
@@ -19414,6 +18462,34 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "121796666"
+  },
+  {
+   "name": "Facebook_552.0.0_菜单-Glow设置：隐身查看消息、禁用输入状态、隐身访问、禁用自动播放下一个故事、点赞确认，长按保存视频和照片",
+   "bundleIdentifier": "20260317.pan.qlam.cc",
+   "type": 0,
+   "version": "552.0.0",
+   "versionDate": "2026-03-17T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Facebook_552.0.0_%E8%8F%9C%E5%8D%95-Glow%E8%AE%BE%E7%BD%AE%EF%BC%9A%E9%9A%90%E8%BA%AB%E6%9F%A5%E7%9C%8B%E6%B6%88%E6%81%AF%E3%80%81%E7%A6%81%E7%94%A8%E8%BE%93%E5%85%A5%E7%8A%B6%E6%80%81%E3%80%81%E9%9A%90%E8%BA%AB%E8%AE%BF%E9%97%AE%E3%80%81%E7%A6%81%E7%94%A8%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%95%85%E4%BA%8B%E3%80%81%E7%82%B9%E8%B5%9E%E7%A1%AE%E8%AE%A4%EF%BC%8C%E9%95%BF%E6%8C%89%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E5%92%8C%E7%85%A7%E7%89%87.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
+   "tintColor": "",
+   "size": "173113181"
+  },
+  {
+   "name": "美图秀秀_12.5.0_解锁会员_免登陆解锁部分功能",
+   "bundleIdentifier": "20260317.pan.qlam.cc",
+   "type": 0,
+   "version": "12.5.0",
+   "versionDate": "2026-03-17T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_12.5.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E5%85%8D%E7%99%BB%E9%99%86%E8%A7%A3%E9%94%81%E9%83%A8%E5%88%86%E5%8A%9F%E8%83%BD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
+   "tintColor": "",
+   "size": "310651367"
   },
   {
    "name": "闲鱼_7.25.40_去广告_双指长按打开操作面板",
@@ -19514,28 +18590,28 @@
    "size": "27098183"
   },
   {
-   "name": "分屏_1.1无最小化",
-   "bundleIdentifier": "20260314.pan.qlam.cc",
+   "name": "分屏_1.1",
+   "bundleIdentifier": "20250308.ios.lewsky.top",
    "type": 0,
    "version": "1.1",
    "versionDate": "2026-03-14T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_1.1%E6%97%A0%E6%9C%80%E5%B0%8F%E5%8C%96.ipa",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/%E5%BA%94%E7%94%A8%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_1.1.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
-   "size": "5006912"
+   "size": "4985074"
   },
   {
-   "name": "分屏2.0Free到期2038年",
-   "bundleIdentifier": "20260314.pan.qlam.cc",
+   "name": "分屏_2.0Free_2038年到期",
+   "bundleIdentifier": "20250711.ios.lewsky.top",
    "type": 0,
    "version": "2.0",
    "versionDate": "2026-03-14T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F2.0Free%E5%88%B0%E6%9C%9F2038%E5%B9%B4.ipa",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/%E5%B7%A8%E9%AD%94%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_2.0Free_2038%E5%B9%B4%E5%88%B0%E6%9C%9F.ipa",
    "isLanZouCloud": "0",
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
@@ -19598,6 +18674,20 @@
    "size": "211848288"
   },
   {
+   "name": "番茄小说_7.1.1_解锁会员",
+   "bundleIdentifier": "20260313.pan.qlam.cc",
+   "type": 0,
+   "version": "7.1.1",
+   "versionDate": "2026-03-13T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.1.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
+   "tintColor": "",
+   "size": "285400637"
+  },
+  {
    "name": "李白浏览器_2.3_解锁会员_油猴脚本、翻译扫描",
    "bundleIdentifier": "20260313.pan.qlam.cc",
    "type": 0,
@@ -19638,20 +18728,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260311/dd31dbbe86e41bef7ad409e3fa717117.png",
    "tintColor": "",
    "size": "22391454"
-  },
-  {
-   "name": "Wallcraft_3.33",
-   "bundleIdentifier": "20260311.gfm.zgios.cn",
-   "type": 0,
-   "version": "3.33",
-   "versionDate": "2026-03-11T00:00:00+08:00",
-   "versionDescription": "一款壁纸工具，已解锁vip权限，壁纸非常好看",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Wallcraft_3.33.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260928/0aa0b2c2240f99d63bec30de8e0ba6f5.png",
-   "tintColor": "",
-   "size": "98132697"
   },
   {
    "name": "CyMusic_1.2.0",
@@ -20002,20 +19078,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "118713338"
-  },
-  {
-   "name": "PicsArt 美易_29.4.3",
-   "bundleIdentifier": "20260303.gfm.zgios.cn",
-   "type": 0,
-   "version": "29.4.3",
-   "versionDate": "2026-03-03T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/PicsArt%20%E7%BE%8E%E6%98%93_29.4.3.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
-   "tintColor": "",
-   "size": "106026695"
   },
   {
    "name": "DLiPA_1.2",
@@ -20396,20 +19458,6 @@
    "size": "113939508"
   },
   {
-   "name": "Facebook_550.0.0",
-   "bundleIdentifier": "20260226.gfm.zgios.cn",
-   "type": 0,
-   "version": "550.0.0",
-   "versionDate": "2026-02-26T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facebook_550.0.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
-   "tintColor": "",
-   "size": "250432607"
-  },
-  {
    "name": "SHScan_5.12.86",
    "bundleIdentifier": "20260226.gfm.zgios.cn",
    "type": 0,
@@ -20450,20 +19498,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20240807/bddfc1bce5b922356b2b350114a4a017.png",
    "tintColor": "",
    "size": "77126654"
-  },
-  {
-   "name": "PicsArt 美易_29.4.2",
-   "bundleIdentifier": "20260226.gfm.zgios.cn",
-   "type": 0,
-   "version": "29.4.2",
-   "versionDate": "2026-02-26T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/PicsArt%20%E7%BE%8E%E6%98%93_29.4.2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
-   "tintColor": "",
-   "size": "110425577"
   },
   {
    "name": "‎WhatsApp_26.4.73",
@@ -21306,18 +20340,18 @@
    "size": "10178506"
   },
   {
-   "name": "CyMusic_1.1.7",
-   "bundleIdentifier": "20250111.gfm.zgios.cn",
+   "name": "Cymusic_1.1.7",
+   "bundleIdentifier": "20260211.ios.lewsky.top",
    "type": 0,
    "version": "1.1.7",
    "versionDate": "2026-02-11T00:00:00+08:00",
    "versionDescription": "听歌应用。在宅哥技术公众号发送：音源 获取文件",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/CyMusic_1.1.7.ipa",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Cymusic%E9%9F%B3%E4%B9%90/Cymusic_1.1.7.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20241021/d313e66a998031dd520abf62cd538dd8.png",
    "tintColor": "",
-   "size": "16136077"
+   "size": "12164491"
   },
   {
    "name": "cymusic-1.1.6_需导入音源",
@@ -21698,20 +20732,6 @@
    "size": "24480352"
   },
   {
-   "name": "YouTube Music_9.04.1",
-   "bundleIdentifier": "20260203.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.04.1",
-   "versionDate": "2026-02-03T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_9.04.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "106395382"
-  },
-  {
    "name": "源阅读_1.5.1",
    "bundleIdentifier": "20260203.gfm.zgios.cn",
    "type": 0,
@@ -21738,20 +20758,6 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "25996614"
-  },
-  {
-   "name": "PicsArt_29.2.2",
-   "bundleIdentifier": "20260203.gfm.zgios.cn",
-   "type": 0,
-   "version": "29.2.2",
-   "versionDate": "2026-02-03T00:00:00+08:00",
-   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/PicsArt_29.2.2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
-   "tintColor": "",
-   "size": "110825615"
   },
   {
    "name": "Kazumi_1.9.6",
@@ -21880,6 +20886,20 @@
    "size": "203539301"
   },
   {
+   "name": "PicsArt_29.2.2_解锁会员_登录即解锁会员",
+   "bundleIdentifier": "20260202.pan.qlam.cc",
+   "type": 0,
+   "version": "29.2.2",
+   "versionDate": "2026-02-02T00:00:00+08:00",
+   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/PicsArt_29.2.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E7%99%BB%E5%BD%95%E5%8D%B3%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
+   "tintColor": "",
+   "size": "108367932"
+  },
+  {
    "name": "高德地图_16.10.0_长按底栏1秒出菜单",
    "bundleIdentifier": "20260202.pan.qlam.cc",
    "type": 0,
@@ -21920,20 +20940,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
    "tintColor": "",
    "size": "366084386"
-  },
-  {
-   "name": "YBox_1.2.7",
-   "bundleIdentifier": "20260201.gfm.zgios.cn",
-   "type": 0,
-   "version": "1.2.7",
-   "versionDate": "2026-02-01T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YBox_1.2.7.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "19948365"
   },
   {
    "name": "儿歌点点_4.7.3",
@@ -22888,20 +21894,6 @@
    "size": "390123764"
   },
   {
-   "name": "毛豆爱古诗_5.24.03",
-   "bundleIdentifier": "20260123.gfm.zgios.cn",
-   "type": 0,
-   "version": "5.24.03",
-   "versionDate": "2026-01-23T00:00:00+08:00",
-   "versionDescription": "解锁终生会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%AF%9B%E8%B1%86%E7%88%B1%E5%8F%A4%E8%AF%97_5.24.03.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20250820/bc61f9e854d0646c30276139ff4b6dc3.png",
-   "tintColor": "",
-   "size": "348433923"
-  },
-  {
    "name": "X_11.57",
    "bundleIdentifier": "20260123.gfm.zgios.cn",
    "type": 0,
@@ -22942,6 +21934,20 @@
    "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "1604651"
+  },
+  {
+   "name": "毛豆爱古诗_5.24.03_解锁会员_需要登录解锁所有视频资源练习等",
+   "bundleIdentifier": "20260122.pan.qlam.cc",
+   "type": 0,
+   "version": "5.24.03",
+   "versionDate": "2026-01-22T00:00:00+08:00",
+   "versionDescription": "解锁终生会员",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%AF%9B%E8%B1%86%E7%88%B1%E5%8F%A4%E8%AF%97_5.24.03_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E9%9C%80%E8%A6%81%E7%99%BB%E5%BD%95%E8%A7%A3%E9%94%81%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91%E8%B5%84%E6%BA%90%E7%BB%83%E4%B9%A0%E7%AD%89.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250820/bc61f9e854d0646c30276139ff4b6dc3.png",
+   "tintColor": "",
+   "size": "348735850"
   },
   {
    "name": "SpeedGG（网速悬浮）_3.1.1Z_增加了电池温度和功率",
@@ -23280,20 +22286,6 @@
    "size": "122464388"
   },
   {
-   "name": "DJ多多_4.3.0",
-   "bundleIdentifier": "20260119.gfm.zgios.cn",
-   "type": 0,
-   "version": "4.3.0",
-   "versionDate": "2026-01-19T00:00:00+08:00",
-   "versionDescription": "登录就解锁至尊永久SVIP会员",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E5%A4%9A%E5%A4%9A_4.3.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
-   "tintColor": "",
-   "size": "38437344"
-  },
-  {
    "name": "Quantumult X_1.5.5@com.crossutility.quantumult-x",
    "bundleIdentifier": "20260119.gfm.zgios.cn",
    "type": 0,
@@ -23404,6 +22396,20 @@
    "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
    "tintColor": "",
    "size": "199805841"
+  },
+  {
+   "name": "DJ多多_4.3.0_解锁会员",
+   "bundleIdentifier": "20260117.pan.qlam.cc",
+   "type": 0,
+   "version": "4.3.0",
+   "versionDate": "2026-01-17T00:00:00+08:00",
+   "versionDescription": "登录就解锁至尊永久SVIP会员",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/DJ%E5%A4%9A%E5%A4%9A_4.3.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
+   "tintColor": "",
+   "size": "39448204"
   },
   {
    "name": "闲鱼_7.24.60_去广告_双指长按打开操作面板",
@@ -23726,20 +22732,6 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260509/794fa1cc63b9fc277c7ff27569edf3f0.png",
    "tintColor": "",
    "size": "78293754"
-  },
-  {
-   "name": "DJ串烧库_2.0",
-   "bundleIdentifier": "20260113.gfm.zgios.cn",
-   "type": 0,
-   "version": "2.0",
-   "versionDate": "2026-01-13T00:00:00+08:00",
-   "versionDescription": "解锁会员，去广告",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E4%B8%B2%E7%83%A7%E5%BA%93_2.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20260509/dfe0dbd57c488b3928d035a264dde72a.png",
-   "tintColor": "",
-   "size": "73375351"
   },
   {
    "name": "TikTok_43.1.0@com.zhiliaoapp.musically",
@@ -24680,34 +23672,6 @@
    "size": "66322444"
   },
   {
-   "name": "番茄小说_7.0.1",
-   "bundleIdentifier": "20251230.gfm.zgios.cn",
-   "type": 0,
-   "version": "7.0.1",
-   "versionDate": "2025-12-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.0.1.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
-   "tintColor": "",
-   "size": "238486323"
-  },
-  {
-   "name": "小影_9.32.8",
-   "bundleIdentifier": "20251230.gfm.zgios.cn",
-   "type": 0,
-   "version": "9.32.8",
-   "versionDate": "2025-12-30T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E5%BD%B1_9.32.8.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
-   "tintColor": "",
-   "size": "146610101"
-  },
-  {
    "name": "得间小说_5.2.9",
    "bundleIdentifier": "20251230.gfm.zgios.cn",
    "type": 0,
@@ -25142,6 +24106,20 @@
    "size": "237526365"
   },
   {
+   "name": "番茄小说_7.0.1_解锁会员",
+   "bundleIdentifier": "20251223.pan.qlam.cc",
+   "type": 0,
+   "version": "7.0.1",
+   "versionDate": "2025-12-23T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.0.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
+   "tintColor": "",
+   "size": "243808679"
+  },
+  {
    "name": "咕咚 - [v10.65.0]_去启动广告",
    "bundleIdentifier": "20251223.pan.qlam.cc",
    "type": 0,
@@ -25378,34 +24356,6 @@
    "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
    "tintColor": "",
    "size": "369311740"
-  },
-  {
-   "name": "YouTube_20.50.6",
-   "bundleIdentifier": "20251215.gfm.zgios.cn",
-   "type": 0,
-   "version": "20.50.6",
-   "versionDate": "2025-12-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube_20.50.6.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "134049920"
-  },
-  {
-   "name": "YouTube Music_8.49.2",
-   "bundleIdentifier": "20251215.gfm.zgios.cn",
-   "type": 0,
-   "version": "8.49.2",
-   "versionDate": "2025-12-15T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/YouTube%20Music_8.49.2.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240829/df542f4424035526181432305e1b7132.png",
-   "tintColor": "",
-   "size": "106849853"
   },
   {
    "name": "炭炭背单词_5.8.6",
@@ -25688,18 +24638,18 @@
    "size": "299638300"
   },
   {
-   "name": "番茄小说_6.9.9",
-   "bundleIdentifier": "20251208.gfm.zgios.cn",
+   "name": "番茄小说_6.9.9_解锁会员",
+   "bundleIdentifier": "20251211.pan.qlam.cc",
    "type": 0,
    "version": "6.9.9",
    "versionDate": "2025-12-11T00:00:00+08:00",
    "versionDescription": "",
    "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_6.9.9.ipa",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_6.9.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
    "isLanZouCloud": "0",
    "iconURL": "http://ipa.312752.cn/uploads/20240915/7b4b3e2603d27e8a5a49d46320d542ac.png",
    "tintColor": "",
-   "size": "236133955"
+   "size": "241322081"
   },
   {
    "name": "快手_13.11.10_优化增强_APP右下角-我-点开右上角三横-长按空白区域打开菜单开启功能",
@@ -25805,27 +24755,13 @@
    "type": 0,
    "version": "8.0.66",
    "versionDate": "2025-12-08T00:00:00+08:00",
-   "versionDescription": "计算器 通过基础和科学计算器轻松键入数学内容以快速求解。通过数学笔记计算器",
+   "versionDescription": "",
    "lock": "0",
    "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.66.ipa",
    "isLanZouCloud": "0",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/35/37/f435379c-2c09-a52a-1bbc-326d8cd54853/calculatorCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
    "tintColor": "",
    "size": "381893376"
-  },
-  {
-   "name": "番茄畅听_6.2.0",
-   "bundleIdentifier": "20251208.gfm.zgios.cn",
-   "type": 0,
-   "version": "6.2.0",
-   "versionDate": "2025-12-08T00:00:00+08:00",
-   "versionDescription": "",
-   "lock": "0",
-   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.2.0.ipa",
-   "isLanZouCloud": "0",
-   "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
-   "tintColor": "",
-   "size": "168574834"
   },
   {
    "name": "Shadowrocke_2.2.73com.liguangming.Shadowrocke",
@@ -25882,36 +24818,792 @@
    "iconURL": "http://ipa.312752.cn/uploads/20260617/2d573d908cd2350fecbc2fa0ef886225.png",
    "tintColor": "",
    "size": "179827404"
+  },
+  {
+   "name": "全民K歌_10.2.138_优化增强",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "10.2.138",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%85%A8%E6%B0%91K%E6%AD%8C_10.2.138_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "261007742"
+  },
+  {
+   "name": "百度地图_21.10.0_优化增强_设置界面单指长按呼出功能菜单",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "21.10.0",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE_21.10.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8D%95%E6%8C%87%E9%95%BF%E6%8C%89%E5%91%BC%E5%87%BA%E5%8A%9F%E8%83%BD%E8%8F%9C%E5%8D%95.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "203840597"
+  },
+  {
+   "name": "SOUL_5.99.0_解锁私聊限制防撤回",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "5.99.0",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/SOUL_5.99.0_%E8%A7%A3%E9%94%81%E7%A7%81%E8%81%8A%E9%99%90%E5%88%B6%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
+   "tintColor": "",
+   "size": "210709462"
+  },
+  {
+   "name": "小红书_9.12_去水印_设置界面右上角打开菜单功能",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "9.12",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.12_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
+   "tintColor": "",
+   "size": "195118045"
+  },
+  {
+   "name": "小红书_9.11.2_去水印_设置界面右上角打开菜单功能",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "9.11.2",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.11.2_%E5%8E%BB%E6%B0%B4%E5%8D%B0_%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2%E5%8F%B3%E4%B8%8A%E8%A7%92%E6%89%93%E5%BC%80%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
+   "tintColor": "",
+   "size": "195237900"
+  },
+  {
+   "name": "高德地图_16.7.0_优化增强_长按底栏1秒出菜单自行关闭",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "16.7.0",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE_16.7.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E9%95%BF%E6%8C%89%E5%BA%95%E6%A0%8F1%E7%A7%92%E5%87%BA%E8%8F%9C%E5%8D%95%E8%87%AA%E8%A1%8C%E5%85%B3%E9%97%AD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "181729784"
+  },
+  {
+   "name": "微博_15.12.0_去广告",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "15.12.0",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BE%AE%E5%8D%9A_15.12.0_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250610/b10406d9e7e5ceeeb4395e8e1f13658e.jpg",
+   "tintColor": "",
+   "size": "184523275"
+  },
+  {
+   "name": "番茄畅听_6.2.0_解锁会员",
+   "bundleIdentifier": "20251208.pan.qlam.cc",
+   "type": 0,
+   "version": "6.2.0",
+   "versionDate": "2025-12-08T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.2.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
+   "tintColor": "",
+   "size": "171861923"
+  },
+  {
+   "name": "美图秀秀_11.26.0_解锁会员",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "11.26.0",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80_11.26.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241211/c12ef2fae70a7ffd0306a8f668e05370.png",
+   "tintColor": "",
+   "size": "300953686"
+  },
+  {
+   "name": "美颜相机_12.9.10_解锁会员",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "12.9.10",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA_12.9.10_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "258026730"
+  },
+  {
+   "name": "小红书_9.11_去水印",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "9.11",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.11_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231109/6dc0c52fe4256ec1c80a6221a88477a2.png",
+   "tintColor": "",
+   "size": "195048604"
+  },
+  {
+   "name": "红果短剧_6.9.9_解锁会员",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "6.9.9",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "解锁全部内容，登录就是vip",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_6.9.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231110/df56e07f73f6998d3b25d16de1ad88f1.png",
+   "tintColor": "",
+   "size": "234661148"
+  },
+  {
+   "name": "WiFi万能钥匙_2.6.2_去广告",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "2.6.2",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/WiFi%E4%B8%87%E8%83%BD%E9%92%A5%E5%8C%99_2.6.2_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "60634311"
+  },
+  {
+   "name": "快手_13.10.40_优化增强",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "13.10.40",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BF%AB%E6%89%8B_13.10.40_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20240101/a347d1d662a6c7cd24c37c020b3ca095.png",
+   "tintColor": "",
+   "size": "230292715"
+  },
+  {
+   "name": "哔哩哔哩_8.73.0_去广告",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "8.73.0",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9_8.73.0_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "4194304"
+  },
+  {
+   "name": "闲鱼_7.23.90_去广告",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "7.23.90",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%97%B2%E9%B1%BC_7.23.90_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20260509/9861f6c6293f9d006d246589bd48f7f1.jpeg",
+   "tintColor": "",
+   "size": "136819362"
+  },
+  {
+   "name": "uz影视_1.6.67_点击设置-数据管理-点击+号-链接或分享码-输入6666,1111,2222任意一组数字即可添加视频源",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "1.6.67",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "去广告，可导入18+影视源，影视源可以关注公众号：爱机派 发送:uz 获取",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/uz%E5%BD%B1%E8%A7%86_1.6.67_%E7%82%B9%E5%87%BB%E8%AE%BE%E7%BD%AE-%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86-%E7%82%B9%E5%87%BB%2B%E5%8F%B7-%E9%93%BE%E6%8E%A5%E6%88%96%E5%88%86%E4%BA%AB%E7%A0%81-%E8%BE%93%E5%85%A56666%2C1111%2C2222%E4%BB%BB%E6%84%8F%E4%B8%80%E7%BB%84%E6%95%B0%E5%AD%97%E5%8D%B3%E5%8F%AF%E6%B7%BB%E5%8A%A0%E8%A7%86%E9%A2%91%E6%BA%90.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20240604/4b4bc8e24bb3d415c698e1916ef99e85.png",
+   "tintColor": "",
+   "size": "26723674"
+  },
+  {
+   "name": "两步路户外助手_8.0.7_解锁会员",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "8.0.7",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%B8%A4%E6%AD%A5%E8%B7%AF%E6%88%B7%E5%A4%96%E5%8A%A9%E6%89%8B_8.0.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "33816576"
+  },
+  {
+   "name": "万能钥匙_1.1.53_去广告",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "1.1.53",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%B8%87%E8%83%BD%E9%92%A5%E5%8C%99_1.1.53_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "60563611"
+  },
+  {
+   "name": "Shadowrocket_2.2.73",
+   "bundleIdentifier": "20251204.pan.qlam.cc",
+   "type": 0,
+   "version": "2.2.73",
+   "versionDate": "2025-12-04T00:00:00+08:00",
+   "versionDescription": "Shadowrocket——iOS 网络工具应用（需自行配置）。",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/Shadowrocket/Shadowrocket_2.2.73.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231215/f434918a98d28d431c50afc16cdb8083.png",
+   "tintColor": "",
+   "size": "44214659"
+  },
+  {
+   "name": "CPU-X_1.8.2_Pro",
+   "bundleIdentifier": "20251203.ios.lewsky.top",
+   "type": 0,
+   "version": "1.8.2",
+   "versionDate": "2025-12-03T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/CPU-X_1.8.2_Pro.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "9320294"
+  },
+  {
+   "name": "航旅纵横Pro_8.3.5_机票值机出行助手，查看飞行轨迹",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "8.3.5",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%88%AA%E6%97%85%E7%BA%B5%E6%A8%AAPro_8.3.5_%E6%9C%BA%E7%A5%A8%E5%80%BC%E6%9C%BA%E5%87%BA%E8%A1%8C%E5%8A%A9%E6%89%8B%EF%BC%8C%E6%9F%A5%E7%9C%8B%E9%A3%9E%E8%A1%8C%E8%BD%A8%E8%BF%B9.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "196797773"
+  },
+  {
+   "name": "两步路户外助手_8.0.6_解锁VIP",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "8.0.6",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%B8%A4%E6%AD%A5%E8%B7%AF%E6%88%B7%E5%A4%96%E5%8A%A9%E6%89%8B_8.0.6_%E8%A7%A3%E9%94%81VIP.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "74215241"
+  },
+  {
+   "name": "PikPak_1.31.10_去广告_下载磁力链接",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "1.31.10",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/PikPak_1.31.10_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E4%B8%8B%E8%BD%BD%E7%A3%81%E5%8A%9B%E9%93%BE%E6%8E%A5.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "78134258"
+  },
+  {
+   "name": "Spotify_9.1.0_Eevee_解锁会员功能",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "9.1.0",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Spotify_9.1.0_Eevee_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "98353706"
+  },
+  {
+   "name": "番茄畅听_6.1.8_解锁会员",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "6.1.8",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.1.8_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/0a7862c3768a70b42c67c9d894cf0808.png",
+   "tintColor": "",
+   "size": "171109479"
+  },
+  {
+   "name": "PicsArt_28.9.4_Pro",
+   "bundleIdentifier": "20251130.ios.lewsky.top",
+   "type": 0,
+   "version": "28.9.4",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "PicsArt——功能强大的图片编辑与创意设计应用。",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/PicsArt_28.9.4_Pro.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241010/cb1a5c141193b53a8a2d2b027b7c823f.png",
+   "tintColor": "",
+   "size": "105384728"
+  },
+  {
+   "name": "XPTV_3.33_网盘内找源地址文件自行添加",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "3.33",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/XPTV_3.33_%E7%BD%91%E7%9B%98%E5%86%85%E6%89%BE%E6%BA%90%E5%9C%B0%E5%9D%80%E6%96%87%E4%BB%B6%E8%87%AA%E8%A1%8C%E6%B7%BB%E5%8A%A0.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "101873421"
+  },
+  {
+   "name": "橘汁影视_1.1.8_打开软件点击食物库，再点击右上角的+号，在食物名称框内输入jz666666，然后点击添加，关闭后台重启即可",
+   "bundleIdentifier": "20251201.pan.qlam.cc",
+   "type": 0,
+   "version": "1.1.8",
+   "versionDate": "2025-12-01T00:00:00+08:00",
+   "versionDescription": "去广告，观影工具",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%A9%98%E6%B1%81%E5%BD%B1%E8%A7%86_1.1.8_%E6%89%93%E5%BC%80%E8%BD%AF%E4%BB%B6%E7%82%B9%E5%87%BB%E9%A3%9F%E7%89%A9%E5%BA%93%EF%BC%8C%E5%86%8D%E7%82%B9%E5%87%BB%E5%8F%B3%E4%B8%8A%E8%A7%92%E7%9A%84%2B%E5%8F%B7%EF%BC%8C%E5%9C%A8%E9%A3%9F%E7%89%A9%E5%90%8D%E7%A7%B0%E6%A1%86%E5%86%85%E8%BE%93%E5%85%A5jz666666%EF%BC%8C%E7%84%B6%E5%90%8E%E7%82%B9%E5%87%BB%E6%B7%BB%E5%8A%A0%EF%BC%8C%E5%85%B3%E9%97%AD%E5%90%8E%E5%8F%B0%E9%87%8D%E5%90%AF%E5%8D%B3%E5%8F%AF.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250327/475e15e2418b0ad7597b36020ba8874d.png",
+   "tintColor": "",
+   "size": "44188598"
+  },
+  {
+   "name": "河马剧场_2.16.1",
+   "bundleIdentifier": "20251129.gfm.zgios.cn",
+   "type": 0,
+   "version": "2.16.1",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "去广告，看短片软件",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%B2%B3%E9%A9%AC%E5%89%A7%E5%9C%BA_2.16.1.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241021/8790f96fb517775f49a6e4f93ce1a01b.png",
+   "tintColor": "",
+   "size": "97384271"
+  },
+  {
+   "name": "支付宝XD_10.8.6@com.alipay.iphoneclient",
+   "bundleIdentifier": "20251129.gfm.zgios.cn",
+   "type": 0,
+   "version": "10.8.6",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%94%AF%E4%BB%98%E5%AE%9DXD_10.8.6%40com.alipay.iphoneclient.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "181052029"
+  },
+  {
+   "name": "TikTok_42.7.0_BH",
+   "bundleIdentifier": "20251129.gfm.zgios.cn",
+   "type": 0,
+   "version": "42.7.0",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/TikTok_42.7.0_BH.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20240410/0df7847330c21d9bf3a2e67d16fc4657.png",
+   "tintColor": "",
+   "size": "369963422"
+  },
+  {
+   "name": "X_11.42_BH",
+   "bundleIdentifier": "20251129.gfm.zgios.cn",
+   "type": 0,
+   "version": "11.42",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "下载视频隐藏广告，BHT功能在设置里面，语音功能视频播放密码锁支持iOS15以上系统",
+   "lock": "0",
+   "downloadURL": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/X_11.42_BH.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://p12.312752.cn/uploads/20240111/f6ec18663b7bab5bd100a4145ae27ccf.png",
+   "tintColor": "",
+   "size": "159851899"
+  },
+  {
+   "name": "微博_15.11.3_去广告",
+   "bundleIdentifier": "20251129.pan.qlam.cc",
+   "type": 0,
+   "version": "15.11.3",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BE%AE%E5%8D%9A_15.11.3_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250610/b10406d9e7e5ceeeb4395e8e1f13658e.jpg",
+   "tintColor": "",
+   "size": "183402748"
+  },
+  {
+   "name": "抖音_36.8.0_抖音助手",
+   "bundleIdentifier": "20251129.pan.qlam.cc",
+   "type": 0,
+   "version": "36.8.0",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8A%96%E9%9F%B3_36.8.0_%E6%8A%96%E9%9F%B3%E5%8A%A9%E6%89%8B.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240828/e104ff62ed19a3c79c86e25611343a0b.png",
+   "tintColor": "",
+   "size": "638841489"
+  },
+  {
+   "name": "彩云天气_7.48.0_解锁会员",
+   "bundleIdentifier": "20251129.pan.qlam.cc",
+   "type": 0,
+   "version": "7.48.0",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94_7.48.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "106727178"
+  },
+  {
+   "name": "彩云天气Pro_7.48.0_解锁会员",
+   "bundleIdentifier": "20251129.pan.qlam.cc",
+   "type": 0,
+   "version": "7.48.0",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94Pro_7.48.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "64436545"
+  },
+  {
+   "name": "菜鸟_8.10.1125_去广告",
+   "bundleIdentifier": "20251129.pan.qlam.cc",
+   "type": 0,
+   "version": "8.10.1125",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E8%8F%9C%E9%B8%9F_8.10.1125_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "76144895"
+  },
+  {
+   "name": "哔哩哔哩_8.72.0_去广告",
+   "bundleIdentifier": "20251129.pan.qlam.cc",
+   "type": 0,
+   "version": "8.72.0",
+   "versionDate": "2025-11-29T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9_8.72.0_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "244411464"
+  },
+  {
+   "name": "WiFiList_1.0",
+   "bundleIdentifier": "20251128.ios.lewsky.top",
+   "type": 0,
+   "version": "1.0",
+   "versionDate": "2025-11-28T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/WiFiList/WiFiList_1.0.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "1358910"
+  },
+  {
+   "name": "AppStore++_1.0.3_去广子_应用降级 ",
+   "bundleIdentifier": "20251128.ios.lewsky.top",
+   "type": 0,
+   "version": "1.0.3",
+   "versionDate": "2025-11-28T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/AppStore%2B%2B/AppStore%2B%2B_1.0.3_%E5%8E%BB%E5%B9%BF%E5%AD%90_%E5%BA%94%E7%94%A8%E9%99%8D%E7%BA%A7%20.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "19230335"
+  },
+  {
+   "name": "Instagram_408.0.0_密友功能，保存视频，照片无水印，去广告等多功能",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "408.0.0",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Instagram_408.0.0_%E5%AF%86%E5%8F%8B%E5%8A%9F%E8%83%BD%EF%BC%8C%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%EF%BC%8C%E7%85%A7%E7%89%87%E6%97%A0%E6%B0%B4%E5%8D%B0%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%E7%AD%89%E5%A4%9A%E5%8A%9F%E8%83%BD.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250809/d5f385382eb58b2664eab87cb0b5ca02.png",
+   "tintColor": "",
+   "size": "269001011"
+  },
+  {
+   "name": "SOUL_5.98.0_解锁私聊限制防撤回",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "5.98.0",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "双指双击屏幕可以虚拟定位，解除私聊礼物限制，解锁广场私聊",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/SOUL_5.98.0_%E8%A7%A3%E9%94%81%E7%A7%81%E8%81%8A%E9%99%90%E5%88%B6%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231115/7f6a0e31160e10ffcf8c0df54c454fd7.png",
+   "tintColor": "",
+   "size": "203406744"
+  },
+  {
+   "name": "知乎_10.76.0_去广告_双指长按打开操作面板",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "10.76.0",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%9F%A5%E4%B9%8E_10.76.0_%E5%8E%BB%E5%B9%BF%E5%91%8A_%E5%8F%8C%E6%8C%87%E9%95%BF%E6%8C%89%E6%89%93%E5%BC%80%E6%93%8D%E4%BD%9C%E9%9D%A2%E6%9D%BF.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "174544180"
+  },
+  {
+   "name": "Facebook Glow 540.0.0_菜单-Glow设置：隐身查看消息、禁用输入状态、隐身访问、禁用自动播放下一个故事、点赞确认，长按保存视频和照片",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "540.0.0",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Facebook%20Glow%20540.0.0_%E8%8F%9C%E5%8D%95-Glow%E8%AE%BE%E7%BD%AE%EF%BC%9A%E9%9A%90%E8%BA%AB%E6%9F%A5%E7%9C%8B%E6%B6%88%E6%81%AF%E3%80%81%E7%A6%81%E7%94%A8%E8%BE%93%E5%85%A5%E7%8A%B6%E6%80%81%E3%80%81%E9%9A%90%E8%BA%AB%E8%AE%BF%E9%97%AE%E3%80%81%E7%A6%81%E7%94%A8%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%95%85%E4%BA%8B%E3%80%81%E7%82%B9%E8%B5%9E%E7%A1%AE%E8%AE%A4%EF%BC%8C%E9%95%BF%E6%8C%89%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E5%92%8C%E7%85%A7%E7%89%87.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20240719/db6aef410c37ccb539e7a1d5040ff12f.png",
+   "tintColor": "",
+   "size": "163681725"
+  },
+  {
+   "name": "GIF制作_3.1.9_解锁订阅",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "3.1.9",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/GIF%E5%88%B6%E4%BD%9C_3.1.9_%E8%A7%A3%E9%94%81%E8%AE%A2%E9%98%85.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20250319/9fc40c58b7b751c2f2effca6181ea965.png",
+   "tintColor": "",
+   "size": "133487723"
+  },
+  {
+   "name": "墨迹天气_9.0920.02_解锁会员",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "9.0920.02",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%A2%A8%E8%BF%B9%E5%A4%A9%E6%B0%94_9.0920.02_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://ipa.312752.cn/uploads/20241104/aae7558f162f3fd6a6ee4fa75ce5a37f.png",
+   "tintColor": "",
+   "size": "156641923"
+  },
+  {
+   "name": "DJ多多_4.2.9_解锁会员",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "4.2.9",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "登录就解锁至尊永久SVIP会员",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/DJ%E5%A4%9A%E5%A4%9A_4.2.9_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231231/a4bbe082e80fab8da5aab513727f39e5.png",
+   "tintColor": "",
+   "size": "38776432"
+  },
+  {
+   "name": "随手记专业版_13.2.34_AppStore付费应用",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "13.2.34",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%9A%8F%E6%89%8B%E8%AE%B0%E4%B8%93%E4%B8%9A%E7%89%88_13.2.34_AppStore%E4%BB%98%E8%B4%B9%E5%BA%94%E7%94%A8.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "112323536"
+  },
+  {
+   "name": "XPTV_3.32_网盘文件找源地址",
+   "bundleIdentifier": "20251127.pan.qlam.cc",
+   "type": 0,
+   "version": "3.32",
+   "versionDate": "2025-11-27T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/XPTV_3.32_%E7%BD%91%E7%9B%98%E6%96%87%E4%BB%B6%E6%89%BE%E6%BA%90%E5%9C%B0%E5%9D%80.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "101892929"
+  },
+  {
+   "name": "美颜相机_12.9.00",
+   "bundleIdentifier": "20251121.pan.iosi.vip",
+   "type": 0,
+   "version": "12.9.00",
+   "versionDate": "2025-11-24T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA_12.9.00.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "248299946"
+  },
+  {
+   "name": "VSCO_450.0.0_解锁订阅",
+   "bundleIdentifier": "20251124.pan.qlam.cc",
+   "type": 0,
+   "version": "450.0.0",
+   "versionDate": "2025-11-24T00:00:00+08:00",
+   "versionDescription": "",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/VSCO_450.0.0_%E8%A7%A3%E9%94%81%E8%AE%A2%E9%98%85.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "https://pics0.baidu.com/feed/30adcbef76094b3603bfdf536dcc7bd68d109d6b.png",
+   "tintColor": "",
+   "size": "198279162"
+  },
+  {
+   "name": "Shadowrocket-2.2.46巨魔专用",
+   "bundleIdentifier": "20251123.pan.qlam.cc",
+   "type": 0,
+   "version": "2.2.46",
+   "versionDate": "2025-11-23T00:00:00+08:00",
+   "versionDescription": "Shadowrocket——iOS 网络工具应用（需自行配置）。",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/Shadowrocket/Shadowrocket-2.2.46%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231215/f434918a98d28d431c50afc16cdb8083.png",
+   "tintColor": "",
+   "size": "16602059"
+  },
+  {
+   "name": "Shadowrocket_2.2.56",
+   "bundleIdentifier": "20251123.pan.qlam.cc",
+   "type": 0,
+   "version": "2.2.56",
+   "versionDate": "2025-11-23T00:00:00+08:00",
+   "versionDescription": "Shadowrocket——iOS 网络工具应用（需自行配置）。",
+   "lock": "0",
+   "downloadURL": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/Shadowrocket/Shadowrocket_2.2.56.ipa",
+   "isLanZouCloud": "0",
+   "iconURL": "http://p12.312752.cn/uploads/20231215/f434918a98d28d431c50afc16cdb8083.png",
+   "tintColor": "",
+   "size": "17694720"
   }
  ],
  "_meta": {
-  "generated_at": "2026-12-25 06:26:03",
-  "total_apps": 1848,
+  "generated_at": "2026-12-26 06:23:49",
+  "total_apps": 1826,
   "stats": {
-   "before": 8184,
+   "before": 7874,
    "after": 3000,
-   "duplicates_removed": 1572,
+   "duplicates_removed": 1515,
    "by_source": {
-    "zgios": 817,
-    "iosi": 1319,
-    "lewsky": 299,
-    "qlam": 4177
+    "zgios": 496,
+    "iosi": 1330,
+    "lewsky": 311,
+    "qlam": 4222
    },
-   "excluded_by_category": 2254
+   "excluded_by_category": 2251
   },
   "changes": {
-   "added": 19,
-   "removed": 19,
-   "updated": 4
+   "added": 264,
+   "removed": 264,
+   "updated": 47
   },
   "sources": {
-   "zgios": 817,
-   "iosi": 1319,
-   "lewsky": 299,
-   "qlam": 4177
+   "zgios": 496,
+   "iosi": 1330,
+   "lewsky": 311,
+   "qlam": 4222
   },
   "filter": {
-   "excluded_by_category": 2254,
+   "excluded_by_category": 2251,
    "categories": [
     "游戏",
     "美化",
