@@ -1,5 +1,26 @@
 {
   "apps": {
+    "name:b081b23dcea10cc60e2371edfb697d91@1.1.8": {
+      "name": "橘汁影视→去广告_1.1.8_20261226_210627.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%A9%98%E6%B1%81%E5%BD%B1%E8%A7%86%E2%86%92%E5%8E%BB%E5%B9%BF%E5%91%8A_1.1.8_20261226_210627.ipa",
+      "size": 70375676,
+      "modified": "2026-12-26T21:19:18.476+08:00",
+      "source_key": "iosi"
+    },
+    "name:bab3894416869d46188bf7472501aa2d@41.1.0": {
+      "name": "梦想城镇_41.1.0_修改金币点卷.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%A2%A6%E6%83%B3%E5%9F%8E%E9%95%87_41.1.0_%E4%BF%AE%E6%94%B9%E9%87%91%E5%B8%81%E7%82%B9%E5%8D%B7.ipa",
+      "size": 189009106,
+      "modified": "2026-12-26T08:25:17.175+08:00",
+      "source_key": "qlam"
+    },
+    "name:8bd35b3dd34bfbb6b7ff8901a5f6f983@1.47.4": {
+      "name": "呼啦少儿英语_1.47.4_解锁会员功能不显示.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%91%BC%E5%95%A6%E5%B0%91%E5%84%BF%E8%8B%B1%E8%AF%AD_1.47.4_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD%E4%B8%8D%E6%98%BE%E7%A4%BA.ipa",
+      "size": 33211975,
+      "modified": "2026-12-26T08:24:37.396+08:00",
+      "source_key": "qlam"
+    },
     "name:ae26bb04cc2d9a2f20563f5899291982@9.59": {
       "name": "小红书_9.59.ipa",
       "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.59.ipa",
@@ -9290,11 +9311,11 @@
       "source_key": "qlam"
     },
     "name:37e25a4abd021e03fc48d6c1d5fcc2d8@1.1": {
-      "name": "分屏_1.1.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/%E5%BA%94%E7%94%A8%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_1.1.ipa",
-      "size": 4985074,
-      "modified": "2025-03-08T03:49:45.994+08:00",
-      "source_key": "lewsky"
+      "name": "分屏_1.1无最小化.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E5%88%86%E5%B1%8F/%E5%88%86%E5%B1%8F_1.1%E6%97%A0%E6%9C%80%E5%B0%8F%E5%8C%96.ipa",
+      "size": 5006912,
+      "modified": "2026-03-14T03:09:27.602+08:00",
+      "source_key": "qlam"
     },
     "name:37e25a4abd021e03fc48d6c1d5fcc2d8@2.0": {
       "name": "分屏_2.0Free_2038年到期.ipa",
@@ -13886,27 +13907,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/LumaFusion_5.3.4_%E5%BC%80%E6%94%BE%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD.ipa",
       "size": 166132272,
       "modified": "2025-10-31T23:43:32.843+08:00",
-      "source_key": "qlam"
-    },
-    "name:a5b7d5b23becbd58fac7b211980eedf3@2.5.5": {
-      "name": "Wifi万能钥匙_2.5.5_去广告.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Wifi%E4%B8%87%E8%83%BD%E9%92%A5%E5%8C%99_2.5.5_%E5%8E%BB%E5%B9%BF%E5%91%8A.ipa",
-      "size": 84078025,
-      "modified": "2025-10-30T01:50:44.901+08:00",
-      "source_key": "qlam"
-    },
-    "name:3e23d2c199cad78fa4bcb11ed14a00f4@6.67": {
-      "name": "台球世界_6.67_超级延长线.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%8F%B0%E7%90%83%E4%B8%96%E7%95%8C_6.67_%E8%B6%85%E7%BA%A7%E5%BB%B6%E9%95%BF%E7%BA%BF.ipa",
-      "size": 299638297,
-      "modified": "2025-10-30T01:51:54.526+08:00",
-      "source_key": "qlam"
-    },
-    "name:e06c1c4a3e996010c043ff5b9de14ab0@7.4.0": {
-      "name": "醒图_7.4.0_国际版.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%86%92%E5%9B%BE_7.4.0_%E5%9B%BD%E9%99%85%E7%89%88.ipa",
-      "size": 193395619,
-      "modified": "2025-10-30T01:51:44.145+08:00",
       "source_key": "qlam"
     },
     "name:c093e080c7e8a5f2debf2c112250a770@28.6.2": {
