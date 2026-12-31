@@ -1,5 +1,131 @@
 {
   "apps": {
+    "name:ba81d1f1aaaca30cdf3d725a4348eae6@1.210.01": {
+      "name": "剑与远征_1.210.01_自定义战斗加速等_首次登陆小火煎选择代理模式.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%89%91%E4%B8%8E%E8%BF%9C%E5%BE%81_1.210.01_%E8%87%AA%E5%AE%9A%E4%B9%89%E6%88%98%E6%96%97%E5%8A%A0%E9%80%9F%E7%AD%89_%E9%A6%96%E6%AC%A1%E7%99%BB%E9%99%86%E5%B0%8F%E7%81%AB%E7%85%8E%E9%80%89%E6%8B%A9%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F.ipa",
+      "size": 333231620,
+      "modified": "2027-01-01T00:53:28.61+08:00",
+      "source_key": "qlam"
+    },
+    "name:a9a5b11e72ec6cdcae6593a63f792560@2.0.6": {
+      "name": "WCLab_2.0.6.ipa",
+      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/WCLab/WCLab_2.0.6.ipa",
+      "size": 1164982,
+      "modified": "2027-01-01T00:37:47.469+08:00",
+      "source_key": "lewsky"
+    },
+    "name:1e994904b1911d7985ebfb79e1927d34@0.4.12": {
+      "name": "Facet_0.4.12.ipa",
+      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Facet/Facet_0.4.12.ipa",
+      "size": 4251661,
+      "modified": "2027-01-01T00:37:39.319+08:00",
+      "source_key": "lewsky"
+    },
+    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.7": {
+      "name": "怪兽聚合_1.0.7_第一次进入软件选择网络后大退在重新进入即可.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.7_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
+      "size": 21035185,
+      "modified": "2027-01-01T00:28:23.137+08:00",
+      "source_key": "qlam"
+    },
+    "name:58a8f532770fbf6447df0136aa3896a5@1.7.459": {
+      "name": "仙山小农_1.7.459_解锁特权物品资源_采集加速.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E4%BB%99%E5%B1%B1%E5%B0%8F%E5%86%9C_1.7.459_%E8%A7%A3%E9%94%81%E7%89%B9%E6%9D%83%E7%89%A9%E5%93%81%E8%B5%84%E6%BA%90_%E9%87%87%E9%9B%86%E5%8A%A0%E9%80%9F.ipa",
+      "size": 966856453,
+      "modified": "2027-01-01T00:03:56.526+08:00",
+      "source_key": "qlam"
+    },
+    "name:1e994904b1911d7985ebfb79e1927d34@0.4.8": {
+      "name": "Facet_0.4.8.ipa",
+      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Facet/Facet_0.4.8.ipa",
+      "size": 4244344,
+      "modified": "2026-12-31T10:44:55.866+08:00",
+      "source_key": "lewsky"
+    },
+    "name:277a984f92b56b82a2bbfe2043b19abc@41.7.0": {
+      "name": "抖音_41.7.0.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3_41.7.0.ipa",
+      "size": 715530571,
+      "modified": "2026-12-31T08:39:26.342+08:00",
+      "source_key": "zgios"
+    },
+    "name:765ae843192a0f1b071f4446ee4c5fa3@6.47.0": {
+      "name": "SOUL_6.47.0.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/SOUL_6.47.0.ipa",
+      "size": 224531537,
+      "modified": "2026-12-31T08:39:00.77+08:00",
+      "source_key": "zgios"
+    },
+    "name:ae26bb04cc2d9a2f20563f5899291982@9.61.2": {
+      "name": "小红书_9.61.2.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.61.2.ipa",
+      "size": 214857633,
+      "modified": "2026-12-31T08:32:51.184+08:00",
+      "source_key": "zgios"
+    },
+    "name:9d4865ba1e5dd62ca54e143371ed3dcc@7.29.80": {
+      "name": "闲鱼_7.29.80.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E9%97%B2%E9%B1%BC_7.29.80.ipa",
+      "size": 174688534,
+      "modified": "2026-12-31T08:32:35.466+08:00",
+      "source_key": "zgios"
+    },
+    "name:c6c7ecf4ecbc8c56d79bbbfea0008f19@2.0.10": {
+      "name": "Cyanide-2.0.10-beta8.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Cyanide-2.0.10-beta8.ipa",
+      "size": 8261975,
+      "modified": "2026-12-31T08:32:33.678+08:00",
+      "source_key": "zgios"
+    },
+    "name:135b9713d62ea6f5d1d32be0f875bb22@41.7.0": {
+      "name": "抖音Pro_41.7.0.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%8A%96%E9%9F%B3Pro_41.7.0.ipa",
+      "size": 718045294,
+      "modified": "2026-12-31T08:32:32.93+08:00",
+      "source_key": "zgios"
+    },
+    "name:6b75f50cffe1c9c3e33e50dc4c4ffcaa@7.5.1": {
+      "name": "红果漫剧_7.5.1.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.5.1.ipa",
+      "size": 366365449,
+      "modified": "2026-12-31T08:22:15.064+08:00",
+      "source_key": "zgios"
+    },
+    "name:1e994904b1911d7985ebfb79e1927d34@0.4.7": {
+      "name": "Facet_0.4.7-181_仅支持27.0-27.2.1.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Facet_0.4.7-181_%E4%BB%85%E6%94%AF%E6%8C%8127.0-27.2.1.ipa",
+      "size": 4242849,
+      "modified": "2026-12-31T08:18:17.138+08:00",
+      "source_key": "zgios"
+    },
+    "name:0646457b49a39bbf3daf9c64312ccf20@7.32.0": {
+      "name": "扫描全能王_7.32.0.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.32.0.ipa",
+      "size": 210845179,
+      "modified": "2026-12-31T08:17:11.521+08:00",
+      "source_key": "zgios"
+    },
+    "name:ccd097a7b57abdd91d882ff55cda3209@12.12.68": {
+      "name": "支付宝_12.12.68.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E6%94%AF%E4%BB%98%E5%AE%9D_12.12.68.ipa",
+      "size": 187479979,
+      "modified": "2026-12-31T08:16:37.158+08:00",
+      "source_key": "zgios"
+    },
+    "name:0c6db41bc1e095dd3cbe4b2458c0c4bc@2.7.1": {
+      "name": "DJ串烧集_2.7.1.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/DJ%E4%B8%B2%E7%83%A7%E9%9B%86_2.7.1.ipa",
+      "size": 76818581,
+      "modified": "2026-12-31T08:16:37.063+08:00",
+      "source_key": "zgios"
+    },
+    "name:f6287282eb337ec2d92923667910baf3@2.0.23": {
+      "name": "Walli_2.0.23.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/Walli_2.0.23.ipa",
+      "size": 101658225,
+      "modified": "2026-12-31T08:16:22.782+08:00",
+      "source_key": "zgios"
+    },
     "name:1e994904b1911d7985ebfb79e1927d34@0.4.6": {
       "name": "Facet_0.4.6.ipa",
       "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/Facet/Facet_0.4.6.ipa",
@@ -139,13 +265,6 @@
       "size": 510948971,
       "modified": "2026-12-27T20:20:01.02+08:00",
       "source_key": "iosi"
-    },
-    "name:6b75f50cffe1c9c3e33e50dc4c4ffcaa@7.5.1": {
-      "name": "红果漫剧_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.5.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%8F%90%E7%A4%BA%E4%B8%8D%E5%AE%89%E5%85%A8%E6%98%AF%E8%AE%BE%E5%A4%87%E5%8E%9F%E5%9B%A0%EF%BC%8C%E5%8F%AF%E4%BD%BF%E7%94%A8%E6%AD%A3%E5%B8%B8%E4%B8%80%E6%AE%B5%E6%97%B6%E9%97%B4%E5%86%8D%E7%94%A8.ipa",
-      "size": 371618613,
-      "modified": "2026-12-27T14:27:03.786+08:00",
-      "source_key": "qlam"
     },
     "name:bd6de23a83259e2798a2415b927bcee6@7.5.1": {
       "name": "番茄小说_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa",
@@ -363,13 +482,6 @@
       "size": 4250537,
       "modified": "2026-12-21T00:24:03.286+08:00",
       "source_key": "lewsky"
-    },
-    "name:35fcecbf4c0dcd4466b30875b72a1ac7@1.0.6": {
-      "name": "怪兽1.0.6_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD1.0.6_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 25048895,
-      "modified": "2026-12-20T23:06:11.471+08:00",
-      "source_key": "qlam"
     },
     "name:6211a5112c35bdc646328c4ce88a30fd@48.2.0": {
       "name": "TikTok_48.2.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
@@ -959,13 +1071,6 @@
       "modified": "2026-12-05T08:34:41.934+08:00",
       "source_key": "qlam"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.5": {
-      "name": "怪兽聚合_1.0.5_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.5_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 24875752,
-      "modified": "2026-12-05T01:20:09.862+08:00",
-      "source_key": "qlam"
-    },
     "name:74ab1464d2e9a03d207f644cb2b8ba82@2.0": {
       "name": "TrollSpeed_2.0-13_增强版.ipa",
       "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/TrollSpeed/TrollSpeed_2.0-13_%E5%A2%9E%E5%BC%BA%E7%89%88.ipa",
@@ -1225,13 +1330,6 @@
       "modified": "2026-11-25T10:08:40.684+08:00",
       "source_key": "qlam"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.4": {
-      "name": "怪兽聚合_1.0.4_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.4_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 24878786,
-      "modified": "2026-11-24T22:53:19.452+08:00",
-      "source_key": "qlam"
-    },
     "name:95eb495291833aa89a90d8e9666f47f1@1.2.5": {
       "name": "twoyi两仪_1.2.5（939）.ipa",
       "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/IPA%E5%BA%94%E7%94%A8/twoyi%E4%B8%A4%E4%BB%AA/twoyi%E4%B8%A4%E4%BB%AA_1.2.5%EF%BC%88939%EF%BC%89.ipa",
@@ -1308,13 +1406,6 @@
       "size": 49810722,
       "modified": "2026-11-22T00:13:33.213+08:00",
       "source_key": "lewsky"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.3": {
-      "name": "怪兽聚合_1.0.3_全新UI_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.3_%E5%85%A8%E6%96%B0UI_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 24875404,
-      "modified": "2026-11-21T18:42:52.489+08:00",
-      "source_key": "qlam"
     },
     "name:ba9bf05693b9fa202d922dd43a08f281@21.46.3": {
       "name": "YouTube_21.46.3.ipa",
@@ -2611,13 +2702,6 @@
       "modified": "2026-10-29T12:52:04.719+08:00",
       "source_key": "qlam"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.1": {
-      "name": "怪兽聚合_1.0.1_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.1_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 31176376,
-      "modified": "2026-10-29T12:52:02.486+08:00",
-      "source_key": "qlam"
-    },
     "name:277a984f92b56b82a2bbfe2043b19abc@40.9.0": {
       "name": "抖音_40.9.0.ipa",
       "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%8A%96%E9%9F%B3_40.9.0.ipa",
@@ -2861,13 +2945,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94_7.63.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
       "size": 119216024,
       "modified": "2026-10-20T14:17:08.607+08:00",
-      "source_key": "qlam"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.0": {
-      "name": "怪兽聚合_1.0.0_全新UI_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.0_%E5%85%A8%E6%96%B0UI_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 24488352,
-      "modified": "2026-10-20T14:17:08.583+08:00",
       "source_key": "qlam"
     },
     "name:eb89784d7a0e05aa70e187874349d876@7.63.2": {
@@ -3204,13 +3281,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E5%8A%A8%E5%90%AC%E6%92%AD%E6%94%BE%E5%99%A8_1.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
       "size": 35094398,
       "modified": "2026-10-05T16:28:38.581+08:00",
-      "source_key": "qlam"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.1.4": {
-      "name": "怪兽聚合_1.1.4_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.1.4_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 18168255,
-      "modified": "2026-10-05T16:28:37.667+08:00",
       "source_key": "qlam"
     },
     "name:69b02b1ada3e74917b927dc34b13fcc6@5.102.0": {
@@ -3673,13 +3743,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.11_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
       "size": 45527717,
       "modified": "2026-09-10T01:37:06.539+08:00",
-      "source_key": "qlam"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.1.3": {
-      "name": "怪兽聚合（看片的）_1.1.3_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E7%9C%8B%E7%89%87%E7%9A%84%EF%BC%89_1.1.3_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 18170268,
-      "modified": "2026-09-08T16:37:49.547+08:00",
       "source_key": "qlam"
     },
     "name:2b3afb10c03bddd6e27fc753760a19b0@1.4.9": {
@@ -4242,13 +4305,6 @@
       "modified": "2026-08-15T01:58:46.482+08:00",
       "source_key": "qlam"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.1.2": {
-      "name": "怪兽聚合（看片的）_1.1.2_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E7%9C%8B%E7%89%87%E7%9A%84%EF%BC%89_1.1.2_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 18176121,
-      "modified": "2026-08-15T01:58:46.023+08:00",
-      "source_key": "qlam"
-    },
     "name:441569242e47497e31779060f8781e99@1.1.1": {
       "name": "星光·阿西西_1.1.1_App Store付费软件.ipa",
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%98%9F%E5%85%89%C2%B7%E9%98%BF%E8%A5%BF%E8%A5%BF_1.1.1_App%20Store%E4%BB%98%E8%B4%B9%E8%BD%AF%E4%BB%B6.ipa",
@@ -4723,13 +4779,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%8B%A6%E6%88%AA%E7%8C%AB_1.6.6_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
       "size": 36053984,
       "modified": "2026-08-01T14:55:03.403+08:00",
-      "source_key": "qlam"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.1.1": {
-      "name": "怪兽聚合（看片的）_1.1.1_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E7%9C%8B%E7%89%87%E7%9A%84%EF%BC%89_1.1.1_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 18180512,
-      "modified": "2026-08-01T14:55:02.989+08:00",
       "source_key": "qlam"
     },
     "name:fb050d6c9bcc97ed6836bb9ab9b3da7f@16.7.4": {
@@ -5502,13 +5551,6 @@
       "modified": "2026-07-11T13:42:25.475+08:00",
       "source_key": "qlam"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.1.0": {
-      "name": "怪兽聚合（看片的）_1.1.0_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E7%9C%8B%E7%89%87%E7%9A%84%EF%BC%89_1.1.0_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 20563410,
-      "modified": "2026-07-10T13:46:15.667+08:00",
-      "source_key": "qlam"
-    },
     "name:9aeab829e27266990f352631530f9f8d@9.1.60": {
       "name": "Spotify_9.1.60_解锁会员功能_不要切换音质，不要每次打开软件用不同的节点，官方会自动校正，如果播放不了就去官网切换成和节点一样的地区.ipa",
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Spotify_9.1.60_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98%E5%8A%9F%E8%83%BD_%E4%B8%8D%E8%A6%81%E5%88%87%E6%8D%A2%E9%9F%B3%E8%B4%A8%EF%BC%8C%E4%B8%8D%E8%A6%81%E6%AF%8F%E6%AC%A1%E6%89%93%E5%BC%80%E8%BD%AF%E4%BB%B6%E7%94%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E8%8A%82%E7%82%B9%EF%BC%8C%E5%AE%98%E6%96%B9%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%A0%A1%E6%AD%A3%EF%BC%8C%E5%A6%82%E6%9E%9C%E6%92%AD%E6%94%BE%E4%B8%8D%E4%BA%86%E5%B0%B1%E5%8E%BB%E5%AE%98%E7%BD%91%E5%88%87%E6%8D%A2%E6%88%90%E5%92%8C%E8%8A%82%E7%82%B9%E4%B8%80%E6%A0%B7%E7%9A%84%E5%9C%B0%E5%8C%BA.ipa",
@@ -5710,13 +5752,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90_19.9.1_%E7%A7%92%E8%BF%87%E5%B9%BF%E5%91%8A_%E5%B9%BF%E5%91%8A%E7%A7%92%E8%BF%87%E9%A2%86%E5%8F%96%E4%BC%9A%E5%91%98.ipa",
       "size": 207947181,
       "modified": "2026-07-04T15:03:31.95+08:00",
-      "source_key": "qlam"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.9": {
-      "name": "怪兽聚合（看片的）_1.0.9_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E7%9C%8B%E7%89%87%E7%9A%84%EF%BC%89_1.0.9_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 19890781,
-      "modified": "2026-07-04T15:03:05.919+08:00",
       "source_key": "qlam"
     },
     "name:099b3b060154898840f0ebdfb46ec78f@9.3.10": {
@@ -6419,13 +6454,6 @@
       "modified": "2026-06-20T10:31:41.643+08:00",
       "source_key": "lewsky"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.8": {
-      "name": "怪兽聚合（看片的）_1.0.8_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E7%9C%8B%E7%89%87%E7%9A%84%EF%BC%89_1.0.8_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 19938496,
-      "modified": "2026-06-19T23:52:30.65+08:00",
-      "source_key": "qlam"
-    },
     "name:5090c6a6e69d43f6be83595e34147d01@1.6.75": {
       "name": "uz影视_1.6.75_点击设置-数据管理-点击+号-链接或分享码-输入6666,1111,2222任意一组数字即可添加视频源.ipa",
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/uz%E5%BD%B1%E8%A7%86_1.6.75_%E7%82%B9%E5%87%BB%E8%AE%BE%E7%BD%AE-%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86-%E7%82%B9%E5%87%BB%2B%E5%8F%B7-%E9%93%BE%E6%8E%A5%E6%88%96%E5%88%86%E4%BA%AB%E7%A0%81-%E8%BE%93%E5%85%A56666%2C1111%2C2222%E4%BB%BB%E6%84%8F%E4%B8%80%E7%BB%84%E6%95%B0%E5%AD%97%E5%8D%B3%E5%8F%AF%E6%B7%BB%E5%8A%A0%E8%A7%86%E9%A2%91%E6%BA%90.ipa",
@@ -6986,13 +7014,6 @@
       "modified": "2026-05-31T20:00:40.502+08:00",
       "source_key": "qlam"
     },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.7": {
-      "name": "怪兽聚合（懂得都懂）_1.0.7_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88%EF%BC%88%E6%87%82%E5%BE%97%E9%83%BD%E6%87%82%EF%BC%89_1.0.7_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 19942965,
-      "modified": "2026-05-31T20:00:37.383+08:00",
-      "source_key": "qlam"
-    },
     "name:765ae843192a0f1b071f4446ee4c5fa3@6.20.0": {
       "name": "SOUL_6.20.0_解锁私聊限制防撤回.ipa",
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/SOUL_6.20.0_%E8%A7%A3%E9%94%81%E7%A7%81%E8%81%8A%E9%99%90%E5%88%B6%E9%98%B2%E6%92%A4%E5%9B%9E.ipa",
@@ -7474,13 +7495,6 @@
       "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE_16.17.0_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA_%E5%8A%9F%E8%83%BD%E9%BB%98%E8%AE%A4%E5%BC%80%E5%90%AF%EF%BC%8C%E5%A6%82%E6%9E%9C%E4%B8%8D%E9%9C%80%E8%A6%81%E6%9F%90%E5%8A%9F%E8%83%BD%EF%BC%8C%E5%8F%AF%E4%BB%A5%E9%95%BF%E6%8C%89%E5%BA%95%E6%A0%8F1%E7%A7%92%E5%87%BA%E8%8F%9C%E5%8D%95%E8%87%AA%E8%A1%8C%E5%85%B3%E9%97%AD.ipa",
       "size": 165848586,
       "modified": "2026-05-15T02:23:29.209+08:00",
-      "source_key": "qlam"
-    },
-    "name:bc0fde478fdccf551ef5526f4bee9c06@1.0.6": {
-      "name": "怪兽聚合_1.0.6_第一次进入软件选择网络后大退在重新进入即可.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.6_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
-      "size": 19924590,
-      "modified": "2026-05-15T02:23:28.942+08:00",
       "source_key": "qlam"
     },
     "name:e39fd105d575d2da4f13452e18bb4a95@3.4.0": {
@@ -11851,11 +11865,74 @@
       "modified": "2025-02-12T13:05:35.278+08:00",
       "source_key": "zgios"
     },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.52": {
+      "name": "微信_8.0.52.ipa",
+      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.52.ipa",
+      "size": 341310353,
+      "modified": "2024-10-11T12:19:17.547+08:00",
+      "source_key": "zgios"
+    },
     "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.50": {
       "name": "微信_8.0.50_dump.ipa",
       "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.50_dump.ipa",
       "size": 282471633,
       "modified": "2024-08-08T01:26:09.242+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.49": {
+      "name": "微信(凡尔赛)_8.0.49.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%28%E5%87%A1%E5%B0%94%E8%B5%9B%29_8.0.49.ipa",
+      "size": 340420213,
+      "modified": "2024-11-09T22:04:18.347+08:00",
+      "source_key": "iosi"
+    },
+    "name:d2a7433e1982102a76bd788fc6fd54e7@8.0.49": {
+      "name": "微信_金尊_8.0.49.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.49/%E5%BE%AE%E4%BF%A1_%E9%87%91%E5%B0%8A_8.0.49.ipa",
+      "size": 266541800,
+      "modified": "2026-01-08T01:16:37.062+08:00",
+      "source_key": "qlam"
+    },
+    "bid:com.tencent.xin.1.ipa@8.0.48": {
+      "name": "小绿多开1_8.0.48@com.tencent.xin.1.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.48/%E5%B0%8F%E7%BB%BF%E5%A4%9A%E5%BC%801_8.0.48%40com.tencent.xin.1.ipa",
+      "size": 341935561,
+      "modified": "2026-01-08T01:16:15.856+08:00",
+      "source_key": "qlam"
+    },
+    "name:7f7b8baac9d38d0709179a85fcdc47b1@8.0.48": {
+      "name": "WeChat.com.tencent.xin.(8.0.48).ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.48/WeChat.com.tencent.xin.%288.0.48%29.ipa",
+      "size": 684204127,
+      "modified": "2026-01-08T01:16:15.714+08:00",
+      "source_key": "qlam"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.48": {
+      "name": "微信_8.0.48_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.48_dump.ipa",
+      "size": 282553619,
+      "modified": "2024-03-16T12:39:38+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.47": {
+      "name": "微信（计算器）_8.0.47.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%EF%BC%88%E8%AE%A1%E7%AE%97%E5%99%A8%EF%BC%89_8.0.47.ipa",
+      "size": 342198350,
+      "modified": "2024-12-01T18:45:45.006+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.46": {
+      "name": "微信_8.0.46_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.46_dump.ipa",
+      "size": 287145437,
+      "modified": "2024-02-22T22:12:40+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.45": {
+      "name": "微信_8.0.45_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.45_dump.ipa",
+      "size": 288450639,
+      "modified": "2024-02-22T21:50:48+08:00",
       "source_key": "iosi"
     },
     "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.44": {
@@ -11865,12 +11942,138 @@
       "modified": "2024-02-22T21:49:44+08:00",
       "source_key": "iosi"
     },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.43": {
+      "name": "微信_8.0.43_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.43_dump.ipa",
+      "size": 281021284,
+      "modified": "2024-02-22T21:47:57+08:00",
+      "source_key": "iosi"
+    },
+    "name:855a3b1b5f04a16bb093201a1e8c4910@8.0.43": {
+      "name": "WeChat_8.0.43.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.43/WeChat_8.0.43.ipa",
+      "size": 369474561,
+      "modified": "2026-01-08T01:14:31.656+08:00",
+      "source_key": "qlam"
+    },
+    "name:d6a120576cabc9f3bf5dafa65ef2d619@8.0.43": {
+      "name": "WeChatPro_8.0.43.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.43/WeChatPro_8.0.43.ipa",
+      "size": 369474540,
+      "modified": "2026-01-08T01:14:31.524+08:00",
+      "source_key": "qlam"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.42": {
+      "name": "微信_8.0.42_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.42_dump.ipa",
+      "size": 315224682,
+      "modified": "2024-02-22T21:47:51+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.41": {
+      "name": "微信_8.0.41_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.41_dump.ipa",
+      "size": 285569620,
+      "modified": "2024-02-22T21:47:44+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.40": {
+      "name": "微信_8.0.40_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.40_dump.ipa",
+      "size": 297324587,
+      "modified": "2024-02-22T21:47:39+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.39": {
+      "name": "微信_8.0.39_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.39_dump.ipa",
+      "size": 301372739,
+      "modified": "2024-02-22T21:47:32+08:00",
+      "source_key": "iosi"
+    },
+    "name:855a3b1b5f04a16bb093201a1e8c4910@8.0.39": {
+      "name": "WeChat_8.0.39TF.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.39/WeChat_8.0.39TF.ipa",
+      "size": 295299442,
+      "modified": "2026-01-08T01:13:20.872+08:00",
+      "source_key": "qlam"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.38": {
+      "name": "微信_8.0.38_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.38_dump.ipa",
+      "size": 292168317,
+      "modified": "2024-02-22T21:47:26+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.37": {
+      "name": "微信(计算器)_8.0.37.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%28%E8%AE%A1%E7%AE%97%E5%99%A8%29_8.0.37.ipa",
+      "size": 302682858,
+      "modified": "2024-01-09T00:34:50+08:00",
+      "source_key": "iosi"
+    },
+    "name:10093792291254441a6f6a301382324d@8.0.36": {
+      "name": "微信pure推送_8.0.36.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.36/%E5%BE%AE%E4%BF%A1pure%E6%8E%A8%E9%80%81_8.0.36.ipa",
+      "size": 245630703,
+      "modified": "2026-01-08T01:12:36.51+08:00",
+      "source_key": "qlam"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.36": {
+      "name": "微信_8.0.36_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.36_dump.ipa",
+      "size": 276558039,
+      "modified": "2024-02-22T21:47:13+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.34": {
+      "name": "微信_8.0.34_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.34_dump.ipa",
+      "size": 267445121,
+      "modified": "2024-02-22T21:47:07+08:00",
+      "source_key": "iosi"
+    },
     "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.33": {
       "name": "微信_8.0.33_dump.ipa",
       "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.33_dump.ipa",
       "size": 258341954,
       "modified": "2024-02-22T21:47:01+08:00",
       "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.32": {
+      "name": "微信_8.0.32_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.32_dump.ipa",
+      "size": 255262484,
+      "modified": "2024-02-22T21:46:55+08:00",
+      "source_key": "iosi"
+    },
+    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.31": {
+      "name": "微信_8.0.31_dump.ipa",
+      "download_url": "https://pan.iosi.vip/d/%E7%A0%B8%E5%A3%B3/%E5%BE%AE%E4%BF%A1_8.0.31_dump.ipa",
+      "size": 247249130,
+      "modified": "2024-02-22T21:46:49+08:00",
+      "source_key": "iosi"
+    },
+    "name:6feb7f8df426f9d5a6eddabb4254acb9@8.0.30": {
+      "name": "微商微信_胡巴_v8.0.30.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.30/%E5%BE%AE%E5%95%86%E5%BE%AE%E4%BF%A1_%E8%83%A1%E5%B7%B4_v8.0.30.ipa",
+      "size": 255908760,
+      "modified": "2026-01-08T01:06:07.183+08:00",
+      "source_key": "qlam"
+    },
+    "bid:com.tencent.xin1.ipa@8.0.30": {
+      "name": "微信_8.0.30@com.tencent.xin1.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.30/%E5%BE%AE%E4%BF%A1_8.0.30%40com.tencent.xin1.ipa",
+      "size": 264846893,
+      "modified": "2026-01-08T01:06:07.181+08:00",
+      "source_key": "qlam"
+    },
+    "name:d16f94b7359a7dfb5324eff246c01bb6@8.0.27": {
+      "name": "微商微信_红钱袋_v8.0.27.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open/8.0.27/%E5%BE%AE%E5%95%86%E5%BE%AE%E4%BF%A1_%E7%BA%A2%E9%92%B1%E8%A2%8B_v8.0.27.ipa",
+      "size": 301057177,
+      "modified": "2026-01-08T01:05:28.862+08:00",
+      "source_key": "qlam"
     },
     "name:78ab5121007c472fb95e69bb0fb9b239@9.02.85": {
       "name": "腾讯视频_9.02.85_去广告.ipa",
@@ -13112,32 +13315,32 @@
       "source_key": "qlam"
     },
     "name:372d8532f17543e05ca2e8608f0c7f7a@1.5": {
-      "name": "iOSCleanPro_1.5.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/iOSCleanPro/iOSCleanPro_1.5.ipa",
+      "name": "iOSCleanPro_1.5_巨魔清理.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E7%B3%BB%E7%BB%9F%E6%B8%85%E7%90%86/iOSCleanPro_1.5_%E5%B7%A8%E9%AD%94%E6%B8%85%E7%90%86.ipa",
       "size": 2621490,
-      "modified": "2025-11-08T12:07:06.554+08:00",
-      "source_key": "lewsky"
+      "modified": "2025-11-23T22:32:39.199+08:00",
+      "source_key": "qlam"
     },
     "name:372d8532f17543e05ca2e8608f0c7f7a@1.4": {
-      "name": "iOSCleanPro_1.4.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/iOSCleanPro/iOSCleanPro_1.4.ipa",
+      "name": "iOSCleanPro_1.4_巨魔清理.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E7%B3%BB%E7%BB%9F%E6%B8%85%E7%90%86/iOSCleanPro_1.4_%E5%B7%A8%E9%AD%94%E6%B8%85%E7%90%86.ipa",
       "size": 2621391,
-      "modified": "2025-11-06T13:29:31.831+08:00",
-      "source_key": "lewsky"
+      "modified": "2025-11-23T22:32:22.735+08:00",
+      "source_key": "qlam"
     },
     "name:372d8532f17543e05ca2e8608f0c7f7a@1.3": {
-      "name": "iOSCleanPro_1.3.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/iOSCleanPro/iOSCleanPro_1.3.ipa",
+      "name": "iOSCleanPro_1.3_巨魔清理_地图问题完全解决.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E7%B3%BB%E7%BB%9F%E6%B8%85%E7%90%86/iOSCleanPro_1.3_%E5%B7%A8%E9%AD%94%E6%B8%85%E7%90%86_%E5%9C%B0%E5%9B%BE%E9%97%AE%E9%A2%98%E5%AE%8C%E5%85%A8%E8%A7%A3%E5%86%B3.ipa",
       "size": 2618091,
-      "modified": "2025-11-06T10:56:27.849+08:00",
-      "source_key": "lewsky"
+      "modified": "2025-11-23T22:32:10.548+08:00",
+      "source_key": "qlam"
     },
     "name:372d8532f17543e05ca2e8608f0c7f7a@1.2": {
-      "name": "iOSCleanPro_1.2.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/iOSCleanPro/iOSCleanPro_1.2.ipa",
+      "name": "iOSCleanPro_1.2_巨魔清理_重构版本.ipa",
+      "download_url": "https://pan.qlam.cc/d/%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore/%E7%B3%BB%E7%BB%9F%E6%B8%85%E7%90%86/iOSCleanPro_1.2_%E5%B7%A8%E9%AD%94%E6%B8%85%E7%90%86_%E9%87%8D%E6%9E%84%E7%89%88%E6%9C%AC.ipa",
       "size": 2575611,
-      "modified": "2025-11-03T15:23:31.416+08:00",
-      "source_key": "lewsky"
+      "modified": "2025-11-23T22:32:01.375+08:00",
+      "source_key": "qlam"
     },
     "name:c7a9e8f54f3724d0092b9e70ec18c03a@1.0": {
       "name": "iOSCleanPro_清理缓存_巨魔工具.ipa",
@@ -14021,13 +14224,6 @@
       "modified": "2025-11-02T13:01:29.17+08:00",
       "source_key": "qlam"
     },
-    "name:8d6f0364165ad5986967b54be31b96ed@2.21.0": {
-      "name": "Wink_2.21.0_解锁会员.ipa",
-      "download_url": "https://pan.qlam.cc/d/%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps/Wink_2.21.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-      "size": 111263658,
-      "modified": "2025-11-02T13:01:29.044+08:00",
-      "source_key": "qlam"
-    },
     "name:a65210a34b54e345b7c1ffa90501be42@1.5.0": {
       "name": "薯条视频_1.5.0.ipa",
       "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E8%96%AF%E6%9D%A1%E8%A7%86%E9%A2%91_1.5.0.ipa",
@@ -14133,13 +14329,6 @@
       "modified": "2025-11-01T21:01:30.121+08:00",
       "source_key": "iosi"
     },
-    "name:372d8532f17543e05ca2e8608f0c7f7a@1.0": {
-      "name": "iOSCleanPro_1.0.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/iOSCleanPro/iOSCleanPro_1.0.ipa",
-      "size": 4561946,
-      "modified": "2025-11-01T11:15:42.847+08:00",
-      "source_key": "lewsky"
-    },
     "name:c093e080c7e8a5f2debf2c112250a770@28.6.2": {
       "name": "美易_PicsArt_28.6.2.ipa",
       "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E7%BE%8E%E6%98%93_PicsArt_28.6.2.ipa",
@@ -14202,20 +14391,6 @@
       "size": 17843329,
       "modified": "2025-10-28T20:33:18.513+08:00",
       "source_key": "iosi"
-    },
-    "name:e507bc79f4c418a42fb4ff06deb11639@1.1.0": {
-      "name": "ProcFlowGG_1.1.0.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/ProcFlowGG/ProcFlowGG_1.1.0.ipa",
-      "size": 766517,
-      "modified": "2025-10-21T00:04:47.217+08:00",
-      "source_key": "lewsky"
-    },
-    "name:e507bc79f4c418a42fb4ff06deb11639@1.0": {
-      "name": "ProcFlowGG_1.0.ipa",
-      "download_url": "https://ios.lewsky.top/d/iOS%E8%B5%84%E6%BA%90/%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8/ProcFlowGG/ProcFlowGG_1.0.ipa",
-      "size": 698011,
-      "modified": "2025-10-17T21:02:48.371+08:00",
-      "source_key": "lewsky"
     },
     "name:6e4d905dd74b8324c7a42880fa6371c0@8.0.61": {
       "name": "微信-蜘蛛密友_8.0.61.ipa",
@@ -18725,13 +18900,6 @@
       "modified": "2024-12-05T11:54:13.181+08:00",
       "source_key": "zgios"
     },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.47": {
-      "name": "微信（计算器）_8.0.47.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%EF%BC%88%E8%AE%A1%E7%AE%97%E5%99%A8%EF%BC%89_8.0.47.ipa",
-      "size": 342198350,
-      "modified": "2024-12-01T18:45:45.006+08:00",
-      "source_key": "iosi"
-    },
     "name:5090c6a6e69d43f6be83595e34147d01@1.6.41": {
       "name": "uz影视_1.6.41.ipa",
       "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/uz%E5%BD%B1%E8%A7%86_1.6.41.ipa",
@@ -18801,13 +18969,6 @@
       "size": 337262913,
       "modified": "2024-11-17T12:25:14.38+08:00",
       "source_key": "zgios"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.49": {
-      "name": "微信(凡尔赛)_8.0.49.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%BE%AE%E4%BF%A1%28%E5%87%A1%E5%B0%94%E8%B5%9B%29_8.0.49.ipa",
-      "size": 340420213,
-      "modified": "2024-11-09T22:04:18.347+08:00",
-      "source_key": "iosi"
     },
     "name:ae26bb04cc2d9a2f20563f5899291982@8.61": {
       "name": "小红书_8.61_图层1.1.2.ipa",
@@ -19221,13 +19382,6 @@
       "size": 46324318,
       "modified": "2024-10-11T15:08:51+08:00",
       "source_key": "lewsky"
-    },
-    "name:cfbf6f4c8292010ff4193c507b2d9f80@8.0.52": {
-      "name": "微信_8.0.52.ipa",
-      "download_url": "https://gfm.zgios.cn/d/ipa%E5%88%86%E4%BA%AB/%E5%BE%AE%E4%BF%A1ipa/%E5%BE%AE%E4%BF%A1_8.0.52.ipa",
-      "size": 341310353,
-      "modified": "2024-10-11T12:19:17.547+08:00",
-      "source_key": "zgios"
     },
     "name:ffe8560492ef96f860b965341d0c9698@351.0.1": {
       "name": "Instagram_351.0.1_Rocket.ipa",
@@ -20844,160 +20998,6 @@
       "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9_5.9.3.ipa",
       "size": 153968676,
       "modified": "2024-06-02T01:03:31+08:00",
-      "source_key": "iosi"
-    },
-    "name:a41fe3e3899215dfcaf6f91749b42b0f@1.0.6": {
-      "name": "Dragon BUURRP!_1.0.6.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/Dragon%20BUURRP%21_1.0.6.ipa",
-      "size": 185092463,
-      "modified": "2024-06-02T01:02:36+08:00",
-      "source_key": "iosi"
-    },
-    "name:cdfb3a6bc3dd5f40831fc19cbb030a76@1.0": {
-      "name": "王牌钓鱼_90100.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E7%8E%8B%E7%89%8C%E9%92%93%E9%B1%BC_90100.ipa",
-      "size": 103600942,
-      "modified": "2024-06-02T01:01:37+08:00",
-      "source_key": "iosi"
-    },
-    "name:1ae84edf2f69490341d95fb401c20483@10.105.6": {
-      "name": "暗影猎人_10.105.6.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%9A%97%E5%BD%B1%E7%8C%8E%E4%BA%BA_10.105.6.ipa",
-      "size": 1032023281,
-      "modified": "2024-06-02T00:59:39+08:00",
-      "source_key": "iosi"
-    },
-    "name:ef2f11154f141dfc377fccc706419b45@5.20.1": {
-      "name": "龙珠 z_5.20.1.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E9%BE%99%E7%8F%A0%20z_5.20.1.ipa",
-      "size": 985641423,
-      "modified": "2024-06-02T00:54:14+08:00",
-      "source_key": "iosi"
-    },
-    "name:ff64e3acbccc4f9ae77cbc6067e7a022@1.17.0": {
-      "name": "吃美食_1.17.0.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%90%83%E7%BE%8E%E9%A3%9F_1.17.0.ipa",
-      "size": 122142735,
-      "modified": "2024-06-02T00:49:13+08:00",
-      "source_key": "iosi"
-    },
-    "name:4496b53843304ef1d5903c8a5db0d3b7@3.6.1": {
-      "name": "棒球小子 9_3.6.1.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%A3%92%E7%90%83%E5%B0%8F%E5%AD%90%209_3.6.1.ipa",
-      "size": 245299931,
-      "modified": "2024-06-02T00:47:54+08:00",
-      "source_key": "iosi"
-    },
-    "name:47b3c5a38ecc53b25b54029f823fee6f@1.39.7": {
-      "name": "巴德农场_1.39.7.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B7%B4%E5%BE%B7%E5%86%9C%E5%9C%BA_1.39.7.ipa",
-      "size": 245629300,
-      "modified": "2024-06-02T00:46:53+08:00",
-      "source_key": "iosi"
-    },
-    "name:e7a6990cd09577157860b39eb2f069c8@9.16.6": {
-      "name": "小影9.16.6解锁会员.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E5%BD%B19.16.6%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-      "size": 117075312,
-      "modified": "2024-06-02T00:46:00+08:00",
-      "source_key": "iosi"
-    },
-    "name:3fd1cd06ddbc188a82201ff91744222b@1.8.3": {
-      "name": "死亡乌鸦_1.8.3.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%AD%BB%E4%BA%A1%E4%B9%8C%E9%B8%A6_1.8.3.ipa",
-      "size": 180988261,
-      "modified": "2024-06-02T00:42:40+08:00",
-      "source_key": "iosi"
-    },
-    "name:248fdaafa514768b7d6b05c81047a6cf@1.77.3": {
-      "name": "骰子梦想_1.77.3.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E9%AA%B0%E5%AD%90%E6%A2%A6%E6%83%B3_1.77.3.ipa",
-      "size": 181042411,
-      "modified": "2024-06-02T00:41:47+08:00",
-      "source_key": "iosi"
-    },
-    "name:04c79e44ee7efe56c131ced1bb75649f@4.11.2": {
-      "name": "先发制人_4.11.2.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%85%88%E5%8F%91%E5%88%B6%E4%BA%BA_4.11.2.ipa",
-      "size": 131508877,
-      "modified": "2024-06-02T00:37:28+08:00",
-      "source_key": "iosi"
-    },
-    "name:d41d8cd98f00b204e9800998ecf8427e@1.9.91": {
-      "name": "1MagLeft_1.9.91.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/1MagLeft_1.9.91.ipa",
-      "size": 552055171,
-      "modified": "2024-06-02T00:36:00+08:00",
-      "source_key": "iosi"
-    },
-    "name:9dd4e461268c8034f5c8564e155c67a6@10.43": {
-      "name": "X_10.43.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/X_10.43.ipa",
-      "size": 129895321,
-      "modified": "2024-06-02T00:32:58+08:00",
-      "source_key": "iosi"
-    },
-    "name:a3bce6bf5da1d307efbb71f5d2336b38@3.19.0": {
-      "name": "哔哩哔哩国际版_3.19.0.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%9B%BD%E9%99%85%E7%89%88_3.19.0.ipa",
-      "size": 154882011,
-      "modified": "2024-06-02T00:31:07+08:00",
-      "source_key": "iosi"
-    },
-    "name:38089f0ccd980994c036cfea171d430d@6.2.2": {
-      "name": "本垒打大战_6.2.2.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%9C%AC%E5%9E%92%E6%89%93%E5%A4%A7%E6%88%98_6.2.2.ipa",
-      "size": 1502055326,
-      "modified": "2024-06-02T00:22:02+08:00",
-      "source_key": "iosi"
-    },
-    "name:ae26bb04cc2d9a2f20563f5899291982@8.38": {
-      "name": "小红书8.38图层1.0.7.1.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%B0%8F%E7%BA%A2%E4%B9%A68.38%E5%9B%BE%E5%B1%821.0.7.1.ipa",
-      "size": 164058863,
-      "modified": "2024-05-29T23:16:11+08:00",
-      "source_key": "iosi"
-    },
-    "name:78fdc74b29addc6d71ef377b9dd0c28a@12.0.60": {
-      "name": "美颜相机12.0.60解锁星钻.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA12.0.60%E8%A7%A3%E9%94%81%E6%98%9F%E9%92%BB.ipa",
-      "size": 216902231,
-      "modified": "2024-05-29T23:15:12+08:00",
-      "source_key": "iosi"
-    },
-    "name:cb7b33f6d2a3365d4aa490ffbf6d1c5d@3.11.0": {
-      "name": "卡片守护者_3.11.0.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E5%8D%A1%E7%89%87%E5%AE%88%E6%8A%A4%E8%80%85_3.11.0.ipa",
-      "size": 200002945,
-      "modified": "2024-05-29T23:13:44+08:00",
-      "source_key": "iosi"
-    },
-    "name:59425a4fca9d24825e2d1a98361dd7d2@19.0.1": {
-      "name": "梦想小镇_19.0.1.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E6%A2%A6%E6%83%B3%E5%B0%8F%E9%95%87_19.0.1.ipa",
-      "size": 154865109,
-      "modified": "2024-05-29T23:10:21+08:00",
-      "source_key": "iosi"
-    },
-    "name:79d819581f6c61d5f92958bdced9bb49@1.3.07": {
-      "name": "阳光之家_1.3.07.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E9%98%B3%E5%85%89%E4%B9%8B%E5%AE%B6_1.3.07.ipa",
-      "size": 306080138,
-      "modified": "2024-05-29T23:04:11+08:00",
-      "source_key": "iosi"
-    },
-    "name:c57a3e9dc7c1faadd76d69c57d0031a1@0.8.55": {
-      "name": "APEX Racer _0.8.55.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/APEX%20Racer%20_0.8.55.ipa",
-      "size": 173599851,
-      "modified": "2024-05-29T23:01:20+08:00",
-      "source_key": "iosi"
-    },
-    "name:0fab1fad2760874ebadf4a04067232da@8.1.2": {
-      "name": "鱼类群落_8.1.2.ipa",
-      "download_url": "https://pan.iosi.vip/d/%E8%87%AA%E7%AD%BE/%E9%B1%BC%E7%B1%BB%E7%BE%A4%E8%90%BD_8.1.2.ipa",
-      "size": 155332878,
-      "modified": "2024-05-29T23:00:16+08:00",
       "source_key": "iosi"
     }
   }
